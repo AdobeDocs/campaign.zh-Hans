@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1710'
-ht-degree: 78%
+source-wordcount: '1688'
+ht-degree: 77%
 ---
 # 创建您的第一个投放 {#create-a-msg}
 
@@ -164,7 +164,7 @@ ht-degree: 78%
 1. 选择包含收件人的文件。
 1. 导入收件人时，单击 **[!UICONTROL File format definition...]** 链接以选择和配置外部文件。
 
-   有关数据导入的更多信息，请参阅 [Campaign Classic v7 文档](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}。
+   有关数据导入的详细信息，请参阅[使用导入和导出助理](import.md#step-2---source-file-selection)。
 
 1. 单击 **[!UICONTROL Finish]** 并将您的投放配置为标准投放。
 

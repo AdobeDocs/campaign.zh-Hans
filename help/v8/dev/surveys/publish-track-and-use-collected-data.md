@@ -22,10 +22,10 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1150'
-ht-degree: 2%
+source-wordcount: '1152'
+ht-degree: 1%
 ---
 # 发布、跟踪和使用收集的数据{#publish-track-and-use-collected-data}
 
@@ -129,7 +129,7 @@ ht-degree: 2%
 
    >[!NOTE]
    >
-   >[此部分](https://experienceleague.adobe.com/zh-Hans/docs/campaign/campaign-v8/data/import){target="_blank"}（Campaign v8文档）中详细介绍了数据导出及其配置阶段。
+   >[此部分](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8文档）中详细介绍了数据导出及其配置阶段。
 
 ## 使用收集的数据 {#using-the-collected-data}
 

@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Implementation
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '489'
-ht-degree: 11%
+source-wordcount: '446'
+ht-degree: 12%
 ---
 # 将Campaign与您的解决方案配合使用{#gs-ac-connectors}
 
@@ -57,9 +57,9 @@ Campaign v8可与以下Adobe解决方案配合使用。 浏览链接以了解有
 
 您还可以将[!DNL CX Enterprise]解决方案中的&#x200B;**受众**&#x200B;和&#x200B;**资产**&#x200B;与资产共享和受众共享功能相结合。
 
-在[Campaign Classic v7文档](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/audience-sharing/sharing-audiences-with-adobe-experience-cloud.html?lang=zh-Hans#integrating-with-adobe-experience-cloud){target="_blank"}中了解有关Campaign与[!DNL CX Enterprise]解决方案之间的&#x200B;**受众共享**&#x200B;的更多信息。
+了解有关[与Adobe CX Enterprise解决方案共享受众](../start/shared-audiences.md)中的Campaign和[!DNL CX Enterprise]解决方案之间的&#x200B;**受众共享**&#x200B;的更多信息。
 
-在[Campaign Classic v7文档](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/asset-sharing/sharing-assets-with-adobe-experience-cloud.html?lang=zh-Hans#integrating-with-adobe-experience-cloud){target="_blank"}中了解有关Campaign与[!DNL CX Enterprise]解决方案之间的&#x200B;**资源共享**&#x200B;的更多信息。
+在[与Adobe CX Enterprise共享](../integrations/sharing-assets-with-adobe-experience-cloud.md)资源中，了解有关Campaign和[!DNL CX Enterprise]解决方案之间&#x200B;**资源共享**&#x200B;的更多信息。
 
 >[!NOTE]
 >

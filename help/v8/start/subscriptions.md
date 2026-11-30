@@ -25,9 +25,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '577'
+source-wordcount: '554'
 ht-degree: 7%
 ---
 # 管理订阅和退订 {#optin-optout}
@@ -48,7 +48,7 @@ ht-degree: 7%
 
   ![右键单击选定收件人的菜单，并显示“操作>订阅选择的服务”](assets/subscribe-selection.png)
 
-  选择相关的服务，然后启动操作。
+  Select相关服务，并启动操作。
 
   ![服务订阅向导，服务选择步骤，带有发送确认消息选项](assets/subscribe-confirm.png)
 
@@ -57,7 +57,7 @@ ht-degree: 7%
 
 * 导入收件人并自动为其订阅信息服务。 要执行此操作，请在导入向导的最后一步中选择相关的服务。
 
-  请参阅 [Campaign Classic v7 文档](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs.html?lang=zh-Hans#step-5---additional-step-when-importing-recipients){target="_blank"}以了解详情。
+  请参阅[使用导入和导出助理](import.md#step-5---additional-step-when-importing-recipients)以了解详情。
 
 * 使用Web窗体，以便收件人可以订阅服务。
 

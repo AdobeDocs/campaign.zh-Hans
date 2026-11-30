@@ -1,6 +1,6 @@
 ---
-title: 开始使用轮廓
-description: 开始使用轮廓
+title: 使用导入和导出助理
+description: 了解如何使用导入和导出助手在Campaign中配置并运行数据的导入和导出
 feature: Profiles, Data Management
 role: User
 level: Beginner
@@ -29,12 +29,14 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '4507'
+source-wordcount: '4558'
 ht-degree: 27%
 ---
-# 将数据导入 Campaign {#ootb-profiles}
+# 使用导入和导出助理 {#ootb-profiles}
+
+此页面是[导入和导出数据](../platform/import-and-export-data.md)的一部分。
 
 Campaign可帮助您将联系人添加到数据库。 您可以加载文件、计划和自动更新多个联系人，在网站上收集数据，或直接在收件人表格中输入轮廓信息。
 
@@ -55,7 +57,7 @@ Adobe Campaign允许您以文本、CSV、TAB或XML格式将数据从一个或多
 
 导入助手允许您配置导入、定义其选项（如数据转换）并启动执行。 它是一系列屏幕，其内容取决于导入类型（简单或多个）和操作员权限。
 
-创建新导入作业后，将显示导入助手。
+创建新导入作业后，将显示导入助手。 有关有效的示例，请参阅[导入示例](../platform/import-operations-samples.md)。
 
 ![作业列表，其中的“创建”菜单显示“新导入”和“新导出”，以及导入助理的“要导入的文件”对话框。](assets/new-import.png)
 
@@ -65,7 +67,7 @@ Adobe Campaign允许您以文本、CSV、TAB或XML格式将数据从一个或多
 
 启动导入助理时，必须首先选择模板。 例如，要配置导入收到简报的收件人，请按照以下步骤操作：
 
-1. 选择&#x200B;**[!UICONTROL Profiles and Targets > Job > Generic imports and exports]**&#x200B;文件夹。
+1. Select **[!UICONTROL Profiles and Targets > Job > Generic imports and exports]**&#x200B;文件夹。
 1. 点击 **New**，然后点击 **Import** 以创建导入模板。
 
    ![模板选择屏幕：新文本导入模板、标签、说明、简单导入类型和目标文件夹。](assets/s_ncs_user_import_wizard01_1.png)
@@ -75,7 +77,7 @@ Adobe Campaign允许您以文本、CSV、TAB或XML格式将数据从一个或多
    本机模板为&#x200B;**[!UICONTROL New text import]**。 不得修改此模板，但您可以复制此模板，以根据您的要求配置新模板。 默认情况下，导入模板保存在&#x200B;**[!UICONTROL Profiles and targets > Templates > Job templates]**&#x200B;节点中。
 
 1. 在&#x200B;**[!UICONTROL Label]**&#x200B;字段中输入此导入的名称。 您可以添加描述。
-1. 在相应的字段中选择导入类型。 有两种可能的导入类型：**[!UICONTROL Simple import]**&#x200B;用于仅导入一个文件，而&#x200B;**[!UICONTROL Multiple import]**&#x200B;用于在单次执行中导入多个文件。
+1. 在相应字段中Select导入类型。 有两种可能的导入类型：**[!UICONTROL Simple import]**&#x200B;用于仅导入一个文件，而&#x200B;**[!UICONTROL Multiple import]**&#x200B;用于在单次执行中导入多个文件。
 
    对于多次导入，从导入助理第一个屏幕中的&#x200B;**[!UICONTROL Import type]**&#x200B;下拉列表中选择&#x200B;**[!UICONTROL Multiple import]**。
 
@@ -130,9 +132,9 @@ Adobe Campaign允许您以文本、CSV、TAB或XML格式将数据从一个或多
 ![字段映射屏幕，收件人目标架构和源列映射到目标字段。](assets/s_ncs_user_import_wizard03_1.png)
 
 * **[!UICONTROL Destination schema]**&#x200B;字段允许您选择将在其中导入数据的架构。 此信息是强制性的。 单击&#x200B;**[!UICONTROL Select link]**&#x200B;图标以选择现有架构之一。 单击&#x200B;**[!UICONTROL Edit link]**&#x200B;以显示选定表的内容。
-* 中央表显示源文件中定义的所有字段。 选择要导入的字段，以将目标文件与其关联。 可以手动或自动映射这些字段。
+* 中央表显示源文件中定义的所有字段。 Select要导入的字段，以将目标文件与其关联。 可以手动或自动映射这些字段。
 
-  要手动映射字段，请单击复选框以选择源字段，然后单击第二列以激活与所选字段对应的单元格。 接下来，单击&#x200B;**[!UICONTROL Edit expression]**&#x200B;图标以显示当前表的所有字段。 选择目标字段并单击&#x200B;**[!UICONTROL OK]**&#x200B;以验证映射。
+  要手动映射字段，请单击复选框以选择源字段，然后单击第二列以激活与所选字段对应的单元格。 接下来，单击&#x200B;**[!UICONTROL Edit expression]**&#x200B;图标以显示当前表的所有字段。 Select目标字段，然后单击&#x200B;**[!UICONTROL OK]**&#x200B;以验证映射。
 
   要自动关联源字段和目标字段，请单击字段列表右侧的&#x200B;**[!UICONTROL Guess the destination fields]**&#x200B;图标。 如果需要，可以修改建议的字段。
 
@@ -331,7 +333,7 @@ Adobe Campaign允许您以文本、CSV、TAB或XML格式将数据从一个或多
 
 ![包含“开始”按钮、执行日志、已处理计数和100%进度条的数据导入执行屏幕。](assets/s_ncs_user_import_wizard06_1.png)
 
-然后，您可以监视导入作业的执行（请参阅[监视工作流执行](../../automation/workflow/monitor-workflow-execution.md)）。
+然后，您可以监视导入作业的执行（请参阅[监视作业执行](../platform/monitoring-jobs-execution.md)和[监视工作流执行](../../automation/workflow/monitor-workflow-execution.md)）。
 
 ## 导出数据
 
@@ -347,7 +349,7 @@ Adobe Campaign允许您以文本、CSV、TAB或XML格式将数据从一个或多
 
 启动导出助理时，必须首先选择模板。 例如，要配置最近注册的收件人的导出，请按照以下步骤操作：
 
-1. 选择&#x200B;**[!UICONTROL Profiles and Targets > Job > Generic imports and exports]**&#x200B;文件夹。
+1. Select **[!UICONTROL Profiles and Targets > Job > Generic imports and exports]**&#x200B;文件夹。
 1. 点击 **New**，然后点击 **Export** 以创建导出模板。
 
    ![导出模板选择屏幕，显示新建文本导出模板、标签、说明、简单导出类型和文件夹。](assets/s_ncs_user_export_wizard01.png)
@@ -383,7 +385,7 @@ Adobe Campaign允许您以文本、CSV、TAB或XML格式将数据从一个或多
 
 ### 步骤3 — 定义输出格式 {#step-3---defining-the-output-format}
 
-选择导出文件的输出格式。 可以使用以下格式：文本、固定列文本、CSV 和 XML。
+Select导出文件的输出格式。 可以使用以下格式：文本、固定列文本、CSV 和 XML。
 
 ![带有文本输出格式、列分隔符、字符串分隔符、编码和格式的目标格式屏幕。](assets/s_ncs_user_export_wizard03.png)
 
@@ -394,7 +396,7 @@ Adobe Campaign允许您以文本、CSV、TAB或XML格式将数据从一个或多
 
 ### 第 4 步 - 数据选择 {#step-4---data-selection}
 
-选择要导出的字段。 操作步骤：
+Select要导出的字段。 操作步骤：
 
 1. 双击&#x200B;**[!UICONTROL Available fields]**&#x200B;列表中的所需字段以将其添加到&#x200B;**[!UICONTROL Output columns]**&#x200B;部分。
 1. 使用清单右侧的箭头定义输出文件中字段的顺序。
@@ -453,7 +455,7 @@ Adobe Campaign允许您以文本、CSV、TAB或XML格式将数据从一个或多
 
 ![带有“开始”按钮的数据导出执行屏幕、执行日志和100%进度条。](assets/s_ncs_user_export_wizard08.png)
 
-然后，您可以监视导出作业的执行。
+然后，您可以监视导出作业的执行（请参阅[监视作业执行](../platform/monitoring-jobs-execution.md)）。
 
 
 ## 通过 Web 应用程序收集轮廓
@@ -466,6 +468,8 @@ Adobe Campaign允许您以文本、CSV、TAB或XML格式将数据从一个或多
 
 **相关主题**
 
+* [导入和导出最佳实践](../platform/import-export-best-practices.md)
+* [压缩和加密文件](../platform/compress-encrypt-files.md)
 * [创建受众](audiences.md)
 * [消除重复轮廓](../../automation/workflow/deduplication-merge.md)
 * [丰富轮廓数据](../../automation/workflow/enrich-data.md)

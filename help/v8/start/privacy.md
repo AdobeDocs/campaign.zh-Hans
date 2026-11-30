@@ -33,21 +33,21 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1116'
-ht-degree: 77%
+source-wordcount: '1024'
+ht-degree: 75%
 ---
 # 在 Campaign 中管理隐私请求 {#privacy}
 
 根据您的业务性质及运营所在的司法管辖区，您的数据运营可能会受到隐私法规的约束。 这些法规通常赋予您的客户请求访问您从他们那里收集的数据的权利，并且这些客户有权请求删除所存储的数据。 在整个文档中，这些客户对其个人数据的请求称为“隐私请求”。
 
-Adobe 为数据控制者提供相应的工具，用于创建和处理与 Campaign 中的存储数据有关的隐私请求。 但是，作为数据控制者，您有责任确认发出请求的数据主体的身份，并确认返回给请求者的数据与数据主体相关。 请参阅[Adobe Campaign Classic v7文档](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=zh-Hans#personal-data){target="_blank"}以了解有关个人数据以及管理数据的不同实体的更多信息。
+Adobe 为数据控制者提供相应的工具，用于创建和处理与 Campaign 中的存储数据有关的隐私请求。 但是，作为数据控制者，您有责任确认发出请求的数据主体的身份，并确认返回给请求者的数据与数据主体相关。 了解有关个人数据以及管理[个人数据和角色](../config/security.md#personal-data)中数据的不同实体的更多信息。
 
 
 要在Campaign中管理隐私请求，您必须先[定义命名空间](#namespaces)。 然后，才能创建和管理隐私请求。 要执行隐私请求，请使用 **Adobe Privacy Service** 集成。 从Privacy Service推送到所有[!DNL Adobe CX Enterprise]解决方案的隐私请求由Campaign通过专用工作流自动处理。 [了解详情](#create-privacy-request)
 
-请参阅[Adobe Campaign Classic v7文档](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=zh-Hans#right-access-forgotten){target="_blank"}以了解有关&#x200B;**访问权**&#x200B;和&#x200B;**被遗忘权**（删除请求）的信息。
+在[隐私请求](../config/security.md#privacy-requests)中了解&#x200B;**访问权**&#x200B;和&#x200B;**被遗忘权**（删除请求）。
 
 
 >[!NOTE]
@@ -178,12 +178,10 @@ Three namespaces are available out-of-the-box: email, phone and mobile phone. If
 * **[!UICONTROL Complete]**：请求的处理已完成，并且没有错误。
 * **[!UICONTROL Error]**：工作流遇到错误。 原因显示在 **[!UICONTROL Request status]** 列的隐私请求列表中。 例如，**[!UICONTROL Error data not found]** 表示在数据库中找不到与数据主体的 **[!UICONTROL Reconciliation value]** 匹配的收件人数据。
 
-**Campaign Classic v7 文档中的相关主题：**
+**相关主题：**
 
-* [隐私和同意](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=zh-Hans){target="_blank"}
+* [Campaign安全最佳实践](../config/security.md)
 
-* [隐私管理入门](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=zh-Hans){target="_blank"}
+* [隐私管理法规](../config/security.md#privacy-regulations)（GDPR、CCPA、PDPA和LGPD）
 
-* [隐私管理法规](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=zh-Hans#privacy-management-regulations){target="_blank"}（GDPR、CCPA、PDPA和LGPD）
-
-* [选择退出个人信息销售](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-requests/privacy-requests-ccpa.html?lang=zh-Hans){target="_blank"}（特定于CCPA）
+* [选择退出个人信息销售](privacy-ccpa.md)（特定于CCPA）

@@ -38,9 +38,9 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1218'
+source-wordcount: '1204'
 ht-degree: 1%
 ---
 # 为自定义实施配置事件 {#events}
@@ -248,7 +248,7 @@ triggerType字段标识数据来源的触发器。
 
 >[!NOTE]
 >
->管道事件节点不是内置节点，需要添加，并且需要在Campaign中创建相关表单。 这些操作仅限专家用户执行。 有关详细信息，请参阅[编辑表单](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}。
+>管道事件节点不是内置节点，需要添加，并且需要在Campaign中创建相关表单。 这些操作仅限专家用户执行。 有关详细信息，请参阅[编辑表单](../configuration/editing-forms.md)。
 
 ![](assets/triggers_7.png)
 

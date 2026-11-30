@@ -5,9 +5,9 @@ user-guide-description: Adobe Campaign v8 的产品文档（客户端控制台�
 title: Adobe Campaign v8 文档
 description: Campaign v8 文档
 breadcrumb-title: Campaign v8 文档
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1201'
+source-wordcount: '1210'
 ht-degree: 83%
 ---
 
@@ -284,6 +284,7 @@ ht-degree: 83%
   + [控制面板](config/self-service.md)
 + 隐私和安全性 {#privacy}
   + [管理隐私请求](start/privacy.md)
+  + [个人数据销售的选择退出 (CCPA)](start/privacy-ccpa.md)
   + [安全准则](config/security.md)
   + [增强的安全附加功能](config/enhanced-security.md)
 + 架构 {#architecture}
@@ -364,7 +365,7 @@ ht-degree: 83%
       + [控制工作流](dev/api/controlling-a-workflow.md)
       + [触发信号活动](dev/api/triggering-a-signal-activity.md)
 + API文档 {#api-documentation}
-  + [Campaign API文档>](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-api/home)
+  + [Campaign API文档>](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + 其他资源 {#resources}
   + [Campaign技术说明>](https://experienceleague.adobe.com/zh-hans/docs/campaign/technotes-ac/technotes-home)
   + [Campaign Web用户界面文档>](https://experienceleague.adobe.com/zh-hans/docs/campaign-web/v8/campaign-web-home)

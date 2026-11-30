@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1710'
-ht-degree: 78%
+source-wordcount: '1688'
+ht-degree: 77%
 ---
 # 创建您的第一个投放 {#create-a-msg}
 
@@ -164,7 +164,7 @@ ht-degree: 78%
 1. 选择包含收件人的文件。
 1. 导入收件人时，单击 **[!UICONTROL File format definition...]** 链接以选择和配置外部文件。
 
-   有关数据导入的更多信息，请参阅 [Campaign Classic v7 文档](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}。
+   有关数据导入的详细信息，请参阅[使用导入和导出助理](import.md#step-2---source-file-selection)。
 
 1. 单击 **[!UICONTROL Finish]** 并将您的投放配置为标准投放。
 
@@ -190,7 +190,7 @@ ht-degree: 78%
 
 * **[!UICONTROL Exclude duplicate addresses during delivery]**：此选项默认处于启用状态，在投放期间会移除重复的电子邮件地址。 所应用的策略可能会因使用 Adobe Campaign 的方式以及数据库中的数据类型而有所不同。 可以为每个投放模板配置选项的值。
 * **[!UICONTROL Exclude recipients who no longer want to be contacted]**，即电子邮件地址处于拒绝列表状态（选择退出）的收件人。 为遵守电子营销的职业道德，必须保留选择此选项。
-* **[!UICONTROL Exclude quarantined recipients]**：通过此选项可从目标中排除隔离地址的用户档案。 我们强烈建议保持选中此选项。 在Campaign[&#128279;](../send/quarantines.md)的隔离管理中了解有关隔离管理的更多信息。
+* **[!UICONTROL Exclude quarantined recipients]**：通过此选项可从目标中排除隔离地址的用户档案。 我们强烈建议保持选中此选项。 在Campaign](../send/quarantines.md)的[隔离管理中了解有关隔离管理的更多信息。
 * 给定消息数的 **[!UICONTROL Limit delivery]**。 使用此选项可输入要发送的最大消息数。 如果目标受众超出指定的消息数，则会对目标进行随机选择。 要发送所有消息，请将此值保留为“0”。
 * **[!UICONTROL Keep duplicate records (same identifier)]**：通过此选项可向满足多个目标选择条件的收件人发送多个投放。
 +++
@@ -209,7 +209,7 @@ ht-degree: 78%
 
 在本视频中，您将了解如何向现有电子邮件添加种子和校样，以及如何进行发送。
 
->[!VIDEO](https://video.tv.adobe.com/v/3447009?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/333404?quality=12)
 
 [此处](https://experienceleague.adobe.com/docs/campaign-classic-learn/tutorials/overview.html?lang=zh-Hans)提供了其他 Campaign Classic 操作方法视频。
 

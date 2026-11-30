@@ -32,9 +32,9 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1166'
+source-wordcount: '1152'
 ht-degree: 9%
 ---
 # Campaign架构快速入门{#gs-ac-archi}
@@ -51,7 +51,7 @@ Campaign可用作单个实例，每个实例代表一个完整的Campaign环境�
 
 您可以将资源包从一个环境导出和导入到另一个环境。
 
-请参阅[Campaign Classic v7文档](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/administration-basics/working-with-data-packages.html?lang=zh-Hans){target="_blank"}以了解有关包的更多信息
+了解有关[使用数据包](../dev/packages.md)中数据包的更多信息
 
 ## 部署模型 {#ac-deployment}
 

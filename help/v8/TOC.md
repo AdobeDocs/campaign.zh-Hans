@@ -5,10 +5,10 @@ user-guide-description: Adobe Campaign v8 的产品文档（客户端控制台�
 title: Adobe Campaign v8 文档
 description: Campaign v8 文档
 breadcrumb-title: Campaign v8 文档
-source-git-commit: 2da6239843538ec459e7d3dfe0514a56e4a941be
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1102'
-ht-degree: 86%
+source-wordcount: '1201'
+ht-degree: 83%
 ---
 
 # Adobe Campaign v8（控制台）文档 {#campaign-v8}
@@ -128,6 +128,10 @@ ht-degree: 86%
   + 创建受众 {#create-audiences}
     + [创建联系人列表](audiences/create-audiences.md)
     + {hide-from-toc}[与Adobe解决方案共享受众](start/shared-audiences.md)
+    + [向 Adobe 提交请求](integrations/submitting-request-to-adobe.md)
+    + [配置共享受众集成](integrations/configuring-shared-audiences-integration-in-adobe-campaign.md)
+    + [导入和导出受众](integrations/importing-and-exporting-audiences.md)
+    + {hide-from-toc}[受众共享疑难解答](integrations/integrations-troubleshooting.md)
   + {hide-from-toc}[最佳做法](audiences/audiences-best-practices.md)
   + [管理订阅](start/subscriptions.md)
 + 登陆页面和表单 {#content}
@@ -216,7 +220,14 @@ ht-degree: 86%
     + [使用查询编辑器](start/query-editor.md)
     + [设计查询](start/design-queries.md)
     + [定义过滤器条件](start/filter-conditions.md)
-  + [导入数据](start/import.md)
+  + 导入和导出 {#import-export}
+    + [导入和导出数据](platform/import-and-export-data.md)
+    + [使用导入和导出助理](start/import.md)
+    + [导入示例](platform/import-operations-samples.md)
+    + [监测作业执行](platform/monitoring-jobs-execution.md)
+    + [压缩和加密文件](platform/compress-encrypt-files.md)
+    + [SFTP服务器最佳实践](platform/sftp-server-usage.md)
+    + [导入和导出最佳实践](platform/import-export-best-practices.md)
 + 报告和跟踪 {#analytics}
   + 消息跟踪 {#tracking}
     + [跟踪入门](send/tracking.md)
@@ -248,8 +259,16 @@ ht-degree: 86%
   + [Campaign + Journey Optimizer](connect/ac-ajo.md)
   + [Campaign + Analytics](connect/ac-aa.md)
   + [Campaign + Experience Manager](connect/ac-aem.md)
+  + [配置与Adobe Experience Manager的集成](integrations/configuring-the-integration.md)
+  + [与Adobe CX Enterprise共享资源](integrations/sharing-assets-with-adobe-experience-cloud.md)
+  + [配置对Assets的访问权限](integrations/configuring-access-to-assets.md)
   + [Campaign + Target](connect/ac-at.md)
   + [Campaign + Experience Cloud Triggers](connect/ac-triggers.md)
+  + [配置管道](integrations/configuring-pipeline.md)
+  + [为自定义实施配置事件](integrations/events.md)
+  + [管道监测](integrations/pipeline-monitoring.md)
+  + [管道故障排除](integrations/pipeline-troubleshooting.md)
+  + {hide-from-toc}[管道选项NmsPipeline_Config](integrations/nmspipeline-config.md)
   + [Campaign + Workfront](connect/ac-workfront.md)
   + [Campaign + X (Twitter)](connect/ac-tw.md)
   + [Campaign + 外部数据库](connect/fda.md)
@@ -304,8 +323,17 @@ ht-degree: 86%
     + [链接管理](dev/database-links.md)
     + [限制 PI 视图](dev/restrict-pi-view.md)
     + [使用自定义收件人表格](dev/custom-recipient.md)
+    + [架构特性](configuration/schema-characteristics.md)
+    + [目标映射](configuration/target-mapping.md)
+    + [配置接口](configuration/configuring-the-interface.md)
+    + [种子地址](configuration/seed-addresses.md)
+    + [创建过滤器](configuration/creating-filters.md)
+    + [使用工作流创建用户档案列表](configuration/creating-a-profile-list-with-a-workflow.md)
+    + [管理工作流](configuration/managing-workflows.md)
+    + [管理报告](configuration/managing-reports.md)
     + [更新数据库](dev/update-database-structure.md)
     + [输入表单](dev/forms.md)
+    + [编辑表单](configuration/editing-forms.md)
   + [使用数据包](dev/packages.md)
   + [Campaign API](dev/api.md)
   + {hide-from-toc}[使用queryDef查询数据库](dev/query-api.md)
@@ -336,7 +364,7 @@ ht-degree: 86%
       + [控制工作流](dev/api/controlling-a-workflow.md)
       + [触发信号活动](dev/api/triggering-a-signal-activity.md)
 + API文档 {#api-documentation}
-  + [Campaign API文档>](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-api/home)
+  + [Campaign API文档>](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + 其他资源 {#resources}
   + [Campaign技术说明>](https://experienceleague.adobe.com/zh-hans/docs/campaign/technotes-ac/technotes-home)
   + [Campaign Web用户界面文档>](https://experienceleague.adobe.com/zh-hans/docs/campaign-web/v8/campaign-web-home)

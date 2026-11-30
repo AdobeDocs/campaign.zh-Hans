@@ -27,9 +27,9 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '985'
+source-wordcount: '968'
 ht-degree: 5%
 ---
 # 创建直邮投放
@@ -55,7 +55,7 @@ ht-degree: 5%
 >在[创建您的第一个投放](../start/create-message.md)中介绍了有关投放创建的全局概念。
 
 1. 创建新投放，例如从投放仪表板。
-1. 选择投放模板&#x200B;**通过直邮（纸张）投放**。
+1. Select投放模板&#x200B;**通过直邮（纸张）投放**。
 
    ![与列表中选定的“直邮（纸张）投放”模板的“新建投放”对话框](assets/direct_mail.png)
 
@@ -94,7 +94,7 @@ ht-degree: 5%
 
 >[!NOTE]
 >
->此助理包括导出助理的步骤，详情请参见Adobe Campaign Classic [文档](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-export-jobs.html?lang=zh-Hans){target="_blank"}。
+>此助理包括导出助理的步骤，详见[使用导入和导出助理](../start/import.md)。
 
 ## 验证投放{#validating}
 

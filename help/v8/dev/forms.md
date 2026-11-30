@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
 workflow-type: tm+mt
-source-wordcount: '2820'
+source-wordcount: '2819'
 ht-degree: 0%
 ---
 # 输入表单入门 {#gs-ac-forms}
@@ -114,7 +114,7 @@ ht-degree: 0%
 
 默认情况下，每个字段显示在一行中，并占用所有可用空间，具体取决于数据类型。
 
-[Campaign Classic v7文档](https://experienceleague.adobe.com/zh-hans/tools/campaign-api){target="_blank"}中列出了所有表单属性。
+[Campaign API文档](https://experienceleague.adobe.com/zh-hans/tools/campaign-api){target="_blank"}中列出了所有表单属性。
 
 ## 格式化 {#formatting}
 

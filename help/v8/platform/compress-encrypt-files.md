@@ -126,7 +126,7 @@ Adobe Campaign允许您导出压缩或加密文件。 在通过&#x200B;**[!UICON
 
 本视频说明如何使用GPG密钥加密数据。
 
->[!VIDEO](https://video.tv.adobe.com/v/36399?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/41331?captions=chi_hans&quality=12)
 
 ## 导入前解压缩或解密文件 {#unzipping-or-decrypting-a-file-before-processing}
 
@@ -203,4 +203,4 @@ Adobe Campaign允许您导入压缩或加密文件。 在[数据加载（文件�
 
 本视频说明如何使用GPG密钥解密数据。
 
->[!VIDEO](https://video.tv.adobe.com/v/36482?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/41362?captions=chi_hans&quality=12)

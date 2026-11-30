@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '2528'
+source-wordcount: '2511'
 ht-degree: 1%
 ---
 # 定义电子邮件的内容 {#defining-the-email-content}
@@ -162,7 +162,7 @@ Adobe Campaign允许您尝试新的交互式[AMP for Email](https://amp.dev/abou
 您可以在电子邮件内容中插入表情符号。
 
 1. 单击&#x200B;**[!UICONTROL Insert emoticon]**&#x200B;图标。
-1. 从弹出窗口中选择表情符号。
+1. Select弹出窗口中的表情符号。
 
    ![插入表情符号弹出窗口，其中列出了可用的表情符号，并为HTML内容选择了一个表情符号](assets/emoticon_4.png)
 
@@ -179,7 +179,7 @@ HTML格式电子邮件投放可以包含图像。 通过投放助手，您可以
 
 为避免性能问题，电子邮件中包含的图像不能超过100 KB。 默认设置的此限制可以从`NmsDelivery_MaxDownloadedImageSize`选项更改。 但是，Adobe强烈建议避免在电子邮件投放中使用大型图像。
 
-在[Campaign Classic文档](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=zh-Hans#delivery)中了解有关Campaign选项列表的更多信息。
+在[Campaign Classic文档](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html#delivery)中了解有关Campaign选项列表的更多信息。
 
 ### 图像类型 {#img-types}
 
@@ -190,7 +190,7 @@ HTML格式电子邮件投放可以包含图像。 通过投放助手，您可以
 
   可通过Adobe Campaign层次结构的&#x200B;**[!UICONTROL Resources > Online]**&#x200B;节点访问公共资源。 它们分组在库中，可以包含在电子邮件中，但也可以用于营销活动或任务，或者用于内容管理。
 
-* 与Adobe Experience Cloud共享的资产。 请参阅[Campaign Classic文档](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/asset-sharing/sharing-assets-with-adobe-experience-cloud.html?lang=zh-Hans)。
+* 与Adobe Experience Cloud共享的资产。 请参阅[与Adobe CX Enterprise共享资源](../integrations/sharing-assets-with-adobe-experience-cloud.md)。
 
 ### 插入和管理图像 {#manage-images}
 
@@ -204,10 +204,10 @@ HTML格式电子邮件投放可以包含图像。 通过投放助手，您可以
 
 要通过投放助手管理图像，请执行以下操作：
 
-1. 单击工具栏中的&#x200B;**[!UICONTROL Tracking & Images]**&#x200B;图标。
+1. 单击工具栏中的&#x200B;**[!UICONTROL Tracking & Images]**图标。
    在投放工具栏中突出显示![跟踪和图像按钮](assets/s_ncs_user_email_del_img_param.png)
 
-1. 在&#x200B;**[!UICONTROL Images]**&#x200B;选项卡中选择&#x200B;**[!UICONTROL Upload images]**。
+1. **[!UICONTROL Images]**&#x200B;选项卡中的Select **[!UICONTROL Upload images]**。
 1. 然后，您可以选择是否希望在电子邮件中包含图像。
    ![图像选项卡，已选择上载图像，并且检测到的图像列表状态为尚未联机](assets/s_ncs_user_email_del_img_upload.png)
 
@@ -279,7 +279,7 @@ HTML编辑器中的![Personalization菜单，其中包含，并选择了条形�
 
 然后，根据您的需求配置以下元素：
 
-1. 选择条形码类型。
+1. Select条形码类型。
 
    * 对于1D格式，Adobe Campaign提供以下类型：Codabar、代码128、GS1-128（以前称为EAN-128）、UPC-A、UPC-E、ISBN、EAN-8、代码39、交错式2（共5个）、POSTNET和皇家邮件(RM4SCC)。
 

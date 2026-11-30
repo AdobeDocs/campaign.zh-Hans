@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '541'
-ht-degree: 18%
+source-wordcount: '528'
+ht-degree: 16%
 ---
 # 在Campaign中使用受众{#gs-ac-audiences}
 
@@ -78,5 +78,5 @@ ht-degree: 18%
 
 Adobe Campaign是一款用于收集和处理大量数据（包括个人信息和敏感数据）的强大工具。 通过 Adobe Campaign，您可以收集数据，包括个人信息和敏感信息。 因此，获得并监控收件人的同意至关重要。
 
-请参阅[Adobe Campaign Classic v7文档](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=zh-Hans){target="_blank"}以了解如何管理隐私和同意。
+了解如何在[Campaign安全最佳实践](../config/security.md#privacy-management)中管理隐私和同意。
 

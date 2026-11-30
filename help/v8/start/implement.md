@@ -40,10 +40,10 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1252'
-ht-degree: 81%
+source-wordcount: '1222'
+ht-degree: 80%
 ---
 # Campaign 实施准则{#gs-implementation}
 
@@ -71,11 +71,11 @@ Adobe Campaign提供的流程和设置允许您按照适用的数据隐私法律
 
 * **数据获取**：通过 Adobe Campaign，您可以收集数据，包括个人信息和敏感信息。 因此，获得并管理收件人的同意至关重要。
 
-  请参阅 [Campaign Classic v7 文档](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=zh-Hans#data-acquisition){target="_blank"}以了解详情
+  在[数据获取](../config/security.md#data-acquisition)中了解详情
 
 * **用户同意和数据保留**：您必须获得用户同意、设置双重选择加入订阅机制、改善选择退出功能并配置数据保留。
 
-  请参阅[Campaign Classic v7隐私文档](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=zh-Hans#consent){target="_blank"}以了解详情
+  在[同意、保留和角色](../config/security.md#consent)中了解更多信息
 
 * **隐私和数据保护法规**：有关隐私要求以及这些法规对您的组织和Adobe Campaign有何影响的信息，请参阅[在Campaign中管理隐私请求](privacy.md)。
 

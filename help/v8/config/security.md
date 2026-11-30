@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
 workflow-type: tm+mt
-source-wordcount: '2990'
-ht-degree: 44%
+source-wordcount: '3322'
+ht-degree: 41%
 ---
 # Campaign安全最佳实践 {#ac-security}
 
@@ -159,7 +159,7 @@ Adobe Campaign 是 Adobe Experience Cloud 解决方案的一部分。 Campaign �
 通过 Adobe Campaign，您可以收集数据，包括个人信息和敏感信息。 因此，获得并监控收件人的同意至关重要。
 
 * 始终让收件人同意接收通信。 为此，请尽快保持遵守选择退出请求并通过双重选择加入流程来验证同意。 有关此内容的更多信息，请参阅[使用双重选择加入创建订阅表单](../dev/web/use-cases-web-forms.md)。
-* 请勿导入欺诈性列表，并使用种子地址确认您的客户端文件未被用于欺诈用途。 有关此内容的更多信息，请参阅[关于种子地址](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/sending-messages/using-seed-addresses/about-seed-addresses){target=_blank}。
+* 请勿导入欺诈性列表，并使用种子地址确认您的客户端文件未被用于欺诈用途。 有关详细信息，请参阅[种子地址](../configuration/seed-addresses.md)。
 * 通过同意和权限管理，您可以跟踪收件人的偏好，以及管理组织内谁可以访问哪些数据。 要获取与此有关的更多信息，请参阅[同意、保留和角色](#consent)。
 * 促进和管理收件人的隐私请求。 有关此内容的详细信息，请参阅[隐私请求](#privacy-requests)。
 
@@ -170,9 +170,26 @@ Adobe Campaign 是 Adobe Experience Cloud 解决方案的一部分。 Campaign �
 Adobe Campaign 为您提供专门用于隐私管理的各种功能集：
 * 同意管理、数据保留和用户角色。 请参阅[同意、保留和角色](#consent)。
 * 隐私请求（访问权和被遗忘权）。 请参阅[隐私请求](#privacy-requests)。
-* 选择退出个人信息销售（特定于 CCPA）
+* 选择退出个人信息销售（特定于 CCPA） 请参阅[选择退出个人信息销售(CCPA)](../start/privacy-ccpa.md)。
+
+Adobe Campaign为确保隐私法规就绪性而提供的五大功能是&#x200B;**访问权**、**删除权**、**同意管理**、**数据保留**&#x200B;和&#x200B;**权限管理**。
+
+![Adobe Campaign的五个主要隐私功能示意图：访问权、删除权、同意管理、数据保留和权限管理。](assets/privacy-gdpr-use-cases.png)
 
 Campaign中的主要隐私功能以及所涉及角色的示例在[个人数据和角色](#personal-data)中介绍。
+
+### 隐私管理法规 {#privacy-regulations}
+
+Adobe Campaign 功能帮助您遵守以下法规：
+
+* **GDPR**（《通用数据保护条例》）是一项欧盟(EU)隐私法律，旨在协调欧盟国家或地区的数据保护要求并使之现代化。
+* **CCPA**（《加州消费者隐私法案》）为加利福尼亚州居民提供了与其个人信息有关的新权利，并要求在加利福尼亚开展业务的特定实体承担数据保护责任。
+* **PDPA** （个人数据保护法案）是一项隐私法律，旨在协调泰国的数据保护要求并使之现代化。
+* **LGPD** (Lei Geral de Proteção de Dados)适用于巴西境内所有收集或处理个人数据的公司。
+* **CASL**（加拿大反垃圾邮件法）涵盖所有发送到或发送到加拿大的邮件，但不包含通过加拿大路由的邮件。
+* **VCDPA**（《弗吉尼亚消费者数据保护法》）和&#x200B;**CPA**（《科罗拉多隐私法》）适用于在这些州内开展业务或锁定居民的所有公司。
+
+所有这些法规均适用于为居住在上述地区或国家/地区的数据主体持有数据的Adobe Campaign客户。
 
 ### 同意、保留和角色 {#consent}
 
@@ -180,7 +197,28 @@ Adobe Campaign 最初提供对隐私至关重要的重要功能：
 
 * **同意管理**：通过订阅管理流程，您可以管理收件人的偏好并跟踪哪些收件人已选择加入哪种类型的订阅。 有关此内容的更多信息，请参阅[关于订阅](../../automation/workflow/subscription-services.md)。
 * **数据保留**：所有内置标准日志表都具有预设的保留期，通常将其数据存储限制为 6 个月或更短时间。 可以使用工作流设置其他保留期。 有关此内容更多信息，请联系 Adobe 顾问或技术管理员。
-* **权限管理**：Adobe Campaign 使您能够通过不同的预建或自定义角色来管理分配给各种 Campaign 操作员的权限。 这允许您管理公司内可以访问、修改或导出不同类型数据的人员。 有关此内容的更多信息，请参阅[关于访问管理](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/installing-campaign-classic/security-privacy/access-management){target=_blank}。
+
+  以下是内置表的默认保留时间值。 保留期配置由Adobe技术管理员在实施期间设置，每项实施的值可能会因客户要求而异。
+
+  * **整合跟踪**：1 年
+  * **投放日志**：6 个月
+  * **跟踪日志**：1 年
+  * **已删除的投放**：1 周
+  * **被拒绝的导入内容**：6 个月
+  * **访客轮廓**：1 个月
+  * **产品建议提议**：1 年
+  * **事件**：1 个月
+  * **事件处理统计信息**：1 年
+  * **存档事件**：1 年
+  * **已忽略的管道事件**：1 个月
+  * **动态报告**： 13个月
+
+  使用标准工作流功能，您还可以为任何自定义表设置保留期。
+* **权限管理**：Adobe Campaign 使您能够通过不同的预建或自定义角色来管理分配给各种 Campaign 操作员的权限。 这允许您管理公司内可以访问、修改或导出不同类型数据的人员。 有关此内容的详细信息，请参阅[权限入门](../start/gs-permissions.md)。
+
+![订阅管理：收件人选择加入您在Adobe Campaign中管理的订阅。](assets/privacy-consent-management.png)
+
+![权限管理：为操作员分配了预建或自定义角色，这些角色控制谁可以访问、修改或导出数据。](assets/privacy-user-management.png)
 
 ### 隐私请求 {#privacy-requests}
 

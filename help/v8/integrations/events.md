@@ -248,7 +248,7 @@ triggerType字段标识数据来源的触发器。
 
 >[!NOTE]
 >
->管道事件节点不是内置节点，需要添加，并且需要在Campaign中创建相关表单。 这些操作仅限专家用户执行。 有关详细信息，请参阅[编辑表单](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}。
+>管道事件节点不是内置节点，需要添加，并且需要在Campaign中创建相关表单。 这些操作仅限专家用户执行。 有关详细信息，请参阅[编辑表单](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}。
 
 ![](assets/triggers_7.png)
 

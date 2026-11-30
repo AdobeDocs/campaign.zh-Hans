@@ -40,7 +40,7 @@ ht-degree: 7%
 ---
 # 向Adobe提交请求{#submitting-request-to-adobe}
 
-为您的组织启用Adobe Identity Management Service (IMS)后，您可以请求配置[Experience Cloud Audience](https://experienceleague.adobe.com/en/docs/core-services/interface/services/audiences/overview){target="_blank"}与Campaign的集成。 为此，请联系您的Adobe代表，并提供以下信息：
+为您的组织启用Adobe Identity Management Service (IMS)后，您可以请求配置[Experience Cloud Audience](https://experienceleague.adobe.com/zh-hans/docs/core-services/interface/services/audiences/overview){target="_blank"}与Campaign的集成。 为此，请联系您的Adobe代表，并提供以下信息：
 
 <table> 
  <tbody> 

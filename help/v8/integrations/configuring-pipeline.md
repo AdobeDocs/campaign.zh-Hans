@@ -56,7 +56,7 @@ ht-degree: 2%
 在开始此配置之前，请检查您是否拥有：
 
 * Adobe Developer项目
-* 有效的组织ID — 要查找您的组织ID，请参阅[此页面](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}
+* 有效的组织ID — 要查找您的组织ID，请参阅[此页面](https://experienceleague.adobe.com/zh-hans/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}
 * 具有组织访问权限的开发人员
 * Adobe Analytics中的有效触发器配置
 
@@ -66,7 +66,7 @@ ht-degree: 2%
 
 您必须为组织启用触发器集成的Adobe Developer帐户令牌。
 
-在[本页](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}中了解如何创建您的Adobe技术帐户。 请注意，将API添加到Adobe Developer凭据时需要选择&#x200B;**[!UICONTROL Adobe Analytics]**。
+在[本页](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}中了解如何创建您的Adobe技术帐户。 请注意，将API添加到Adobe Developer凭据时需要选择&#x200B;**[!UICONTROL Adobe Analytics]**。
 
 ## 步骤2：配置管道选项 {#configuring-nmspipeline}
 

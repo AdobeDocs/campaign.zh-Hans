@@ -76,7 +76,7 @@ Forms是`xtk:form`类型的实体。 您可以在`xtk:form`架构中查看输入
 
 * 内容管理
 
-  使用此表单类型进行内容管理。 查看此[用例](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}。
+  使用此表单类型进行内容管理。 查看此[用例](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}。
 
   ![](assets/d_ncs_content_form13.png)
 

@@ -50,7 +50,7 @@ ht-degree: 2%
 
 1. 创建新的数据架构，它将集成要使用的自定义表的字段。
 
-   有关详细信息，请参阅[架构引用(xtk:srcSchema)](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}。
+   有关详细信息，请参阅[架构引用(xtk:srcSchema)](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}。
 
    在我们的示例中，我们将创建一个客户模式，它是一个非常简单的表，包含以下字段：ID、名字、姓氏、电子邮件地址、手机号码。 目的是能够向存储在此表中的个人发送电子邮件或短信警报。
 

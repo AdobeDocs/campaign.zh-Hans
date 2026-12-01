@@ -5,7 +5,6 @@ feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
-hide: true
 exl-id: 8d7645bf-1896-4175-b42a-b9ee9a159cc9
 version: Campaign v8
 product_v2:
@@ -40,7 +39,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 06ccaba3943f1d60fe27b2000d45bee19e5c0372
+source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
 workflow-type: tm+mt
 source-wordcount: '544'
 ht-degree: 0%
@@ -75,7 +74,7 @@ Campaign MCP服务器将同事直接连接到Adobe Campaign v8实例。
 
 ## Campaign v8的同事技能 {#cx-coworker-skills}
 
-在Adobe Campaign v8中，“同事”提供了发现营销活动、工作流和投放、构建和监控工作流、创建和更新投放、管理资源、获取性能报表以及探索数据模型的技能。 [查看Campaign v8](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}的所有同事技能。
+在Adobe Campaign v8中，“同事”提供了发现营销活动、工作流和投放、构建和监控工作流、创建和更新投放、管理资源、获取性能报表以及探索数据模型的技能。 [查看Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}的所有同事技能。
 
 
 ## 访问同事 {#access-coworker}
@@ -90,5 +89,5 @@ Campaign Web用户界面中提供了可用于Adobe Campaign v8的协同工作。
 ## 了解详情 {#learn-more}
 
 * [在Campaign Web中使用人工智能](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} — 如何访问同事、详细技能、建议的提示、护栏和常见问题解答。
-* [同事聊天用例： Campaign v8](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有Campaign v8技能、其背后的工具和示例提示。
-* [开始使用同事聊天](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何访问和导航同事聊天，以及每个体验在何处可用。
+* [同事聊天用例： Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有Campaign v8技能、其背后的工具和示例提示。
+* [开始使用同事聊天](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何访问和导航同事聊天，以及每个体验在何处可用。

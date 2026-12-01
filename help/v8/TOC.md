@@ -5,7 +5,7 @@ user-guide-description: Adobe Campaign v8 的产品文档（客户端控制台�
 title: Adobe Campaign v8 文档
 description: Campaign v8 文档
 breadcrumb-title: Campaign v8 文档
-source-git-commit: 06ccaba3943f1d60fe27b2000d45bee19e5c0372
+source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
 workflow-type: tm+mt
 source-wordcount: '1213'
 ht-degree: 83%
@@ -31,7 +31,7 @@ ht-degree: 83%
 + 快速入门 {#new}
   + [Adobe Campaign 入门](start/get-started.md)
   + [关键功能](start/whats-new.md)
-  + {hide-from-toc}[使用AI](start/ai-features.md)
+  + [使用AI](start/ai-features.md)
   + [探索用户界面](start/campaign-ui.md)
   + [连接到 Campaign](start/connect.md)
   + [组件和流程](start/ac-components.md)

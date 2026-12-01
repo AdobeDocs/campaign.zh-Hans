@@ -74,7 +74,7 @@ Campaign MCP服务器将同事直接连接到Adobe Campaign v8实例。
 
 ## Campaign v8的同事技能 {#cx-coworker-skills}
 
-在Adobe Campaign v8中，“同事”提供了发现营销活动、工作流和投放、构建和监控工作流、创建和更新投放、管理资源、获取性能报表以及探索数据模型的技能。 [查看Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}的所有同事技能。
+在Adobe Campaign v8中，“同事”提供了发现营销活动、工作流和投放、构建和监控工作流、创建和更新投放、管理资源、获取性能报表以及探索数据模型的技能。 [查看Campaign v8](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}的所有同事技能。
 
 
 ## 访问同事 {#access-coworker}
@@ -84,10 +84,10 @@ Campaign Web用户界面中提供了可用于Adobe Campaign v8的协同工作。
 * **直接在Campaign Web中：**&#x200B;单击Campaign Web顶部栏中的&#x200B;**[!UICONTROL Ask Coworker]**&#x200B;图标。 Co-worker将在界面右侧的面板中打开，因此您可以在不离开正在处理的页面的情况下提出问题。
 * **在Co-worker应用程序中：**&#x200B;从Adobe CX Enterprise的&#x200B;**[!UICONTROL Quick access]**&#x200B;部分或应用程序菜单中打开Co-worker。 同事将以全页体验打开，其中包含您的对话历史记录、工件和自定义设置。
 
-这两个选项都允许您访问相同的Campaign v8技能。 有关分步说明、屏幕截图和两个选项的比较，请参阅[在Campaign Web中使用人工智能](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"}。
+这两个选项都允许您访问相同的Campaign v8技能。 有关分步说明、屏幕截图和两个选项的比较，请参阅[在Campaign Web中使用人工智能](https://experienceleague.adobe.com/zh-hans/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"}。
 
 ## 了解详情 {#learn-more}
 
-* [在Campaign Web中使用人工智能](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} — 如何访问同事、详细技能、建议的提示、护栏和常见问题解答。
-* [同事聊天用例： Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有Campaign v8技能、其背后的工具和示例提示。
-* [开始使用同事聊天](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何访问和导航同事聊天，以及每个体验在何处可用。
+* [在Campaign Web中使用人工智能](https://experienceleague.adobe.com/zh-hans/docs/campaign-web/v8/start/ai-features){target="_blank"} — 如何访问同事、详细技能、建议的提示、护栏和常见问题解答。
+* [同事聊天用例： Campaign v8](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有Campaign v8技能、其背后的工具和示例提示。
+* [开始使用同事聊天](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何访问和导航同事聊天，以及每个体验在何处可用。

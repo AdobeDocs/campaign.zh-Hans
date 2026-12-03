@@ -5,10 +5,10 @@ user-guide-description: Adobe Campaign v8 的产品文档（客户端控制台�
 title: Adobe Campaign v8 文档
 description: Campaign v8 文档
 breadcrumb-title: Campaign v8 文档
-source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 83%
+source-wordcount: '1279'
+ht-degree: 84%
 ---
 
 # Adobe Campaign v8（控制台）文档 {#campaign-v8}
@@ -241,6 +241,7 @@ ht-degree: 83%
   + [审核记录](reporting/audit-trail.md)
   + 使用报告{#reports}
     + [使用入门](reporting/gs-reporting.md)
+    + [报告最佳实践](reporting/best-practices.md)
     + 创建多维数据集{#cubes}
       + [多维数据集入门](reporting/gs-cubes.md)
       + [创建多维数据集](reporting/cube-indicators.md)
@@ -252,6 +253,23 @@ ht-degree: 83%
       + [投放报告](reporting/delivery-reports.md)
       + [内置量度计算](reporting/metrics-calculation.md)
     + [自定义报告](reporting/custom-reports.md)
+    + 分析人群 {#analyzing-populations}
+      + [什么是描述性分析](reporting/about-descriptive-analysis.md)
+      + [创建第一个描述性分析报告](reporting/using-the-descriptive-analysis-wizard.md)
+      + [管理和配置分析报告](reporting/processing-a-report.md)
+      + [分析报告用例](reporting/use-cases.md)
+    + 创建新报告 {#creating-new-reports}
+      + [创建新报告](reporting/creating-a-new-report.md)
+      + [收集数据进行分析](reporting/collecting-data-to-analyze.md)
+      + [使用上下文](reporting/using-the-context.md)
+      + [创建表](reporting/creating-a-table.md)
+      + [创建图表](reporting/creating-a-chart.md)
+      + [元素布局](reporting/element-layout.md)
+      + [定义条件内容](reporting/defining-a-conditional-content.md)
+      + [高级功能](reporting/advanced-functionalities.md)
+      + [报告的属性](reporting/properties-of-the-report.md)
+      + [配置对报告的访问权限](reporting/configuring-access-to-the-report.md)
+      + [对报告执行操作](reporting/actions-on-reports.md)
 + 集成 {#connect}
   + [将 Campaign 与其他解决方案配合使用](connect/integration.md)
   + Campaign + Experience Platform {#ac-aep}

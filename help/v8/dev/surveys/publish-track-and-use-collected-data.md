@@ -22,9 +22,9 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1152'
+source-wordcount: '1137'
 ht-degree: 1%
 ---
 # 发布、跟踪和使用收集的数据{#publish-track-and-use-collected-data}
@@ -103,7 +103,7 @@ ht-degree: 1%
 
    要导出报表数据，请单击&#x200B;**[!UICONTROL Export]**&#x200B;按钮并选择导出格式。
 
-   有关导出报表数据的更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign){target="_blank"}。
+   有关导出报表数据的详细信息，请参阅[导出报表](../../reporting/actions-on-reports.md#exporting-a-report)。
 
 1. 导出答案
 
@@ -129,7 +129,7 @@ ht-degree: 1%
 
    >[!NOTE]
    >
-   >[此部分](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8文档）中详细介绍了数据导出及其配置阶段。
+   >[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8文档）中详细介绍了数据导出及其配置阶段。
 
 ## 使用收集的数据 {#using-the-collected-data}
 

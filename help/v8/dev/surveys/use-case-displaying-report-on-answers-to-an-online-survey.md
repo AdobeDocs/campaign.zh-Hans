@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '657'
+source-wordcount: '649'
 ht-degree: 1%
 ---
 # 用例：显示在线调查的答案报告{#use-case-displaying-report-on-answers-to-an-online-survey}
@@ -93,7 +93,7 @@ ht-degree: 1%
 
 ## 步骤2 — 创建多维数据集、其度量及其指示器 {#step-2---creating-the-cube--its-measures-and-its-indicators}
 
-然后，可以创建立方并配置其度量：它们将用于创建将在报告中显示的指示器。 有关创建和配置多维数据集的详细信息，请参阅[关于多维数据集](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/reporting/ac-cubes){target="_blank"}。
+然后，可以创建立方并配置其度量：它们将用于创建将在报告中显示的指示器。 有关创建和配置多维数据集的详细信息，请参阅[多维数据集入门](../../reporting/gs-cubes.md)。
 
 在本例中，多维数据集基于先前创建的工作流馈送的列表中的数据。
 

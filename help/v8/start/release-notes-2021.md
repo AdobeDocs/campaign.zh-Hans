@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Optimization
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1644'
+source-wordcount: '1631'
 ht-degree: 97%
 ---
 # 2021 发行说明{#2021-release}
@@ -137,7 +137,7 @@ _2021 年 9 月 7 日_
 
 **改进**
 
-* Flash 生命周期结束后，已从所有相关的 Campaign 功能和组件中删除，并替换为 HTML5。 已删除&#x200B;**量规**&#x200B;类型的图表。 (NEO-30330) [阅读更多](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-chart.html?lang=zh-Hans)
+* Flash 生命周期结束后，已从所有相关的 Campaign 功能和组件中删除，并替换为 HTML5。 已删除&#x200B;**量规**&#x200B;类型的图表。 (NEO-30330) [阅读更多](../reporting/creating-a-chart.md)
 * 在Windows上安装客户端控制台时，安装程序现在会检查是否存在父注册表节点，如果缺少该节点，则会创建一个。 这可防止在启动控制台时出现潜在问题。 (NEO-34854)
 * 已对跟踪签名功能进行改进，以防止出现与第三方工具（电子邮件客户端、Internet 浏览器等） 处理特殊字符的方式相关的错误。 URL 参数现已经过编码。
 

@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '898'
-ht-degree: 7%
+source-wordcount: '884'
+ht-degree: 6%
 ---
 # 使用工作流数据{#how-to-use-workflow-data}
 
@@ -62,7 +62,7 @@ ht-degree: 7%
 
   使用此菜单可访问描述性分析向导，该向导允许您生成有关过渡数据的统计和报告。
 
-  请参阅[Campaign Classic v7文档](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=zh-Hans){target="_blank"}以了解如何使用描述性分析向导。
+  在[本节](../../v8/reporting/about-descriptive-analysis.md)中了解如何使用描述性分析向导。
 
 在执行工作流时清除目标数据。 只能访问最后一个工作表。 您可以配置工作流以使所有工作表保持可访问状态：选中工作流属性中的&#x200B;**[!UICONTROL Keep the result of interim populations between two executions]**&#x200B;选项。
 

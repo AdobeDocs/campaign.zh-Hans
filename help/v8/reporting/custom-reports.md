@@ -24,10 +24,10 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '321'
-ht-degree: 13%
+source-wordcount: '183'
+ht-degree: 0%
 ---
 # 创建自定义报表的关键步骤{#key-steps-to-create-a-report}
 
@@ -35,13 +35,13 @@ ht-degree: 13%
 
 >[!NOTE]
 >
->自定义报表仅限高级用户使用。 Adobe Campaign Classic v7文档中介绍了详细的创建和配置步骤。
+>自定义报表仅限高级用户使用。 下面列出的页面介绍了详细的创建和配置步骤。
 
 要创建、发布和提交数据分析报表，请执行以下步骤：
 
-1. 创建新报告：请参阅[创建新报告](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-new-report.html?lang=zh-Hans){target="_blank"}，
-1. 收集要分析的数据：请参阅[收集要分析的数据](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html?lang=zh-Hans){target="_blank"}，并[使用上下文](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html?lang=zh-Hans){target="_blank"}，
-1. 定义包含活动及其容器的报表内容：请参阅[创建表](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-table.html?lang=zh-Hans){target="_blank"}、[创建图表](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-chart.html?lang=zh-Hans){target="_blank"}和[元素布局](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/element-layout.html?lang=zh-Hans){target="_blank"}，
-1. 配置显示选项：显示类型、共享报告：请参阅[定义条件内容](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/defining-a-conditional-content.html?lang=zh-Hans){target="_blank"}和[配置对报告的访问权限](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=zh-Hans){target="_blank"}，
-1. 发布报告（发布向导）：请参阅[发布报告](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=zh-Hans#publishing-the-report){target="_blank"}，
-1. 转换报告：导出、历史记录、在浏览器中显示：请参阅[对报告的操作](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/actions-on-reports.html?lang=zh-Hans){target="_blank"}。
+1. 创建新报告：请参阅[创建新报告](creating-a-new-report.md)，
+1. 收集要分析的数据：请参阅[收集要分析的数据](collecting-data-to-analyze.md)，并[使用上下文](using-the-context.md)，
+1. 定义包含活动及其容器的报表内容：请参阅[创建表](creating-a-table.md)、[创建图表](creating-a-chart.md)和[元素布局](element-layout.md)，
+1. 配置显示选项：显示类型、共享报告：请参阅[报告显示上下文](configuring-access-to-the-report.md#report-display-context)、[定义条件内容](defining-a-conditional-content.md)和[配置对报告的访问权限](configuring-access-to-the-report.md)，
+1. 发布报告（发布向导）：请参阅[发布报告](configuring-access-to-the-report.md#publishing-the-report)，
+1. 转换报告：导出、历史记录、在浏览器中显示：请参阅[对报告的操作](actions-on-reports.md)。

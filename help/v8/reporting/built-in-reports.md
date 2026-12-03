@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1189'
-ht-degree: 3%
+source-wordcount: '1322'
+ht-degree: 1%
 ---
 # Adobe Campaign内置报告 {#ootb-reports}
 
@@ -48,16 +48,16 @@ ht-degree: 3%
 
 主页上有关键报告的列表，通过它，可快速访问投放数据。 此列表可以根据您的需求进行更改。 您还可以了解如何将自己的报告添加到&#x200B;**[!UICONTROL Reports]**&#x200B;选项卡。
 
-有关这些自定义配置的更多信息，请参阅此[Campaign Classic v7文档](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=zh-Hans){target="_blank"}。
+有关这些自定义配置的更多信息，请参阅[配置对报告的访问权限](configuring-access-to-the-report.md)。 有关正在编辑的报表的其他可能操作，请参阅[对报表的操作](actions-on-reports.md)。
 
 
 ## 访问内置报告 {#access-ootb-reports}
 
 要访问Campaign内置报告，请执行以下操作：
 
-1. 选择Adobe Campaign界面的&#x200B;**[!UICONTROL Reports]**&#x200B;选项卡。
+1. Select Adobe Campaign界面的&#x200B;**[!UICONTROL Reports]**&#x200B;选项卡。
 
-   ![&#x200B; Campaign主页中突出显示的“报告”选项卡，显示内置报告的全局报告列表。](assets/reporting-access-from-home.png)
+   ![ Campaign主页中突出显示的“报告”选项卡，显示内置报告的全局报告列表。](assets/reporting-access-from-home.png)
 
 1. 使用搜索字段筛选显示的报表。
 
@@ -77,6 +77,13 @@ ht-degree: 3%
 
 ![突出显示报告链接的列表仪表板以访问列表报告。](assets/reporting-on-offer.png)
 
+
+## 数据新鲜度和电子邮件投放率 {#data-freshness}
+
+投放报告基于投放日志和计数器，并且不会同时刷新：
+
+* 投放日志每小时从中间源实例复制到营销实例，计数器每10分钟更新一次。 因此，报表中显示的数据可能会稍微延迟，具体取决于其来源。
+* 当电子邮件反馈由[电子邮件反馈服务(EFS)](../send/send.md#email-feedback-service)处理时，电子邮件投放的&#x200B;**[!UICONTROL Success]**&#x200B;比率从0%开始并可以先隐藏。 它会随着电子邮件服务提供商报告消息状态而增加。 硬退回不会立即更改速率（日志为&#x200B;**失败**），临时退回也不会更改它，成功的重试会增加它（日志为&#x200B;**已发送**）。
 
 ## 投放报告 {#reports-on-deliveries}
 

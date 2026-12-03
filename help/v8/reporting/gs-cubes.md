@@ -26,10 +26,10 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '529'
-ht-degree: 13%
+source-wordcount: '565'
+ht-degree: 12%
 ---
 # Campaign Analytics报告入门 {#gs-cube}
 
@@ -40,6 +40,11 @@ Adobe Campaign附带直观的数据探索工具，可用于创建动态报表。
 您可以扩展数据库探索和分析能力，同时使最终用户更容易配置报告和表：他们只需在创建其报告或表时选择现有（已经过完全配置）多维数据集，以处理计算、度量和统计。
 
 多维数据集用于生成某些内置报告，包括[投放报告](delivery-reports.md)（投放跟踪、点击次数、打开次数等）。
+
+>[!NOTE]
+>
+>根据您的数据拓扑（FDA或FFDA），可以将多维数据集存储在Snowflake中，这可以提高分析查询的性能。 单个多维数据集不能合并来自本地数据库和Snowflake的数据。
+
 
 创建和配置多维数据集后，报告查询框和 Web 应用程序中即会使用这些多维数据集。 它们可以在数据透视表中使用和操作。
 

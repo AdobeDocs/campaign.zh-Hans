@@ -29,10 +29,10 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '198'
-ht-degree: 7%
+source-wordcount: '171'
+ht-degree: 8%
 ---
 # 模拟跟踪{#simulation-tracking}
 
@@ -44,12 +44,12 @@ ht-degree: 7%
 
 您可以保存这些结果，并在必要时通过创建结果的描述性分析导出这些结果。 要执行此操作，请在结果窗口中单击相应的链接。
 
-有关描述性分析助理的详细信息，请参阅[本节](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis){target="_blank"}。
+有关描述性分析助理的详细信息，请参阅[本节](../reporting/about-descriptive-analysis.md)。
 
 ![“模拟结果”选项卡，包含按优惠划分的建议以及结果描述性分析链接](assets/offer_simulation_012.png)
 
 数据透视表可快速查看每个排名的选件细分。 与Adobe Campaign中的所有报告一样，您可以在Web浏览器中导出、打印、存档或显示报告。
 
-如需详细信息，请参阅[此小节](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/reporting/creating-new-reports/actions-on-reports){target="_blank"}。
+如需详细信息，请参阅[此小节](../reporting/actions-on-reports.md)。
 
 ![模拟仪表板，按等级划分优惠报告，带有优惠等级表、饼图和导出工具栏](assets/offer_simulation_013.png)

@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Reporting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '460'
-ht-degree: 8%
+source-wordcount: '434'
+ht-degree: 6%
 ---
 # 报告入门{#gs-ac-reports}
 
@@ -43,7 +43,7 @@ Adobe Campaign提供本页中列出的一组报表工具。
 
 * **动态报告**
 
-  动态报告与Campaign Web UI配合使用，提供完全可自定义的实时报告来衡量营销活动的影响。 它增加了对轮廓数据的访问，除打开数和点击数等功能性电子邮件营销活动数据外，还支持按轮廓维度（如性别、城市和年龄）进行人口统计分析。 请参阅[Web UI v7文档](https://experienceleague.adobe.com/docs/campaign-web/v8/reports/dynamic-reporting/get-started-reporting.html?lang=zh-Hans){target="_blank"}。
+  动态报告与Campaign Web UI配合使用，提供完全可自定义的实时报告来衡量营销活动的影响。 它增加了对轮廓数据的访问，除打开数和点击数等功能性电子邮件营销活动数据外，还支持按轮廓维度（如性别、城市和年龄）进行人口统计分析。 请参阅[Web UI v7文档](https://experienceleague.adobe.com/docs/campaign-web/v8/reports/dynamic-reporting/get-started-reporting.html){target="_blank"}。
 
 * **多维数据集**
 
@@ -75,10 +75,10 @@ Adobe Campaign提供本页中列出的一组报表工具。
 
   ![描述性分析向导表配置，其中变量定义对话框从“添加”打开](assets/desc-analysis-report.png)
 
-  [Campaign Classic v7文档](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=zh-Hans){target="_blank"}中提供了Campaign描述性分析报告。
+  [此部分](about-descriptive-analysis.md)中介绍了促销活动描述性分析报告。
 
 * **自定义报告**
 
   使用Adobe Campaign创建有关数据库中数据的报表。 创建这些组件后，可在相应的上下文中访问它们。
 
-  有关创建报告的步骤详情，请参阅[Campaign Classic v7文档](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign.html?lang=zh-Hans){target="_blank"}。 高级用户可自行创建个性化报表。
+  创建报告的步骤详见[创建自定义报告的关键步骤](custom-reports.md)。 高级用户可自行创建个性化报表。

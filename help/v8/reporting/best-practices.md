@@ -126,7 +126,7 @@ if(string(ctx@_historyId)!==""))
 
   要快速查找已编制索引的字段，请在Adobe Campaign界面中查看列的名称：如果字段已编制索引，排序箭头将以红色加下划线。
 
-  有关索引的更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}。
+  有关索引的更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}。
 
 * 确保报告可扩展：数据量可能会随着时间的推移而显着增加。
 

@@ -102,9 +102,9 @@ document.nl_waitBeforeRender = true;
 
 若要应用对配置所做的更改，需要重新启动&#x200B;**nlserver**&#x200B;服务。
 
-要了解有关&#x200B;**serverConf.xml**&#x200B;文件的详细信息，请参阅[此部分](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}。
+要了解有关&#x200B;**serverConf.xml**&#x200B;文件的详细信息，请参阅[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}。
 
-要了解有关&#x200B;**nlserver**&#x200B;服务的更多信息，请参阅[此部分](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}。
+要了解有关&#x200B;**nlserver**&#x200B;服务的更多信息，请参阅[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}。
 
 ## 打印报表 {#printing-a-report}
 

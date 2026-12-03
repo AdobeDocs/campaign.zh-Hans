@@ -69,7 +69,7 @@ ht-degree: 3%
 
 * **[!UICONTROL Anonymous access]**：此选项启用对报告的无限制访问。 但是，操作是不可能的。
 
-  “webapp”技术操作员的权限用于显示报表元素。 在本节[&#128279;](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}中了解更多。
+  “webapp”技术操作员的权限用于显示报表元素。 在本节[&#128279;](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}中了解更多。
 
 * **[!UICONTROL Access control]**：此选项允许Adobe Campaign操作员在登录后访问它。
 * **[!UICONTROL Specific account]**：此选项允许您使用在&#x200B;**[!UICONTROL Operator]**&#x200B;字段中选择的操作员的权限执行报告。
@@ -86,7 +86,7 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->有关Campaign中网页本地化的详细信息，请参阅[此部分](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"}（Campaign v8文档）。
+>有关Campaign中网页本地化的详细信息，请参阅[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"}（Campaign v8文档）。
 
 ## 个性化HTML呈现 {#personalizing-html-rendering}
 

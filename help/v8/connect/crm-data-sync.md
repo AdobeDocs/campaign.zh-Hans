@@ -57,7 +57,7 @@ Adobe Campaign与CRM之间的数据同步由&#x200B;**CRM Connector**&#x200B;工
 
 ![CRM连接器类型列表，具有从CRM导入、导出到CRM、导入CRM中删除的对象和删除对象](assets/crm-remote-op.png)
 
-选择与要配置同步的CRM匹配的外部帐户，然后选择要同步的对象：帐户、商机、潜在客户、联系人等。
+Select与要配置同步的CRM匹配的外部帐户，然后选择要同步的对象：帐户、商机、潜在客户、联系人等。
 
 已选择联系人的Salesforce CRM的![CRM连接器远程对象列表](assets/crm-remote-obj.png)
 
@@ -69,7 +69,7 @@ Adobe Campaign与CRM之间的数据同步由&#x200B;**CRM Connector**&#x200B;工
 
 ![使用用户CRM连接器、Select文件夹导入工作流，用户更新并保存上次用户更新活动](assets/crm-wf-import.png)
 
-1. 选择&#x200B;**[!UICONTROL Import from the CRM]**&#x200B;操作。
+1. Select **[!UICONTROL Import from the CRM]**&#x200B;操作。
 1. 在&#x200B;**[!UICONTROL Remote object]**&#x200B;下拉列表中，选择要导入的对象。 此对象与连接器配置期间在Adobe Campaign中创建的表之一匹配。
 1. 在&#x200B;**[!UICONTROL Remote fields]**&#x200B;部分中，输入要导入的字段。
 
@@ -93,7 +93,7 @@ Adobe Campaign与CRM之间的数据同步由&#x200B;**CRM Connector**&#x200B;工
    >
    >在[过滤数据](#filtering-data)中详细说明了与数据过滤模式相关的限制。
 
-1. 选择&#x200B;**[!UICONTROL Use automatic index...]**&#x200B;选项以根据日期及其上次修改自动管理CRM和Adobe Campaign之间的增量对象同步。
+1. 使用Select的&#x200B;**[!UICONTROL Use automatic index...]**&#x200B;选项，根据日期和上次修改时间，自动管理CRM和Adobe Campaign之间的增量对象同步。
 
    有关详细信息，请参阅[管理变量](#variable-management)。
 
@@ -169,7 +169,7 @@ Adobe Campaign与CRM之间的数据同步由&#x200B;**CRM Connector**&#x200B;工
 
 ![CRM导出工作流：计划程序，查询要导出的潜在客户，导出潜在客户MsCrm连接器并更新潜在客户](assets/crm-export-diagram.png)
 
-1. 选择&#x200B;**[!UICONTROL Export to CRM]**&#x200B;操作。
+1. Select **[!UICONTROL Export to CRM]**&#x200B;操作。
 1. 转到&#x200B;**[!UICONTROL Remote object]**&#x200B;下拉列表并选择要导出的对象。 此对象与连接器配置期间在Adobe Campaign中创建的表之一匹配。
 
    >[!CAUTION]
@@ -230,7 +230,7 @@ Adobe Campaign与CRM之间的数据同步由&#x200B;**CRM Connector**&#x200B;工
 
 您可以将CRM中删除的对象导入Adobe Campaign。
 
-1. 选择&#x200B;**[!UICONTROL Import objects deleted in the CRM]**&#x200B;操作。
+1. Select **[!UICONTROL Import objects deleted in the CRM]**&#x200B;操作。
 1. 转到&#x200B;**[!UICONTROL Remote object]**&#x200B;下拉列表并选择进程涉及的对象。 此对象与连接器配置期间在Adobe Campaign中创建的表之一匹配。
 1. 指定要在&#x200B;**[!UICONTROL Start date]**&#x200B;和&#x200B;**[!UICONTROL End date]**&#x200B;字段中考虑的删除时段（包含日期）。
 

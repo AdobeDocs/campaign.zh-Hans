@@ -96,7 +96,7 @@ ht-degree: 6%
 
 >[!NOTE]
 >
->作为托管Cloud Services用户，退回邮箱的配置由Adobe执行。
+>作为Managed Cloud Services用户，Adobe会执行退回邮箱的配置。
 
 ## 退回邮件鉴别 {#bounce-mail-qualification}
 

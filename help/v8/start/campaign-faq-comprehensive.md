@@ -52,7 +52,7 @@ Adobe Campaign v8是一个功能强大的跨渠道营销自动化平台，可帮
 
 **关键功能：**&#x200B;多渠道营销活动管理、受众细分和定位、工作流自动化、大规模个性化、实时和批量消息传递、报告和分析、与[!DNL Adobe CX Enterprise]集成。
 
-**是什么使得v8独一无二：**&#x200B;云原生架构（仅限托管云服务）、由Snowflake数据库提供支持的企业级性能、自动升级、增强的安全性，以及与Adobe Experience Platform的双向集成。
+**是什么使得v8独一无二：**&#x200B;云原生架构（仅限Managed Cloud Services）、由Snowflake数据库提供支持的企业级性能、自动升级、增强的安全性，以及与Adobe Experience Platform的双向集成。
 
 **非常适用于：**&#x200B;跨多个渠道和客户接触点管理复杂、大量营销活动的企业营销团队。
 
@@ -154,7 +154,7 @@ Campaign提供了多种定位方法以便为消息选择正确的受众：
 **5个关键步骤：**
 
 1. **创建投放** — 从电子邮件模板开始或从头开始创建
-2. **定义受众** — 使用查询、列表或工作流选择收件人
+2. **定义受众** — 使用查询、列表或工作流的Select收件人
 3. **设计内容** — 使用电子邮件设计器创建包含个性化字段的邮件
 4. **发送测试验证** — 验证跨设备和电子邮件客户端的渲染和内容
 5. **分析和发送** — 运行投放分析以检查错误，然后发送电子邮件
@@ -187,7 +187,7 @@ Campaign提供了多种定位方法以便为消息选择正确的受众：
 
 **关键集成：** Adobe Experience Platform （统一配置文件、实时数据）、Adobe Analytics （性能衡量）、Adobe Target （个性化）、Adobe Experience Manager （内容管理）、Adobe Audience Manager （受众区段）。
 
-**安装程序：**&#x200B;需要Adobe IMS身份验证，已为Campaign v8托管云服务自动配置。
+**安装程序：**&#x200B;需要Adobe IMS身份验证，已为Campaign v8 Managed Cloud Services自动配置。
 
 **相关主题：**
 
@@ -231,7 +231,7 @@ Campaign v8仅&#x200B;**可用**&#x200B;作为托管Cloud Service，不能部署
 
 ## 升级次数 {#upgrades}
 
-了解如何检查您的Campaign版本、了解升级过程并随时了解新版本。 Campaign v8托管云服务以最小的中断自动处理升级。
+了解如何检查您的Campaign版本、了解升级过程并随时了解新版本。 Campaign v8 Managed Cloud Services以最少的中断自动处理升级。
 
 +++ 我的 Campaign 是什么版本？
 
@@ -245,7 +245,7 @@ Adobe Campaign 会定期更新。 每年都会发布包含新功能、改进和�
 
 这种定期更新旨在让您掌握最新、最充分的信息，保持环境的安全，并改进您对我们产品的体验。 这就是为什么我们认为运行最新版本的 Adobe Campaign 至关重要的原因。
 
-**注意：**&#x200B;作为Managed Cloud Services用户，您的实例已由Adobe升级为新版本。
+**注意：**&#x200B;作为Managed Cloud Services用户，您的实例已由Adobe使用新版本升级。
 
 了解有关[Campaign版本和升级的详细信息](upgrades.md)。
 
@@ -260,7 +260,7 @@ Adobe Campaign 会定期更新。 每年都会发布包含新功能、改进和�
 * **Adobe优先产品更新** - [订阅](https://www.adobe.com/cn/subscription/priority-product-update.html){target="_blank"}电子邮件通知
 * **Campaign社区** — 加入[讨论](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community?profile.language=zh-Hans){target="_blank"}了解早期更新
 
-作为托管Cloud Services用户，Adobe可处理升级并协调与您之间的计时。
+作为Managed Cloud Services用户，Adobe会处理升级并协调与您之间的计时。
 
 **相关主题：**
 
@@ -279,7 +279,7 @@ Adobe Campaign 会定期更新。 每年都会发布包含新功能、改进和�
 * **增强的性能** — 优化数据库和工作流、更好的可扩展性、更可靠的操作
 * **新功能** — 最新功能，改进了[!DNL CX Enterprise]集成，现代UI增强
 
-Adobe强烈建议运行最新版本。 作为托管云服务客户，升级由Adobe以最低的中断执行。
+Adobe强烈建议运行最新版本。 作为Managed Cloud Services客户，升级由Adobe以最低的中断执行。
 
 **相关主题：**
 
@@ -289,7 +289,7 @@ Adobe强烈建议运行最新版本。 作为托管云服务客户，升级由Ad
 
 +++ 升级的流程和时间线是什么？
 
-作为托管云服务客户，Adobe管理整个升级过程，并将对运营的影响降至最低。
+作为Managed Cloud Services客户，Adobe管理整个升级过程，并将对您的操作影响降至最低。
 
 **进程：**
 
@@ -369,7 +369,7 @@ Campaign v8是Adobe的平台，非常适合需要大量促销活动（每小时2
 
 没有。 Campaign v8作为&#x200B;**托管Cloud Service**&#x200B;独家提供，完全由Adobe托管。
 
-**托管云服务的主要优势：**
+**Managed Cloud Services的主要优势：**
 
 * 卓越的性能和可扩展性
 * 自动升级 — 始终为最新版本
@@ -414,7 +414,7 @@ Campaign v8通过增强功能提供了大多数v7/Standard功能，但某些术�
 
 **在v8中不可用：**
 
-* 内部部署/混合部署（仅限托管式云服务）
+* 内部部署/混合部署（仅限Managed Cloud Services）
 * 直接数据库访问（使用API）
 * 手动基础架构管理（由Adobe管理）
 
@@ -967,7 +967,7 @@ Adobe Campaign 包括在不同的应用程序服务器模块之间编排所有�
 **安装模式：**
 
 1. **调度程序** — 定义频率（例如，“每个星期一上午9点”）
-2. **查询** — 选择具有动态条件的目标受众
+2. **查询** — 具有动态条件的Select目标受众
 3. **扩充**（可选） — 添加个性化数据
 4. **投放** — 配置您的消息（电子邮件、短信、推送）
 5. **结束** — 工作流完成并等待下一次计划运行
@@ -1199,7 +1199,7 @@ Campaign控制面板是一个基于Web的管理界面，通过跨Campaign实例�
 
 * **仅限管理员用户** -控制面板仅限具有管理员权限的用户
 * **Adobe IMS身份验证** — 使用您的Adobe ID通过[!DNL CX Enterprise]访问
-* **Campaign v8托管云服务** — 仅适用于托管实例
+* **Campaign v8 Managed Cloud Services** — 仅适用于托管的实例
 
 **其他资源：**
 
@@ -1336,7 +1336,7 @@ Campaign v8支持到主要企业数据库系统（云数据库、企业数据库
 
 1. 打开Campaign客户端控制台
 2. 转到&#x200B;**[!UICONTROL File]**&#x200B;菜单
-3. 选择&#x200B;**[!UICONTROL Clear the local cache...]**
+3. Select **[!UICONTROL Clear the local cache...]**
 4. 出现提示时确认操作
 5. 重新启动客户端控制台
 
@@ -1455,7 +1455,7 @@ Campaign会根据您的需求和技术专业知识提供多种报告选项：内
 * 投放统计和参与模式
 * 自定义字段值和数据质量量度
 
-**如何创建：**&#x200B;选择任何列表或查询结果→右键单击→ **[!UICONTROL Actions > Analyze]** →选择分析类型（定性或定量）→配置显示选项→生成报告。
+**如何创建：** Select任何列表或查询结果→右键单击→ **[!UICONTROL Actions > Analyze]** →选择分析类型（定性或定量）→配置显示选项→生成报告。
 
 **共享：**&#x200B;将报告导出到Excel/PDF或保存到&#x200B;**[!UICONTROL Reports]**&#x200B;文件夹，以便具有相应权限的团队访问。
 
@@ -1552,7 +1552,7 @@ Campaign会根据您的需求和技术专业知识提供多种报告选项：内
 **如何导出：**
 
 * **客户端控制台：**&#x200B;打开报告→单击&#x200B;**[!UICONTROL Export]**&#x200B;按钮→选择格式→保存文件
-* **Web UI：**&#x200B;打开仪表板→单击导出图标→选择格式→下载
+* **Web UI：**&#x200B;打开仪表板→单击Select格式→导出图标→下载
 * **自动导出：**&#x200B;使用工作流和导出活动安排定期导出
 
 **最佳实践：**
@@ -1693,7 +1693,7 @@ Campaign API允许您以编程方式控制工作流：开始、暂停/恢复、�
 
 **需要时：**&#x200B;添加字段、创建/扩展表、修改字段属性、添加/删除链接、创建索引。
 
-**重要信息：**&#x200B;请先备份，在开发环境中测试，为大型更改规划停机时间，与Adobe支持（托管云服务）协调，请注意，某些更改可能会导致数据丢失。
+**重要信息：**&#x200B;请先备份，在开发环境中测试，为大型更改规划停机时间，与Adobe支持(Managed Cloud Services)协调，请注意，某些更改可能会导致数据丢失。
 
 
 **相关主题：**

@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
 workflow-type: tm+mt
-source-wordcount: '418'
+source-wordcount: '414'
 ht-degree: 9%
 ---
 # 创建新 Web 应用程序{#creating-a-new-web-application}
@@ -41,7 +41,7 @@ ht-degree: 9%
 
 在创建过程中选择Web应用程序类型。
 
-转到&#x200B;**营销活动**&#x200B;选项卡并选择&#x200B;**[!UICONTROL Web Applications]**&#x200B;菜单。 单击 **[!UICONTROL Create]** 按钮。 选择要使用的Web应用程序模板：
+转到&#x200B;**营销活动**&#x200B;选项卡并选择&#x200B;**[!UICONTROL Web Applications]**&#x200B;菜单。 单击 **[!UICONTROL Create]** 按钮。 Select要使用的Web应用程序模板：
 
 ![带有“创建”按钮的Web应用程序列表以及包含新登陆页和新Web表单的模板列表](assets/webapp_create_from_campaign.png)
 
@@ -73,7 +73,7 @@ ht-degree: 9%
 
 1. Facebook应用程序
 
-   借助&#x200B;**社交营销**&#x200B;选项，Adobe Campaign允许您在Facebook应用程序中发布个性化内容。 如需详细信息，请参阅[此小节](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/integrating-with-social-media/about-social-marketing){target="_blank"}。
+   借助&#x200B;**社交营销**&#x200B;选项，Adobe Campaign允许您在Facebook应用程序中发布个性化内容。 如需详细信息，请参阅[此小节](https://experienceleague.adobe.com/en/docs/campaign-classic/using/about-social-marketing){target="_blank"}。
 
    >[!CAUTION]
    >

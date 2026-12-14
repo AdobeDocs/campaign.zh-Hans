@@ -5,10 +5,10 @@ user-guide-description: Adobe Campaign v8 的产品文档（客户端控制台�
 title: Adobe Campaign v8 文档
 description: Campaign v8 文档
 breadcrumb-title: Campaign v8 文档
-source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1280'
-ht-degree: 84%
+source-wordcount: '1386'
+ht-degree: 85%
 ---
 
 # Adobe Campaign v8（控制台）文档 {#campaign-v8}
@@ -93,6 +93,23 @@ ht-degree: 84%
     + [个性化产品建议券](send/personalized-coupons.md)
     + [生成个性化 PDF 文档](send/generating-personalized-pdf-documents.md)
     + [自定义表情符号列表](send/customizing-emoticon-list.md)
+    + {hide-from-toc}[预处理指令](delivery/pre-processing-instructions.md)
+  + 使用种子地址 {#using-seed-addresses}
+    + [用例：根据条件选择种子地址](delivery/use-case-selecting-seed-addresses-on-criteria.md)
+    + [用例：配置字段替换](delivery/use-case-configuring-the-field-substitution.md)
+  + A/B 测试 {#a-b-testing}
+    + [A/B 测试入门](delivery/get-started-a-b-testing.md)
+    + [配置 A/B 测试](delivery/configuring-a-b-testing.md)
+    + 用例 {#use-case}
+      + [关于此用例](delivery/a-b-testing-use-case.md)
+      + [创建定位工作流](delivery/a-b-testing-uc-targeting-workflow.md)
+      + [配置人群样本](delivery/a-b-testing-uc-population-samples.md)
+      + [创建投放模板](delivery/a-b-testing-uc-delivery-templates.md)
+      + [配置投放](delivery/a-b-testing-uc-configuring-deliveries.md)
+      + [创建脚本](delivery/a-b-testing-uc-script.md)
+      + [定义最终投放](delivery/a-b-testing-uc-final-delivery.md)
+      + [启动工作流](delivery/a-b-testing-uc-start-workflow.md)
+      + [分析结果](delivery/a-b-testing-uc-analyzing.md)
   + 验证和发送投放 {#validate}
     + [预览和校样](send/preview-and-proof.md)
     + [投放分析](send/delivery-analysis.md)
@@ -116,6 +133,20 @@ ht-degree: 84%
       + [收集和处理事件](send/event-processing.md)
       + [了解事件描述](send/event-description.md)
       + [发送和监测消息](send/delivery-execution.md)
+  + 服务和订阅 {#subscriptions-and-referrals}
+    + [管理订阅](delivery/managing-subscriptions.md)
+    + [病毒式营销和社交媒体营销](delivery/viral-and-social-marketing.md)
+  + 内容管理模块 {#content-management}
+    + [关于内容管理](delivery/about-content-management.md)
+    + [内容管理者资源和原则](delivery/content-manager-resources-and-principles.md)
+    + [用例：创建内容管理](delivery/use-case-creating-content-management.md)
+    + [数据架构](delivery/data-schemas.md)
+    + [输入表单](delivery/input-forms.md)
+    + [格式化](delivery/formatting.md)
+    + [发布模板](delivery/publication-templates.md)
+    + [使用内容模板](delivery/using-a-content-template.md)
+    + [丰富内容](delivery/enriching-content.md)
+    + [通过工作流实现自动化](delivery/automating-via-workflows.md)
 + 用户档案和受众 {#audience}
   + [轮廓和受众入门](audiences/gs-audiences.md)
   + [使用受众](start/audiences.md)

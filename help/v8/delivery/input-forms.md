@@ -105,7 +105,7 @@ XPath是一种语法，允许您在XML文档的树中查找节点。
 
 控件彼此相对的排列方式类似于HTML表格中使用的排列方式，可以将控件划分为若干列、交错元素或指定可用空间的占用。 但是，请记住，格式设置仅授权分配比例；您不能为对象指定固定维度。
 
-有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms#formatting){target="_blank"}（Campaign v8文档）。
+有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/forms#formatting){target="_blank"}（Campaign v8文档）。
 
 ## 列表类型控件 {#list-type-controls}
 
@@ -214,7 +214,7 @@ XPath是一种语法，允许您在XML文档的树中查找节点。
 
 容器允许您对一组控件进行分组。 它们通过&#x200B;**`<container>`**&#x200B;元素存在。 它们已用于格式化多个列中的控件以及选项卡列表的控件。
 
-有关容器以及如何在输入表单中使用这些容器的更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms#containers){target="_blank"}（Campaign v8文档）。
+有关容器以及如何在输入表单中使用这些容器的更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/forms#containers){target="_blank"}（Campaign v8文档）。
 
 ## 编辑窗体 {#editing-forms}
 

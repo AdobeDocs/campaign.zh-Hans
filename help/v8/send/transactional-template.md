@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
 workflow-type: tm+mt
-source-wordcount: '1491'
+source-wordcount: '1489'
 ht-degree: 0%
 ---
 # 创建并发布事务性消息传递模板{#template-transactional-messages}
@@ -57,7 +57,7 @@ ht-degree: 0%
    ![包含Android、直邮、电子邮件、iOS和移动事务消息模板的投放模板列表](assets/messagecenter_create_model_002.png)
 
 1. 根据需要更改其标签。
-1. 选择与要发送的消息匹配的事件类型。 必须预先创建预定由Adobe Campaign处理的事件类型。 [了解详情](../send/transactional.md#create-event-types)
+1. Select与您要发送的消息匹配的事件类型。 必须预先创建预定由Adobe Campaign处理的事件类型。 [了解详情](../send/transactional.md#create-event-types)
 
    ![新事务性消息投放窗口中的事件类型下拉列表，其中列出了购买和命令事件类型](assets/messagecenter_create_model_003.png)
 
@@ -113,7 +113,7 @@ ht-degree: 0%
 
    ![已填写标签、电子邮件和外部标识符字段的种子地址对话框](assets/messagecenter_create_seed_2.png)
 
-1. 插入测试数据。 [请参阅Campaign Classic v7文档以了解有关个性化数据的更多信息](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/transactional-messaging/message-templates/testing-message-templates#personalization-datal){target="_blank"}
+1. 插入测试数据。 [请参阅Campaign Classic v7文档以了解有关个性化数据的更多信息](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
    ![种子地址对话框，内容部分中的测试数据以XML形式写入事件上下文](assets/messagecenter_create_custo_3.png)
 
@@ -152,7 +152,7 @@ This information enables you to personalize message content using personalizatio
 
    ![打开测试个性化菜单并选择种子地址的“预览”选项卡](assets/messagecenter_preview_1.png)
 
-1. 选择之前创建的种子地址以显示个性化消息。
+1. Select之前创建的种子地址，以显示个性化消息。
 
    ![种子地址选择对话框和显示个性化消息内容的预览](assets/messagecenter_create_seed_7.png)
 
@@ -246,7 +246,7 @@ Publication lets you automatically create two message templates on the execution
 要取消发布事务型消息模板，请执行以下步骤。
 
 1. 浏览到&#x200B;**[!UICONTROL Message Center > Transactional message templates]**&#x200B;文件夹。
-1. 选择要取消发布的模板。
+1. Select要取消发布的模板。
 1. 单击 **[!UICONTROL Unpublish]**。
 1. 单击 **[!UICONTROL Start]**。
 

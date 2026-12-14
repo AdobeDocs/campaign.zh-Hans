@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '3152'
+source-wordcount: '3138'
 ht-degree: 0%
 ---
 # 向 Web 窗体添加字段{#adding-fields-to-a-web-form}
@@ -68,7 +68,7 @@ ht-degree: 0%
 
 ![字段创建向导提供回答问题、编辑收件人、添加变量和导入现有问题的功能](assets/s_ncs_admin_survey_add_field_menu.png)
 
-选择要创建的字段类型：您可以选择在数据库中添加字段、添加变量，或者导入一组在其他表单中创建并在容器中收集的字段。
+Select要创建的字段类型：您可以选择在数据库中添加字段或变量，或者导入一组在其他表单中创建并在容器中收集的字段。
 
 单击&#x200B;**[!UICONTROL Next]**&#x200B;并选择要导入的存储字段或变量，或容器。
 
@@ -151,7 +151,7 @@ ht-degree: 0%
 
 ![页面编辑器工具栏菜单选择控件，带有组合框、复选框、单选按钮、多选、日期、网格](assets/s_ncs_admin_survey_create_dropdown.png)
 
-选择答案存储模式并确认您的选择。
+Select答案存储模式并确认您的选择。
 
 在&#x200B;**[!UICONTROL General]**&#x200B;选项卡的下部定义列表的标签和值。 如果信息存储在数据库的现有字段中并且是枚举字段，则可以通过单击&#x200B;**[!UICONTROL Initialize the list of values from the database]**&#x200B;自动填写值，如下所示：
 
@@ -181,7 +181,7 @@ ht-degree: 0%
 
 要将复选框添加到表单，请单击页面编辑器工具栏中的&#x200B;**[!UICONTROL Selection controls > Checkbox...]**&#x200B;图标。
 
-选择答案存储模式并确认您的选择。
+Select答案存储模式并确认您的选择。
 
 在&#x200B;**[!UICONTROL General]**&#x200B;选项卡的&#x200B;**[!UICONTROL Label]**&#x200B;字段中输入框的标签。
 
@@ -332,7 +332,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->[此页面](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions){target="_blank"}中详细介绍了信息服务。
+>[此页面](../../delivery/managing-subscriptions.md)中详细介绍了信息服务。
 
 用户通过选中相关选项来订阅服务。
 

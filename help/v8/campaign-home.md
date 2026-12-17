@@ -25,16 +25,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: dcaf4715ba4db2f22764577c250136627442ba5c
 workflow-type: tm+mt
-source-wordcount: '504'
-ht-degree: 43%
+source-wordcount: '576'
+ht-degree: 38%
 ---
 # Adobe Campaign v8（控制台）文档 {#campaign-documentation}
 
 ## 新增功能
 
 概要了解 Adobe Campaign v8（客户端控制台）产品和文档中的最新增强功能！ 有关功能、改进和修复的完整列表，请查看详细的[发行说明](start/release-notes.md)。 请访问[文档更新](start/documentation-updates.md)页面，及时了解我们文档的最新更改。
+
+要了解有关Campaign Classic v7内部部署和混合部署的更多信息，请参阅[Campaign Classic v7文档](https://experienceleague.adobe.com/en/docs/campaign-classic/using/campaign-classic-home){target="_blank"}。
 
 >[!BEGINTABS]
 
@@ -43,6 +45,13 @@ ht-degree: 43%
 Adobe Campaign 最新版本现已上线。 请阅读发行说明，了解更多详细信息。
 
 [![image](assets/do-not-localize/learn-more-button.svg)](start/release-notes.md)
+
+
+>Campaign v8中的[!TAB 同事]
+
+您现在可以将&#x200B;**Adobe Co-worker**&#x200B;与Campaign v8一起使用。 使用日常语言要求查找营销活动、工作流和投放，构建和监控工作流，创建和更新投放，以及探索数据模型，并在进行任何更改之前获得您的批准。
+
+[![image](assets/do-not-localize/learn-more-button.svg)](start/coworker.md)
 
 
 >[!TAB 全新 Campaign Web 用户界面]

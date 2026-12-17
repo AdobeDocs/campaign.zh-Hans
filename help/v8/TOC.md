@@ -5,9 +5,9 @@ user-guide-description: Adobe Campaign v8 的产品文档（客户端控制台�
 title: Adobe Campaign v8 文档
 description: Campaign v8 文档
 breadcrumb-title: Campaign v8 文档
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: dcaf4715ba4db2f22764577c250136627442ba5c
 workflow-type: tm+mt
-source-wordcount: '1386'
+source-wordcount: '1384'
 ht-degree: 85%
 ---
 
@@ -32,7 +32,7 @@ ht-degree: 85%
 + 快速入门 {#new}
   + [Adobe Campaign 入门](start/get-started.md)
   + [关键功能](start/whats-new.md)
-  + [使用AI](start/ai-features.md)
+  + [Coworker](start/coworker.md)
   + [探索用户界面](start/campaign-ui.md)
   + [连接到 Campaign](start/connect.md)
   + [组件和流程](start/ac-components.md)
@@ -416,7 +416,7 @@ ht-degree: 85%
       + [控制工作流](dev/api/controlling-a-workflow.md)
       + [触发信号活动](dev/api/triggering-a-signal-activity.md)
 + API文档 {#api-documentation}
-  + [Campaign API文档>](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-api/home)
+  + [Campaign API文档>](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + 其他资源 {#resources}
   + [Campaign技术说明>](https://experienceleague.adobe.com/zh-hans/docs/campaign/technotes-ac/technotes-home)
   + [Campaign Web用户界面文档>](https://experienceleague.adobe.com/zh-hans/docs/campaign-web/v8/campaign-web-home)

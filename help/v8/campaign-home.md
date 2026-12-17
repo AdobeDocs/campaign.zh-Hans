@@ -47,7 +47,7 @@ Adobe Campaign 最新版本现已上线。 请阅读发行说明，了解更多�
 [![image](assets/do-not-localize/learn-more-button.svg)](start/release-notes.md)
 
 
->Campaign v8中的[!TAB 同事]
+>[!TAB Campaign v8中的 同事]
 
 您现在可以将&#x200B;**Adobe Co-worker**&#x200B;与Campaign v8一起使用。 使用日常语言要求查找营销活动、工作流和投放，构建和监控工作流，创建和更新投放，以及探索数据模型，并在进行任何更改之前获得您的批准。
 

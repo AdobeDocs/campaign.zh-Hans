@@ -36,7 +36,7 @@ ht-degree: 38%
 
 概要了解 Adobe Campaign v8（客户端控制台）产品和文档中的最新增强功能！ 有关功能、改进和修复的完整列表，请查看详细的[发行说明](start/release-notes.md)。 请访问[文档更新](start/documentation-updates.md)页面，及时了解我们文档的最新更改。
 
-要了解有关Campaign Classic v7内部部署和混合部署的更多信息，请参阅[Campaign Classic v7文档](https://experienceleague.adobe.com/en/docs/campaign-classic/using/campaign-classic-home){target="_blank"}。
+要了解有关Campaign Classic v7内部部署和混合部署的更多信息，请参阅[Campaign Classic v7文档](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/campaign-classic-home){target="_blank"}。
 
 >[!BEGINTABS]
 

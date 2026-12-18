@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '831'
+source-wordcount: '870'
 ht-degree: 1%
 ---
 # 出站渠道产品建议{#offers-on-an-outbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何在电子邮件投放中插入优惠建议，以选定收件人接收优惠时预览这些建议，并运行优惠模拟，以便您能够查看每个优惠的建议的详细细目。
+
+>[!ENDSHADEBOX]
 
 ## 电子邮件选件投放 {#email-offer-delivery}
 

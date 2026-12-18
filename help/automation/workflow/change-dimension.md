@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '589'
+source-wordcount: '627'
 ht-degree: 0%
 ---
 # 更改维度{#change-dimension}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何选择新的定向维度、配置如何处理重复项，以及在“结果”选项卡中添加数据，以便在构建受众时能够移动目标的轴。
+
+>[!ENDSHADEBOX]
 
 在您构建受众时，可使用&#x200B;**[!UICONTROL Change dimension]**&#x200B;活动更改定向维度。 此活动根据数据模板和输入维度移动轴。 例如，从“合同”维度切换到“客户”维度。
 

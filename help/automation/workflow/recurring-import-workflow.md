@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1187'
+source-wordcount: '1219'
 ht-degree: 0%
 ---
 # 设置循环导入工作流 {#setting-up-a-recurring-import}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何设置包含“数据加载”、“扩充”、“拆分”、“重复数据删除”和“更新”数据活动的工作流模板，以便您可以定期导入具有相同结构的文件。
+
+>[!ENDSHADEBOX]
 
 如果需要定期导入具有相同结构的文件，则使用工作流模板是一种最佳实践。
 

@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1729'
+source-wordcount: '1768'
 ht-degree: 1%
 ---
 # 扩充{#enrichment}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用扩充活动添加数据、创建链接、配置数据协调以及插入优惠建议，以便您可以向配置文件列表添加信息并将其链接到现有表。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Enrichment]**&#x200B;活动允许您向配置文件列表添加信息并链接到现有表（创建新联接）。 还可以定义与数据库中的用户档案的协调条件。
 

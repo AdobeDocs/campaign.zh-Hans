@@ -27,7 +27,7 @@ ht-degree: 1%
 | [枚举](p-schemanode-enumeration.md) | 返回[枚举](c-enumeration.md)对象，该对象是链接到当前节点的枚举，如果没有枚举，则返回null。 |
 | [枚举图像](p-schemanode-enumerationimage.md) | 以字符串形式返回当前节点的图像名称。 |
 | [文件夹模型](p-schemanode-foldermodel.md) | 仅在根节点上，返回包含文件夹模板的字符串。 在其他节点上，它将返回undefined。 |
-| [图像](p-schemanode-image.md) | 以字符串形式返回图像的名称。 |
+| [image](p-schemanode-image.md) | 以字符串形式返回图像的名称。 |
 | [完整性](p-schemanode-integrity.md) | 返回链接完整性类型。 |
 | [键](p-schemanode-keys.md) | 返回包含当前节点的[SchemaKey](c-schemakey.md)键的定义的表。 |
 | [hasEnumeration](p-schemanode-hasenumeration.md) | 返回一个布尔值，指示当前节点的值是否链接到枚举。 |

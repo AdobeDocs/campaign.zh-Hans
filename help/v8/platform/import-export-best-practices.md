@@ -35,14 +35,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '533'
+source-wordcount: '566'
 ht-degree: 2%
 ---
 # 导入和导出最佳实践 {#import-export-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用工作流模板、平面文件格式、压缩和增量模式以及保持一致性，以便您可以在数据库中保持数据一致并避免常见错误。
+
+>[!ENDSHADEBOX]
 
 谨慎并遵循下面详述的几个简单规则，将有助于确保数据库内的数据一致性，并避免在数据库更新或数据导出期间出现常见错误。
 
@@ -85,8 +89,8 @@ Durance;Allison;15/12/1978;allison.durance@example.com;120987
 
 **相关主题：**
 
-* [数据加载（文件）活动](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html?lang=zh-Hans){target="_blank"}
-* [数据提取（文件）活动](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/extraction-file.html?lang=zh-Hans){target="_blank"}。
+* [数据加载（文件）活动](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html){target="_blank"}
+* [数据提取（文件）活动](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/extraction-file.html){target="_blank"}。
 
 ## 在增量模式下导入 {#importing-in-delta-mode}
 

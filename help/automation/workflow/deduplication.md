@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1332'
+source-wordcount: '1370'
 ht-degree: 11%
 ---
 # 重复数据删除{#deduplication}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何将集客流与Union活动统一，配置重复数据删除方法以排除重复项，并将字段合并到单个记录中，以避免多次向同一收件人发送投放。
+
+>[!ENDSHADEBOX]
 
 重复数据删除会从集客活动的结果中删除重复项。 可以对电子邮件地址、电话号码或其他字段执行重复数据删除。
 

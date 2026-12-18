@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1187'
+source-wordcount: '1219'
 ht-degree: 0%
 ---
 # 设置循环导入工作流 {#setting-up-a-recurring-import}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何设置包含“数据加载”、“扩充”、“拆分”、“重复数据删除”和“更新”数据活动的工作流模板，以便您可以定期导入具有相同结构的文件。
+
+>[!ENDSHADEBOX]
 
 如果需要定期导入具有相同结构的文件，则使用工作流模板是一种最佳实践。
 
@@ -61,7 +65,7 @@ ht-degree: 0%
 
    * 在&#x200B;**[!UICONTROL Name of the file to load]**&#x200B;部分中，选择&#x200B;**[!UICONTROL Upload a file from the local machine]**&#x200B;并将字段留空。 每次从此模板创建新工作流时，只要该文件与定义的结构相对应，您就可以在此处指定所需的文件。
 
-     您可以使用任何选项，但必须相应地修改模板。 例如，如果选择&#x200B;**[!UICONTROL Specified in the transition]**，您可以先添加&#x200B;**[!UICONTROL File Transfer]**&#x200B;活动，然后检索要从FTP/SFTP服务器导入的文件。 通过S3或SFTP连接，您还可以将区段数据导入带有Adobe实时客户数据平台的Adobe Campaign。 有关详细信息，请参阅[Adobe Experience Platform文档](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=zh-Hans){target="_blank"}。
+     您可以使用任何选项，但必须相应地修改模板。 例如，如果选择&#x200B;**[!UICONTROL Specified in the transition]**，您可以先添加&#x200B;**[!UICONTROL File Transfer]**&#x200B;活动，然后检索要从FTP/SFTP服务器导入的文件。 通过S3或SFTP连接，您还可以将区段数据导入带有Adobe实时客户数据平台的Adobe Campaign。 有关详细信息，请参阅[Adobe Experience Platform文档](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html){target="_blank"}。
 
      ![数据加载（文件）活动，具有示例文件预览并从选定的本地计算机上传文件。](assets/import_template_example1.png)
 

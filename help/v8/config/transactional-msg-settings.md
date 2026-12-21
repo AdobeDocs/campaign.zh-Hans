@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: Admin, Developer
 level: Experienced
 exl-id: 2899f627-696d-422c-ae49-c1e293b283af
+version: Campaign v8, Campaign Classic v7
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -24,7 +25,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '603'
 ht-degree: 4%
@@ -38,7 +39,7 @@ ht-degree: 4%
 
 >[!NOTE]
 >
->作为托管云服务用户，[联系Adobe](../start/campaign-faq-comprehensive.md#support)以在您的环境中安装和配置Campaign事务性消息传递。
+>作为Managed Cloud Services用户，[联系Adobe](../start/campaign-faq-comprehensive.md#support)以在您的环境中安装和配置Campaign事务性消息传递。
 
 ## 定义权限 {#mc-permissions}
 
@@ -82,7 +83,7 @@ ht-degree: 4%
                 <mobileApp _operation="none" uuid="com.adobe.NeoMiles"/>
                 <ctx>
                     <deliveryTime>1:30 PM</deliveryTime>
-                    <url>http://www.adobe.com/cn</url>
+                    <url>http://www.adobe.com</url>
                 </ctx>
               </rtEvent>
 

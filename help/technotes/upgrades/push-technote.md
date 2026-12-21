@@ -7,6 +7,7 @@ role: Admin
 level: Experienced
 hide: true
 exl-id: 45ac6f8f-eb2a-4599-a930-1c1fcaa3095b
+version: Campaign v8, Campaign Classic v7
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -24,7 +25,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '1776'
 ht-degree: 3%
@@ -64,17 +65,17 @@ Adobe Campaign Classic v7和Adobe Campaign v8已支持用于发送推送通知�
 
 * 需要Android Firebase Admin SDK服务的帐户JSON文件才能将移动应用程序移动到HTTP v1。 请参阅[Google Firebase文档](https://firebase.google.com/docs/admin/setup#initialize-sdk){target="_blank"}以了解如何获取此文件。
 
-* 对于Campaign Classic v7,20.3.1版本中添加了对HTTP v1的支持。 如果您的环境运行在旧版本上，则迁移到HTTP v1的先决条件是将环境升级到[最新的Campaign Classic内部版本](https://experienceleague.adobe.com/docs/campaign-classic/using/release-notes/latest-release.html?lang=zh-Hans){target="_blank"}。 对于Campaign v8，所有版本都支持HTTP v1，无需升级。
+* 对于Campaign Classic v7,20.3.1版本中添加了对HTTP v1的支持。 如果您的环境运行在旧版本上，则迁移到HTTP v1的先决条件是将环境升级到[最新的Campaign Classic内部版本](https://experienceleague.adobe.com/docs/campaign-classic/using/release-notes/latest-release.html){target="_blank"}。 对于Campaign v8，所有版本都支持HTTP v1，无需升级。
 
 * 作为Campaign Classic v7内部部署用户，您必须升级营销和实时执行服务器。
 
-* 对于混合、托管和托管云服务部署，除了下面的过渡过程之外，请联系Adobe以更新实时(RT)执行服务器。
+* 对于混合、托管和Managed Cloud Services部署，除了下面的过渡过程外，还请与Adobe联系以更新实时(RT)执行服务器。
 
 * 关于Android路由外部帐户：
 
-  * 作为Campaign Classic v7内部部署或混合用户，检查您的Android路由外部帐户是否配置了`androidPushConnectorV2.js`。 请参阅 [Campaign Classic v7 文档](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application-android#configuring-external-account-android){target="_blank"}以了解详情。
+  * 作为Campaign Classic v7内部部署或混合用户，检查您的Android路由外部帐户是否配置了`androidPushConnectorV2.js`。 请参阅 [Campaign Classic v7 文档](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application-android#configuring-external-account-android){target="_blank"}以了解详情。
 
-  * 对于混合、托管和托管云服务部署，还必须与Adobe客户关怀团队连接，以验证是否在Android路由中间源服务器的外部帐户中选择了`androidPushConnectorV2.js (nms)`连接器。
+  * 对于混合、托管和Managed Cloud Services部署，还必须与Adobe客户关怀团队连接，以验证在Android路由中间源服务器的外部帐户时是否选择了`androidPushConnectorV2.js (nms)`连接器。
 
 #### 过渡过程 {#fcm-transition-steps}
 
@@ -115,7 +116,7 @@ Adobe Campaign Classic v7和Adobe Campaign v8已支持用于发送推送通知�
 
 您还可以更新在升级到支持HTTP v1的版本之前创建的现有投放和投放模板。 要执行此操作，请执行以下操作：
 
-* 作为托管云服务或托管客户，请联系Adobe以更新现有Android交付模板。
+* 作为Managed Cloud Services或托管客户，请联系Adobe以更新现有Android投放模板。
 
 * 对于内部部署环境，请下载`fcm-httpv1-migration.js`脚本并运行它，如下所述。
 
@@ -226,7 +227,7 @@ Adobe Campaign Classic v7和Adobe Campaign v8支持基于令牌和基于证书�
 
 #### 先决条件 {#ios-transition-prerequisites}
 
-* 对于Campaign Classic v7，已在20.2版本中添加了对&#x200B;**基于令牌的身份验证**&#x200B;模式的支持。 如果您的环境运行在旧版本上，则此更改的先决条件是将您的环境升级到[最新的Campaign Classic内部版本](https://experienceleague.adobe.com/docs/campaign-classic/using/release-notes/latest-release.html?lang=zh-Hans){target="_blank"}。 对于Campaign v8，所有版本都支持&#x200B;**基于令牌的身份验证**&#x200B;模式，无需升级。
+* 对于Campaign Classic v7，已在20.2版本中添加了对&#x200B;**基于令牌的身份验证**&#x200B;模式的支持。 如果您的环境运行在旧版本上，则此更改的先决条件是将您的环境升级到[最新的Campaign Classic内部版本](https://experienceleague.adobe.com/docs/campaign-classic/using/release-notes/latest-release.html){target="_blank"}。 对于Campaign v8，所有版本都支持&#x200B;**基于令牌的身份验证**&#x200B;模式，无需升级。
 
 * 您需要APN身份验证令牌签名密钥来生成您的服务器使用的令牌。 您从Apple开发人员帐户请求此密钥，如[Apple开发人员文档](https://developer.apple.com/documentation/usernotifications/establishing-a-token-based-connection-to-apns){target="_blank"}中所述。
 

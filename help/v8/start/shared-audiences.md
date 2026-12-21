@@ -6,6 +6,7 @@ role: User
 level: Beginner
 hide: true
 exl-id: c4d30771-db5e-40be-8af6-50f0fab9f9af
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/Q7eY7lPXlHWEcaj-Hx4Bbqj-hwzMvrlxGGYeN5AxzRE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,7 +25,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '346'
 ht-degree: 40%
@@ -38,7 +39,7 @@ ht-degree: 40%
 
 通过Adobe Campaign，您可以与Adobe CX Enterprise服务共享受众和区段。 提供了两个选项：
 
-* **选项1：Adobe Experience Platform源和目标。** 将Adobe Experience Platform区段数据发送到Adobe Campaign。 要实施此集成，您需要将Real-Time Customer Data Platform (RTCDP)连接到Campaign。 [在本节中了解详情](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=zh-Hans){target="_blank"}
+* **选项1：Adobe Experience Platform源和目标。** 将Adobe Experience Platform区段数据发送到Adobe Campaign。 要实施此集成，您需要将Real-Time Customer Data Platform (RTCDP)连接到Campaign。 [在本节中了解详情](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html){target="_blank"}
 * **选项2：Adobe People核心服务或Adobe Audience Manager。** 将&#x200B;**Adobe Campaign**&#x200B;与&#x200B;**People核心服务**&#x200B;或Adobe Audience Manager集成。 然后，您将能够：
 
   * 从其他[!DNL CX Enterprise]解决方案导入共享受众/区段到Adobe Campaign。 可通过 Adobe Campaign 中的列表导入受众。

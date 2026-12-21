@@ -5,6 +5,7 @@ feature: Overview
 role: Admin, User
 level: Beginner
 exl-id: d1d57aa8-b811-470f-a8a6-18da3a700f1a
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/vCnJYU3rJvZ5d5waVuycpPnBD-1dBJs25RLQjdZbBZU'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -30,7 +31,7 @@ topic_v2:
     internal-label: Implementation
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '446'
 ht-degree: 12%
@@ -93,4 +94,4 @@ CRM连接器支持快速轻松地集成数据：Adobe Campaign提供了一个专
 
 了解如何在[使用Campaign和X (Twitter)](../connect/ac-tw.md)中设置并使用X集成。
 
-了解如何使用Adobe Campaign[&#128279;](../send/twitter.md)在X (Twitter)上的帖子中创建X帖子并向您的关注者发送私信。
+了解如何使用Adobe Campaign](../send/twitter.md)在X (Twitter)上的[帖子中创建X帖子并向您的关注者发送私信。

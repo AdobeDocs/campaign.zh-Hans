@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '166'
+source-wordcount: '202'
 ht-degree: 1%
 ---
 # 单元格{#cells}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用“单元格”活动以数据列的形式查看子集，并使用附加选项卡自定义其输入表单，以便您能够促进子集操作并利用个性化功能。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Cells]**&#x200B;活动将各种子集的视图作为数据列提供。 它有助于子集操作，并且还旨在利用个性化功能。
 

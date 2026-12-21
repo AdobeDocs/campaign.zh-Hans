@@ -23,12 +23,18 @@ subfeature_v2:
     internal-label: A/B testing
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '241'
+source-wordcount: '283'
 ht-degree: 0%
 ---
 # ab测试：在工作流中配置投放 {#step-4--configuring-the-deliveries-in-the-workflow}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将拆分活动链接到群体A和B的电子邮件投放，选择其模板，并配置一个5天等待活动，以便您能够了解投放A和B的结果。
+
+>[!ENDSHADEBOX]
 
 创建[群体](a-b-testing-uc-population-samples.md)后，即可配置投放。 在此使用案例中，前两个投放使您能够向群体A和B发送不同的内容。第三个投放是回退投放：将发送给不属于A或B的收件人。其内容将由脚本计算，并将与A或B相同，具体取决于哪个脚本的打开率最高。 我们需要为第三次投放配置等待期，以便了解投放A和B的结果。这就是第三个投放包含&#x200B;**[!UICONTROL Wait]**&#x200B;活动的原因。
 

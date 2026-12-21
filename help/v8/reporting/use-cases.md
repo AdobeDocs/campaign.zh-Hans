@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1329'
+source-wordcount: '1364'
 ht-degree: 1%
 ---
 # 分析报告用例 {#use-cases}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用描述性分析助手来探索群体、分析定性和定量数据以及分析收件人跟踪日志，以便生成有关其他工作表的报表。
+
+>[!ENDSHADEBOX]
 
 ## 分析人群 {#analyzing-a-population}
 

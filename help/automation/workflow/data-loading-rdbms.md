@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '232'
+source-wordcount: '270'
 ht-degree: 2%
 ---
 # 数据加载 (RDBMS){#data-loading-rdbms}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何选择数据源和表、选择要收集的数据以及定义过滤器，以便您可以直接访问外部数据库并仅收集定位所需的数据。
+
+>[!ENDSHADEBOX]
 
 通过&#x200B;**[!UICONTROL Data loading (RDBMS)]**&#x200B;活动，您可以直接访问此外部数据库，并仅收集定位所需的数据。
 

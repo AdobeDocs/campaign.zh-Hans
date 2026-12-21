@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1612'
 ht-degree: 0%
 ---
 # 编辑内容{#editing-content}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何定义可见性条件、将表单字段链接到数据库字段以及添加操作和链接，以便根据条件显示页面元素。
+
+>[!ENDSHADEBOX]
 
 ## 定义可见性条件 {#defining-a-visibility-condition}
 
@@ -47,7 +51,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->[此页面](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"}上提供了高级表达式编辑（Campaign v8文档）。
+>[此页面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"}上提供了高级表达式编辑（Campaign v8文档）。
 
 ![包含“可用字段”列表、“函数列表”和“插入”按钮的表达式编辑器对话框](assets/dce_popup_visibilitycondition.png)
 
@@ -173,7 +177,7 @@ ht-degree: 0%
 
 ![为具有Web应用程序和目标字段的Web应用程序插入链接对话框](assets/dce_toolbar_imgblock_appweb.png)
 
-从相应的字段中选择Web应用程序。
+从相应的字段中Select Web应用程序。
 
 建议的Web应用程序列表对应于&#x200B;**[!UICONTROL Resources > Online > Web Applications]**&#x200B;节点中的可用应用程序。
 
@@ -280,4 +284,4 @@ Select本地保存的图像文件。
 
 插入后，个性化块名称将显示在编辑器中，并以黄色突出显示。 当生成个性化时，它自动适应收件人用户档案。
 
-有关内置个性化块以及如何定义自定义个性化块的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=zh-Hans){target="_blank"}。
+有关内置个性化块以及如何定义自定义个性化块的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html){target="_blank"}。

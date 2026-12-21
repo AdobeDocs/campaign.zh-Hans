@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1364'
+source-wordcount: '1403'
 ht-degree: 2%
 ---
 # Web 窗体中的静态元素{#static-elements-in-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何插入HTML内容、链接和图像，个性化HTML内容，以及使用文本变量，以便您只能定义Web窗体文本一次，并使用集成的翻译工具管理翻译。
+
+>[!ENDSHADEBOX]
 
 您可以在表单的页面中包含用户不会与之交互的元素；这些是静态元素，例如图像、HTML内容、水平条形图或超文本链接。 这些元素是通过工具栏中的第一个按钮创建的，方法是选择&#x200B;**[!UICONTROL Static elements]**。
 
@@ -77,7 +81,7 @@ ht-degree: 2%
 ![链接属性：标签、操作设置为URL、mailto URL、窗口、工具提示和显示设置](assets/s_ncs_admin_survey_add_link.png)
 
 * **[!UICONTROL Label]**&#x200B;是超文本链接的内容，因为它将显示在表单页面上。
-* **[!UICONTROL URL]**&#x200B;是所需的地址，例如： [https://www.adobe.com/cn](https://www.adobe.com/cn)网站，或[info@adobe.com](mailto:info@adobe.com)发送消息。
+* **[!UICONTROL URL]**&#x200B;是所需的地址，例如： [https://www.adobe.com](https://www.adobe.com)网站，或[info@adobe.com](mailto:info@adobe.com)发送消息。
 * **[!UICONTROL Window]**&#x200B;字段允许您在站点中选择链接的显示模式。 您可以决定在新窗口、当前窗口或其他窗口中打开链接。
 * 您可以添加工具提示，如下所示：
 
@@ -187,9 +191,9 @@ ht-degree: 2%
 
 对于要包含在表单中的图像，必须将其保存在可从外部访问的服务器上。
 
-选择&#x200B;**[!UICONTROL Static elements]** > **[!UICONTROL Image]**&#x200B;菜单。
+Select **[!UICONTROL Static elements]** > **[!UICONTROL Image]**&#x200B;菜单。
 
-选择要插入的图像的源：该图像可以来自公共资源库，也可以存储在可从外部访问的外部服务器上。
+Select要插入的图像的源：该图像可以来自公共资源库，也可以存储在可从外部访问的外部服务器上。
 
 徽标的![图像元素属性，图像源列表提供库和外部](assets/s_ncs_admin_survey_add_img.png)
 

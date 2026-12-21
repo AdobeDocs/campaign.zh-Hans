@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1481'
+source-wordcount: '1517'
 ht-degree: 0%
 ---
 # 发布 Web 窗体{#publishing-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何预加载表单数据、管理表单的生命周期、发布表单、通过电子邮件发送表单以及记录响应，以便您可以监控Web表单的影响。
+
+>[!ENDSHADEBOX]
 
 ## 预加载表单数据 {#pre-loading-the-form-data}
 
@@ -155,7 +159,7 @@ ht-degree: 0%
 
 * 单击&#x200B;**[!UICONTROL Personalize the message displayed if the form is closed...]**&#x200B;链接以定义当用户尝试在表单无效时访问表单时显示的错误消息。
 
-  查看表单[&#128279;](defining-web-forms-properties.md#accessibility-of-the-form)的辅助功能。
+  查看表单](defining-web-forms-properties.md#accessibility-of-the-form)的[辅助功能。
 
 ### 通过电子邮件投放表单 {#delivering-a-form-via-email}
 
@@ -181,7 +185,7 @@ ht-degree: 0%
 
 Web表单的![响应选项卡列出了每个表单响应的日期和收件人](assets/s_ncs_admin_survey_trace_tab.png)
 
-选择收件人并单击&#x200B;**[!UICONTROL Detail...]**&#x200B;按钮以查看提供的响应。
+Select一个收件人，然后单击“**[!UICONTROL Detail...]**”按钮以查看提供的响应。
 
 ![“回应”选项卡上的“详细信息”按钮打开带有收件人输入的答案的表单回应窗口](assets/s_ncs_admin_survey_trace_edit.png)
 
@@ -209,7 +213,7 @@ Web表单的![响应选项卡列出了每个表单响应的日期和收件人](a
 
   * 如果在导入包的实例上新增Web窗体，则Web窗体将获得&#x200B;**[!UICONTROL Being edited]**&#x200B;状态。
 
-  * 如果新实例上已存在该Web表单，则这是对现有表单的修改。 如果表单的旧版本为&#x200B;**[!UICONTROL Online]**，则旧版本将保持联机状态，直到表单的新版本在新实例上再次发布为[&#128279;](#publishing-a-form)。
+  * 如果新实例上已存在该Web表单，则这是对现有表单的修改。 如果表单的旧版本为&#x200B;**[!UICONTROL Online]**，则旧版本将保持联机状态，直到表单的新版本在新实例上再次发布为[](#publishing-a-form)。
 
   >[!NOTE]
   >

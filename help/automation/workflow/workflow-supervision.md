@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '772'
+source-wordcount: '813'
 ht-degree: 0%
 ---
 # 用例：监督工作流{#supervising-workflows}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用JavaScript查询、测试活动和投放模板创建监控工作流，以便您可以监控暂停、停止或出错的工作流，并向主管发送消息。
+
+>[!ENDSHADEBOX]
 
 此使用案例详细说明了如何创建工作流，用于监控一组“已暂停”、“已停止”或“出现错误”的工作流的状态。
 
@@ -141,7 +147,7 @@ vars.strWorkflowStop = strStop;
 
 可以将“等待”活动配置为定期重新启动监视工作流。 对于此用例，**等待时间设置为1小时**。
 
-持续时间字段设置为1h![&#128279;](assets/uc_monitoring_workflow_attente.png)的等待活动
+持续时间字段设置为1h](assets/uc_monitoring_workflow_attente.png)的![等待活动
 
 ## 步骤4：准备投放 {#step-4--preparing-the-delivery}
 

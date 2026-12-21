@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '176'
-ht-degree: 8%
+source-wordcount: '214'
+ht-degree: 7%
 ---
 # AB测试：配置群体示例 {#step-2--configuring-population-samples}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何配置查询和拆分活动，使用随机采样创建群体A和B，并生成剩余群体，以便您只定向每个投放的部分群体。
+
+>[!ENDSHADEBOX]
 
 ## 配置查询活动 {#configuring-the-query-activity}
 

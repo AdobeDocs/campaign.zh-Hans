@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1137'
-ht-degree: 1%
+source-wordcount: '1172'
+ht-degree: 2%
 ---
 # 发布、跟踪和使用收集的数据{#publish-track-and-use-collected-data}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用调查仪表板、跟踪日志和报表中的响应以及导出答案，以便稍后处理这些响应并在定位工作流中恢复收集的数据。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -181,4 +187,4 @@ ht-degree: 1%
 
 ## 标准化数据 {#standardizing-data}
 
-可以在Adobe Campaign中为使用别名收集的数据设置标准化流程。 这使您能够标准化存储在数据库中的数据：为此，请在包含相关信息的明细列表中定义别名。 在[Adobe Campaign v8 （控制台）文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/config/settings/enumerations){target=_blank}中了解如何&#x200B;**使用枚举**。
+可以在Adobe Campaign中为使用别名收集的数据设置标准化流程。 这使您能够标准化存储在数据库中的数据：为此，请在包含相关信息的明细列表中定义别名。 在[Adobe Campaign v8 （控制台）文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/config/settings/enumerations){target=_blank}中了解如何&#x200B;**使用枚举**。

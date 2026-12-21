@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '573'
 ht-degree: 1%
 ---
 # 列表更新{#list-update}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何在收件人列表中存储群体，使用计算名称创建列表，然后将其清除或添加到该列表，以便您可以在每次更新时控制列表的内容。
+
+>[!ENDSHADEBOX]
 
 **列表更新**&#x200B;活动将过渡中指定的群体存储在收件人列表中。
 
@@ -90,6 +94,6 @@ ht-degree: 1%
 
 本视频说明如何从资源管理器创建收件人列表。
 
->[!VIDEO](https://video.tv.adobe.com/v/27505?captions=chi_hans)
+>[!VIDEO](https://video.tv.adobe.com/v/25602/quality=12)
 
-[此处](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=zh-Hans){target="_blank"}提供了其他Campaign操作方法视频。
+[此处](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html){target="_blank"}提供了其他Campaign操作方法视频。

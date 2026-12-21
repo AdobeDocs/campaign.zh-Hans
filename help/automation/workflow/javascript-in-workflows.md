@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 3ee068c0bb8fd8516218711ed2e0efa1cb12c643
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1779'
+source-wordcount: '1817'
 ht-degree: 7%
 ---
 # 工作流中的 JavaScript 代码示例{#javascript-in-workflows}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何写入数据库、查询数据库以及触发包含JavaScript代码和E4X扩展的工作流，以便可以在同一脚本中组合JavaScript调用和XML基元。
+
+>[!ENDSHADEBOX]
 
 以下示例说明如何在工作流中使用JavaScript代码：
 
@@ -71,7 +77,7 @@ ht-degree: 7%
    1. 在`xtk:session`架构中调用`Write`方法。
 
       >[!IMPORTANT]
-      > 如果您使用Adobe Campaign v8，我们建议您在Snowflake表中对`Write`方法的&#x200B;**摄取**&#x200B;和&#x200B;**数据更新/删除** API使用暂存机制。 [了解更多信息](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/architecture/ffda/new-apis){target="_blank"}。
+      > 如果您使用Adobe Campaign v8，我们建议您在Snowflake表中对`Write`方法的&#x200B;**摄取**&#x200B;和&#x200B;**数据更新/删除** API使用暂存机制。 [了解更多信息](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/architecture/ffda/new-apis){target="_blank"}。
 
    1. 将XML代码作为写入请求的参数传递。
 
@@ -581,7 +587,7 @@ for each (var w in res.recipient)
 * `delete`操作
 
 >[!IMPORTANT]
-> 如果您使用Adobe Campaign v8，我们建议您在Snowflake表中对`Write`方法的&#x200B;**摄取**&#x200B;和&#x200B;**数据更新/删除** API使用暂存机制。 [了解更多信息](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/architecture/ffda/new-apis){target="_blank"}。
+> 如果您使用Adobe Campaign v8，我们建议您在Snowflake表中对`Write`方法的&#x200B;**摄取**&#x200B;和&#x200B;**数据更新/删除** API使用暂存机制。 [了解更多信息](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/architecture/ffda/new-apis){target="_blank"}。
 
 #### 示例1：插入或更新记录
 

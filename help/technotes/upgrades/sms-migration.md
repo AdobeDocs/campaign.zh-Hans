@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '225'
+source-wordcount: '267'
 ht-degree: 0%
 ---
 # 迁移至新的短信连接器v2
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解为何迁移到新的SMS连接器v2，以便您可以从更低的延迟、更高的吞吐量和简化故障排除的SMS流程中获益，以及如何使用Managed Cloud Services请求从Adobe迁移。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign v8引入了新的&#x200B;**专用SMS进程连接器** (v2)，与基于MTA的旧版SMS连接器相比，该连接器提供了更好的性能和可靠性。
 

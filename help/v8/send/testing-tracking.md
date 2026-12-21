@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: 16ad36b7-c13e-4b77-86ca-41c9ef174172
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/sCrSBuIMzs-KanEWOMDXuWTHjSnwNtkJe-PxOcumIBE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '688'
+source-wordcount: '726'
 ht-degree: 1%
 ---
 # 测试消息跟踪 {#testing-tracking}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建和发送测试投放、验证跟踪工作流和日志，以及检查收件人跟踪选项卡，以便在活动开始之前识别并修复跟踪问题。
+
+>[!ENDSHADEBOX]
 
 在将投放发送到整个受众之前，必须测试跟踪功能，以确保所有链接正确工作并正确捕获跟踪数据。 此验证流程可帮助您在营销活动正式推出之前识别并修复任何跟踪问题，防止出现链接重定向、跟踪像素加载或数据收集的潜在问题。
 

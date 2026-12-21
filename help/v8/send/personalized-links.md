@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: d0e00b40-e7dd-4484-b37c-fd3f3ac70fda
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/db52FJQfk-8DNGpeaGfqvs-SSXNbgngxpqUNzWqNfrc'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '642'
+source-wordcount: '676'
 ht-degree: 2%
 ---
 # 跟踪个性化链接 {#tracking-personalized-links}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何编写预处理指令、了解URL检测、编码URL参数以及使用foreach循环，以便您可以跟踪电子邮件内容中包含个性化内容的链接。
+
+>[!ENDSHADEBOX]
 
 电子邮件内容中包含个性化的链接需要跟踪特定语法。
 

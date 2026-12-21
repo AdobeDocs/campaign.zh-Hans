@@ -36,18 +36,24 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '295'
 ht-degree: 2%
 ---
 # 关于内容管理{#about-content-management}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解内容管理模块提供了哪些功能，包括结构化消息编辑和多种格式的文档生成及其约束，以便您可以创建、验证和发布消息。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Content Manager模块是特定的[内置包](../architecture/built-in-packages.md)，可以安装该包以创建定期新闻稿或网站。 它可以帮助您创建、验证和发布消息。
 
 >[!NOTE]
 >
->本节介绍内容管理模块。 有关如何设计电子邮件投放内容的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/defining-the-email-content.html?lang=zh-Hans){target="_blank"}。
+>本节介绍内容管理模块。 有关如何设计电子邮件投放内容的更多信息，请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/defining-the-email-content.html){target="_blank"}。
 
 内容管理模块结合了工作组、工作流和内容聚合功能。 这允许自动设置消息的格式：电子邮件、邮件、短信、Web等。
 

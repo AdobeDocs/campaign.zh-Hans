@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '527'
+source-wordcount: '566'
 ht-degree: 4%
 ---
 # 高级参数{#advanced-parameters}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用“高级”选项卡控制执行，为任务耗时过长而不影响工作流操作设置警告，以及定义活动出错时要执行的操作。
+
+>[!ENDSHADEBOX]
 
 活动的属性屏幕中有一个&#x200B;**[!UICONTROL Advanced]**&#x200B;选项卡，通过该选项卡可以定义发生错误时的行为、活动的执行时段以及输入初始化脚本。 此选项卡有两个版本：
 

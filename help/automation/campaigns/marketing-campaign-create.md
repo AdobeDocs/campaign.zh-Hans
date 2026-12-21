@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1529'
+source-wordcount: '1558'
 ht-degree: 3%
 ---
 # 创建项目和活动{#create-programs-and-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建计划和项目层次结构、创建营销活动以及使用该营销活动仪表板，以便您可以管理和编排营销活动。
+
+>[!ENDSHADEBOX]
 
 营销活动编排组件位于&#x200B;**[!UICONTROL Campaigns]**&#x200B;选项卡中：您可以在此处查看营销项目和营销活动及其相关元素的概述。
 
@@ -225,4 +231,4 @@ ht-degree: 3%
 
 本视频说明如何创建营销计划、项目和营销活动。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426482?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/333810?quality=12)

@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 4%
+source-wordcount: '322'
+ht-degree: 3%
 ---
 # 定义条件内容{#defining-a-conditional-content}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何为报表项设置可见性条件，并使用测试活动更改页面顺序，以便您可以根据条件控制显示哪些项和页面。
+
+>[!ENDSHADEBOX]
 
 您可以对特定报表项或页面的显示进行限制。
 
@@ -49,7 +53,7 @@ ht-degree: 4%
 
 可见性条件可能取决于操作员状态、在报告页面中选择或输入的项目。
 
-[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"}（Campaign v8文档）中提供了显示页面上项目的条件显示的示例。
+[此部分](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"}（Campaign v8文档）中提供了显示页面上项目的条件显示的示例。
 
 在以下示例中，显示条件取决于语言：
 
@@ -72,6 +76,6 @@ ht-degree: 4%
 
 1. Select **[!UICONTROL Enable default transition]**&#x200B;以添加过渡，以防不满足其中一个配置的条件。
 
-   有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/web-forms/defining-web-forms-page-sequencing#conditional-page-display){target="_blank"}（Campaign v8文档）。
+   有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/defining-web-forms-page-sequencing#conditional-page-display){target="_blank"}（Campaign v8文档）。
 
 可以将&#x200B;**[!UICONTROL Test]**&#x200B;活动放在图表的开头处，以根据实例的上下文或操作员配置文件对显示进行条件。

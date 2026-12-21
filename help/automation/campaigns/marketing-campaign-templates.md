@@ -20,12 +20,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1331'
+source-wordcount: '1364'
 ht-degree: 3%
 ---
 # 创建和配置营销活动模板 {#campaign-templates}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建营销活动模板、选择模块以及输入模板属性，以便在基于此模板创建的营销活动中启用所需的功能。
+
+>[!ENDSHADEBOX]
 
 所有营销活动都基于存储主要特性和功能的模板。 Campaign附带创建营销活动的内置模板。 此模板启用了所有功能：文档、种子地址、批准、投放概述等。
 

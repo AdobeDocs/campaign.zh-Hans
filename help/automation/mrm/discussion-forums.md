@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '568'
+source-wordcount: '601'
 ht-degree: 0%
 ---
 # 论坛{#discussion-forums}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问和发布论坛，订阅论坛以便每次发布消息时都能收到通知电子邮件，并解决通知投放问题。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign操作员可以使用论坛来共享信息。 以下元素每个都有自己的论坛：计划、项目、促销活动、营销资源、模拟、库存。 每个操作员也有一个个人论坛。 所有讨论都是公开的，甚至在个人论坛上也是如此。
 

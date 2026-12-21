@@ -39,13 +39,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 5%
+source-wordcount: '644'
+ht-degree: 4%
 ---
 # 在Adobe Campaign中配置共享受众集成{#configuring-shared-audiences-integration-in-adobe-campaign}
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何配置外部帐户、数据源、Campaign跟踪服务器和访客ID服务，以便您可以使用集成导入和导出受众或区段。
+
+>[!ENDSHADEBOX]
 
 在提交此请求后，Adobe将继续为您配置集成，并联系您以提供完成配置所需的详细信息和信息：
 
@@ -126,7 +131,7 @@ ht-degree: 5%
 
 ## 步骤4：配置访客ID服务 {#step-4--configure-the-visitor-id-service}
 
-如果从未在您的Web属性或网站上配置过您的访客ID服务，请参阅以下[文档](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-aam-analytics.html?lang=zh-Hans)以了解如何配置您的服务或以下[视频](https://helpx.adobe.com/cn/marketing-cloud/how-to/email-marketing.html#step-two)。
+如果从未在您的Web属性或网站上配置过您的访客ID服务，请参阅以下[文档](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-aam-analytics.html)以了解如何配置您的服务或以下[视频](https://helpx.adobe.com/cn/marketing-cloud/how-to/email-marketing.html#step-two)。
 
 使用Experience Cloud ID服务中的`setCustomerID`函数将客户标识符与声明的ID同步，集成代码为： `AdobeCampaignID`。 `AdobeCampaignID`应与[步骤2：配置数据源](#step-2--configure-the-data-sources)中配置的收件人数据Source中设置的协调键值匹配。
 

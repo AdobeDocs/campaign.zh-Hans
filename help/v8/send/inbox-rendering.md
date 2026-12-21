@@ -26,12 +26,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '793'
-ht-degree: 8%
+source-wordcount: '834'
+ht-degree: 7%
 ---
 # 收件箱呈现{#inbox-rendering}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用收件箱呈现、了解Litmus令牌并阅读收件箱呈现报告，以便您可以检查您的邮件是否在各种Web客户端、Web邮件和设备上以最佳方式显示。
+
+>[!ENDSHADEBOX]
 
 ## 关于收件箱呈现 {#about-inbox-rendering}
 
@@ -85,7 +91,7 @@ Litmus是一款功能丰富的电子邮件验证和预览应用程序。 它允�
 
 1. 在投放的顶部栏上，单击&#x200B;**[!UICONTROL Inbox rendering]**&#x200B;按钮。
 
-1. 选择&#x200B;**[!UICONTROL Analyze]**&#x200B;以启动捕获进程。
+1. Select **[!UICONTROL Analyze]**&#x200B;启动捕获进程。
 
    投放工具栏中的![收件箱呈现按钮和收件箱呈现对话框的分析按钮](assets/s_tn_inbox_rendering_button.png)
 

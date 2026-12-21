@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '684'
-ht-degree: 31%
+source-wordcount: '724'
+ht-degree: 29%
 ---
 # 工作流属性{#workflow-properties}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何按优先级或低活动期间计划活动工作流、在日志中记录SQL查询以及配置错误管理，以便在工作流状态变为“失败”时通过电子邮件通知主管。
+
+>[!ENDSHADEBOX]
 
 ## “执行”选项卡 {#execution-tab}
 

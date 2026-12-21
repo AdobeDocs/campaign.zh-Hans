@@ -33,12 +33,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1158'
+source-wordcount: '1192'
 ht-degree: 6%
 ---
 # 创建和发送推送通知{#push-notifications-create}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从投放模板创建iOS和Android推送通知，并输入应用程序变量值，以便您可以定义通知行为，然后测试、发送和监视投放。
+
+>[!ENDSHADEBOX]
 
 移动应用程序投放可让您向iOS和Android设备发送通知。
 
@@ -70,7 +76,7 @@ ht-degree: 6%
 
 要在iOS设备上发送通知，请执行以下步骤：
 
-1. 选择&#x200B;**[!UICONTROL Deliver on iOS]**&#x200B;投放模板。
+1. Select **[!UICONTROL Deliver on iOS]**&#x200B;投放模板。
 
    ![传递模板列表，在单击“继续”之前已选择“在iOS上传递(ios)”](assets/push_ios_1.png)
 
@@ -78,7 +84,7 @@ ht-degree: 6%
 
    ![Select目标对话框，其中包含订阅者应用程序映射和投放目标群体中的“添加”按钮](assets/push_ios_2.png)
 
-1. 选择&#x200B;**[!UICONTROL Subscribers of an iOS mobile application (iPhone, iPad)]**，选择与您的移动应用程序相关的服务，然后选择应用程序的iOS版本。
+1. Select **[!UICONTROL Subscribers of an iOS mobile application (iPhone, iPad)]**，选择与您的移动应用程序相关的服务，然后选择应用程序的iOS版本。
 
    ![已选择iOS移动应用程序(iPhone、iPad)的订阅者的Target类型步骤](assets/push_ios_3.png)
 

@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '403'
+source-wordcount: '433'
 ht-degree: 2%
 ---
 # 使用 Campaign 和 SFDC{#crm-sfdc}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建Salesforce外部帐户、选择要同步的表以及同步枚举，以便您可以将Salesforce数据导入和导出到Adobe Campaign。
+
+>[!ENDSHADEBOX]
 
 了解如何配置Campaign CRM连接器以将Campaign v8连接到&#x200B;**Salesforce.com**。
 
@@ -56,7 +62,7 @@ ht-degree: 2%
 首先，您必须创建Salesforce外部帐户。
 
 1. 浏览Campaign资源管理器的&#x200B;**[!UICONTROL Administration > Platform > External accounts]**&#x200B;节点并创建外部帐户。
-1. 在&#x200B;**类型**&#x200B;部分中选择&#x200B;**[!UICONTROL Salesforce.com]**&#x200B;外部帐户。
+1. **类型**&#x200B;部分中的Select **[!UICONTROL Salesforce.com]**&#x200B;外部帐户。
 1. 输入设置以启用连接。
 
    ![包含帐户、密码、安全令牌和API版本字段的Salesforce CRM外部帐户](assets/sfdc-external-account.png)
@@ -67,20 +73,20 @@ ht-degree: 2%
    * 输入您的Salesforce密码。
    * 您可以忽略&#x200B;**[!UICONTROL Client identifier]**&#x200B;字段。
    * 复制/粘贴您的Salesforce **[!UICONTROL Security token]**
-   * 选择您的&#x200B;**[!UICONTROL API version]**。 Campaign [兼容性矩阵](../start/compatibility-matrix.md)中列出了支持的SFDC API版本。
+   * Select您的&#x200B;**[!UICONTROL API version]**。 Campaign [兼容性矩阵](../start/compatibility-matrix.md)中列出了支持的SFDC API版本。
 
-1. 选择&#x200B;**启用**&#x200B;选项以在Campaign中激活帐户。
+1. 使用&#x200B;**启用**&#x200B;选项Select以在Campaign中激活帐户。
 
 >[!NOTE]
 >
 >要批准设置，您需要注销并重新登录到Adobe Campaign客户端控制台。
 
-## 选择要同步的表{#sfdc-create-tables}
+## 要同步的Select表{#sfdc-create-tables}
 
 您现在可以配置要同步的表。
 
 1. 单击&#x200B;**[!UICONTROL Salesforce CRM configuration wizard...]**。
-1. 选择要同步的表，然后启动进程。
+1. Select要同步的表，并启动该过程。
 1. 在&#x200B;**[!UICONTROL Administration > Configuration > Data schemas]**&#x200B;节点中检查Adobe Campaign中生成的架构。
 
    在Campaign中导入的&#x200B;**Salesforce**&#x200B;架构示例：
@@ -92,8 +98,8 @@ ht-degree: 2%
 创建架构后，您可以自动将枚举从Salesforce同步到Adobe Campaign。
 
 1. 从&#x200B;**[!UICONTROL Synchronizing enumerations...]**&#x200B;链接打开助手。
-1. 选择与Adobe Campaign枚举匹配的Salesforce枚举。
-您可以将Adobe Campaign枚举的所有值替换为CRM的值：要实现此目的，请在&#x200B;**[!UICONTROL Replace]**&#x200B;列中选择&#x200B;**[!UICONTROL Yes]**。
+1. Select与Salesforce枚举匹配的Adobe Campaign枚举。
+您可以将Adobe Campaign枚举的所有值替换为CRM的值：要实现此目的，请在**[!UICONTROL Replace]**&#x200B;列中选择&#x200B;**[!UICONTROL Yes]**。
 
    ![同步枚举对话框使用“替换”列将CRM枚举映射到Campaign枚举](assets/sfdc-enum.png)
 
@@ -105,6 +111,6 @@ Adobe Campaign和Salesforce.com现已连接。 您可以设置两个系统之间
 
 要在Adobe Campaign数据和SFDC之间同步数据，请创建工作流并使用&#x200B;**[!UICONTROL CRM connector]**&#x200B;活动。
 
-在此页面[&#128279;](crm-data-sync.md)中了解有关数据同步的更多信息。
+在此页面](crm-data-sync.md)中了解有关数据同步[的更多信息。
 
-在此页面[&#128279;](../config/enumerations.md)中了解有关Campaign 中枚举管理的更多信息。
+在此页面](../config/enumerations.md)中了解有关Campaign [中枚举管理的更多信息。

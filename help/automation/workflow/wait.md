@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '241'
 ht-degree: 0%
 ---
 # 等待{#wait}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何将“等待”活动延迟设置为几秒到几个月，并以您选择的单位输入持续时间，而不会阻止其他任务的执行。
+
+>[!ENDSHADEBOX]
 
 **等待**&#x200B;活动在几秒到几个月之间的任何时间延迟后激活其过渡。 等待任务不会阻止执行其他任务；当此任务处于挂起状态时，工作流可以并行执行任务。
 

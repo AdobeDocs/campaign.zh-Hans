@@ -5,6 +5,7 @@ feature: Triggers
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: a2ab85c3-ef5f-49fd-a6c4-2fd397c8d21b
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ngfwa9MAOa50OLoM-fqHX890vu4ef2D9P9P8LqsQAL8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '387'
+source-wordcount: '426'
 ht-degree: 6%
 ---
 # 使用Campaign和Experience Cloud触发器
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何查看触发器体系结构和先决条件，然后创建OAuth项目，在Adobe Campaign中添加其凭据并配置管道，以便您能够在用户操作后不久运行营销操作。
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
@@ -42,7 +49,7 @@ ht-degree: 6%
 
 触发器根据用户的操作，在短时间内运行营销操作。 典型响应时间不到一小时。 由于配置很少且没有第三方参与，因此触发器允许更敏捷的集成。 此外，它们还支持高流量而不影响营销活动的性能：例如，集成每小时可以处理一百万个触发器。
 
-了解如何[创建Experience Cloud触发器](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html?lang=zh-Hans){target="_blank"}，识别、定义并监视关键客户行为。
+了解如何[创建Experience Cloud触发器](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html){target="_blank"}，识别、定义并监视关键客户行为。
 
 ## 触发器架构 {#triggers-architecture}
 
@@ -57,7 +64,7 @@ ht-degree: 6%
 在开始此实施之前，请检查您是否拥有：
 
 * 有效的&#x200B;**组织标识符**：组织ID是Adobe CX Enterprise中的唯一标识符，例如用于访客ID服务和IMS单点登录(SSO)。 [了解详情](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=zh-Hans){target="_blank"}
-* 您组织的&#x200B;**开发人员访问权限**。 组织的系统管理员需要遵循此页面[&#128279;](https://helpx.adobe.com/cn/enterprise/using/manage-developers.html){target="_blank"}中详细的的&#x200B;**将开发人员添加到单个产品配置文件**&#x200B;过程，以便为与触发器关联的Adobe Analytics产品的`Analytics - {tenantID}`产品配置文件提供开发人员访问权限。
+* 您组织的&#x200B;**开发人员访问权限**。 组织的系统管理员需要遵循此页面](https://helpx.adobe.com/enterprise/using/manage-developers.html){target="_blank"}中详细的[的&#x200B;**将开发人员添加到单个产品配置文件**&#x200B;过程，以便为与触发器关联的Adobe Analytics产品的`Analytics - {tenantID}`产品配置文件提供开发人员访问权限。
 
 ## 实施步骤 {#implement}
 

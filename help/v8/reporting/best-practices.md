@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Security
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '869'
+source-wordcount: '899'
 ht-degree: 6%
 ---
 # 报告最佳实践{#best-practices-reporting}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何分析您的报告需求，然后优化数据量、查询和性能，以便您可以改进报告的创建、使用和持久性。
+
+>[!ENDSHADEBOX]
 
 ## 分析您的需求{#analyzing-needs}
 
@@ -60,7 +64,7 @@ ht-degree: 6%
    * 浏览数据库中的数据并定义测量。 可在[此小节](gs-cubes.md)中了解详情。
    * 向现有报告添加指标。 可在[此小节](custom-reports.md)中了解详情。
    * 查看数据库中的数据。 可在[此小节](about-descriptive-analysis.md)中了解详情。
-   * 创建新的投放报告。 在本节[&#128279;](custom-reports.md)中了解更多，
+   * 创建新的投放报告。 在本节](custom-reports.md)中了解更多[，
    * 从Adobe Campaign数据库导出数据(通过工作流，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"}（Campaign v8文档）
    * 创建数据透视表。 可在[此小节](creating-a-table.md#creating-a-breakdown-or-pivot-table)中了解详情。
    * 浏览汇总的数据。 可在[此小节](gs-cubes.md)中了解详情。
@@ -126,7 +130,7 @@ if(string(ctx@_historyId)!==""))
 
   要快速查找已编制索引的字段，请在Adobe Campaign界面中查看列的名称：如果字段已编制索引，排序箭头将以红色加下划线。
 
-  有关索引的更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}。
+  有关索引的更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}。
 
 * 确保报告可扩展：数据量可能会随着时间的推移而显着增加。
 

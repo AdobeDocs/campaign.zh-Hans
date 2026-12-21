@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '322'
+source-wordcount: '360'
 ht-degree: 2%
 ---
 # 触发信号活动 {#triggering-a-signal-activity}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何执行GET请求以检索具有源和参数属性的触发器URL和POST请求，以便您可以轻松将Campaign自动化与外部系统集成。
+
+>[!ENDSHADEBOX]
 
 在Adobe Campaign Standard工作流中，可以有一个或多个&#x200B;**外部信号**&#x200B;活动。 这些活动是等待触发的“侦听器”。
 
@@ -118,7 +124,7 @@ Campaign Standard API允许您触发&#x200B;**外部信号**&#x200B;活动以调
 -d    "audience":"audience",
 -d    "email":"anna.varney@mail.com",
 -d    "template":"05",
--d    "contentURL":"http://www.adobe.com/cn",
+-d    "contentURL":"http://www.adobe.com",
 -d    "test":"true",
 -d    "segmentCode":"my segment",
 -d    "attribute":"2019-04-03 08:17:19.100Z"}

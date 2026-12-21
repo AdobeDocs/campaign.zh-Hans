@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1823'
+source-wordcount: '1856'
 ht-degree: 0%
 ---
 # 解释 Web 窗体{#translating-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何选择语言、在编辑器中收集和翻译字符串以及导出和导入字符串，以便您可以使用Adobe Campaign以外的工具翻译它们。
+
+>[!ENDSHADEBOX]
 
 可以将Web应用程序本地化为多种语言。
 
@@ -71,7 +75,7 @@ Adobe Campaign包含用于翻译和管理多语言翻译的工具。 通过此�
 
 首次打开此选项卡时，它将不包含任何数据。 单击&#x200B;**[!UICONTROL Collect the strings to translate]**&#x200B;链接以更新Web应用程序中的字符串。
 
-Adobe Campaign收集在所有静态元素的&#x200B;**[!UICONTROL Texts]**&#x200B;选项卡中定义的字段和字符串的标签：HTML块、Javascript等。静态元素在Web窗体[&#128279;](static-elements-in-a-web-form.md)的静态元素中详细。
+Adobe Campaign收集在所有静态元素的&#x200B;**[!UICONTROL Texts]**&#x200B;选项卡中定义的字段和字符串的标签：HTML块、Javascript等。静态元素在Web窗体](static-elements-in-a-web-form.md)的[静态元素中详细。
 
 ![Web应用程序的“翻译”选项卡，其中收集要翻译的字符串链接和要翻译的字符串](assets/s_ncs_admin_survey_trad_tab.png)
 
@@ -89,7 +93,7 @@ Adobe Campaign收集在所有静态元素的&#x200B;**[!UICONTROL Texts]**&#x200
 
 ### 筛选字符串 {#filtering-strings}
 
-默认情况下，将显示Web应用程序的每种翻译语言。 有两种默认筛选器：语言和状态。 单击&#x200B;**[!UICONTROL Filters]**&#x200B;按钮，然后单击&#x200B;**[!UICONTROL By language or status]**&#x200B;以显示匹配的下拉框。 您还可以创建高级过滤器。 有关筛选器的更多信息，请参阅[Campaign v8 （控制台）文档](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/audience/create-filters){target=_blank}。
+默认情况下，将显示Web应用程序的每种翻译语言。 有两种默认筛选器：语言和状态。 单击&#x200B;**[!UICONTROL Filters]**&#x200B;按钮，然后单击&#x200B;**[!UICONTROL By language or status]**&#x200B;以显示匹配的下拉框。 您还可以创建高级过滤器。 有关筛选器的更多信息，请参阅[Campaign v8 （控制台）文档](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-filters){target=_blank}。
 
 ![翻译选项卡筛选器菜单，包含按语言或状态筛选，筛选状态为要翻译的法语字符串](assets/s_ncs_admin_survey_trad_tab_en.png)
 
@@ -123,11 +127,11 @@ Adobe Campaign收集在所有静态元素的&#x200B;**[!UICONTROL Texts]**&#x200
 
 ### 导出文件 {#exporting-files}
 
-1. 选择要导出其字符串的Web应用程序，右键单击，然后选择&#x200B;**[!UICONTROL Actions > Export strings for translation...]**
+1. Select要导出其字符串的Web应用程序，右键单击，然后选择&#x200B;**[!UICONTROL Actions > Export strings for translation...]**
 
    ![Web应用程序列表右键单击“操作”菜单，并突出显示翻译的导出字符串](assets/s_ncs_admin_survey_trad_export.png)
 
-1. 选择&#x200B;**[!UICONTROL Export strategy]** ：
+1. Select和&#x200B;**[!UICONTROL Export strategy]** ：
 
    * **[!UICONTROL One file per language]**：导出将为每种翻译语言生成一个文件。 每个文件对所有选定的Web应用程序都是通用的。
    * **[!UICONTROL One file per Web application]**：导出将为每个选定的Web应用程序生成一个文件。 每个文件将包含所有翻译语言。
@@ -144,7 +148,7 @@ Adobe Campaign收集在所有静态元素的&#x200B;**[!UICONTROL Texts]**&#x200
      >此类型的导出不适用于XLIFF导出。
 
 1. 然后，选择要记录文件的&#x200B;**[!UICONTROL Target folder]**。
-1. 选择文件格式（ **[!UICONTROL CSV]**&#x200B;或&#x200B;**[!UICONTROL XLIFF]** ）并单击&#x200B;**[!UICONTROL Start]**。
+1. Select文件格式（ **[!UICONTROL CSV]**&#x200B;或&#x200B;**[!UICONTROL XLIFF]** ）并单击&#x200B;**[!UICONTROL Start]**。
 
 ![导出翻译向导的字符串（每种语言一个文件，目标文件夹，CSV或XLIFF格式，开始）](assets/s_ncs_admin_survey_trad_export_start.png)
 
@@ -166,7 +170,7 @@ Adobe Campaign收集在所有静态元素的&#x200B;**[!UICONTROL Texts]**&#x200
 
    ![Web应用程序列表右键单击“操作”菜单，突出显示导入翻译字符串](assets/s_ncs_admin_survey_trad_import.png)
 
-1. 选择要导入的文件，然后单击&#x200B;**[!UICONTROL Upload]**。
+1. Select要导入的文件，然后单击&#x200B;**[!UICONTROL Upload]**。
 
    ![导入已翻译字符串向导，其中包含已选定进行导入的本地CSV文件以及“上传”按钮](assets/s_ncs_admin_survey_trad_import_start.png)
 
@@ -188,7 +192,7 @@ Web窗体以Web应用程序属性的&#x200B;**[!UICONTROL Localization]**&#x200B
 &lang=xx
 ```
 
-如果URL中的语言之前还有其他参数。 例如：**https://myserver/webApp/APP34?status=1&lang=en**
+如果URL中的语言之前还有其他参数。 例如：**https://myserver/webApp/APP34?status=1&amp;lang=en**
 
 下面列出了默认提供的翻译语言和词典。
 
@@ -449,7 +453,7 @@ Web窗体以Web应用程序属性的&#x200B;**[!UICONTROL Localization]**&#x200B
 >[!NOTE]
 >
 >如果此Web应用程序已经使用了其他参数，请添加&#x200B;**&amp;lang=**。\
->例如：**https://myserver/webApp/APP34?status=1&lang=en**
+>例如：**https://myserver/webApp/APP34?status=1&amp;lang=en**
 
 ## 高级翻译配置 {#advanced-translation-configuration}
 

@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '288'
+source-wordcount: '328'
 ht-degree: 0%
 ---
 # 配置接口{#configuring-the-interface}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何更改Nms_DefaultRcpSchema变量、创建新表单和创建新类型的文件夹，以便您可以在Adobe Campaign界面中查看和编辑新收件人表的数据。
+
+>[!ENDSHADEBOX]
 
 要在Adobe Campaign界面中查看新收件人表并与其对话，请应用以下步骤：
 

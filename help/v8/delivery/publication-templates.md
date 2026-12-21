@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '813'
+source-wordcount: '847'
 ht-degree: 1%
 ---
 # 发布模板{#publication-templates}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何识别发布模板、创建和配置该模板，以及如何使用多文件生成功能，以便为输出文档中的每个分区标记生成文件。
+
+>[!ENDSHADEBOX]
 
 ## 关于发布模板 {#about-publication-templates}
 

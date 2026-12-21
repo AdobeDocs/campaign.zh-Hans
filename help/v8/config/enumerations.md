@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '822'
+source-wordcount: '854'
 ht-degree: 1%
 ---
 # 使用明细列表 {#enumerations}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用枚举类型并设置别名清理，以便标准化字段值，使数据输入更加一致并简化查询。
+
+>[!ENDSHADEBOX]
 
 枚举（也称为明细列表）是预定义的值列表，可用于填写某些字段。 枚举有助于标准化字段值，使数据输入更加一致并简化查询。
 
@@ -102,14 +108,14 @@ ht-degree: 1%
 
    ![将值转换为别名](assets/convert-into-aliases.png)
 
-1. 选择要以别名转换的值，然后单击&#x200B;**[!UICONTROL Next]**。
+1. Select要转换为别名的值，然后单击&#x200B;**[!UICONTROL Next]**。
 1. 单击&#x200B;**[!UICONTROL Start]**&#x200B;运行转换。
 
    执行完成后，别名将添加到&#x200B;**别名**&#x200B;选项卡的列表中。 您可以关联正确的值以替换错误的条目。 要执行此操作，请执行以下操作：
 
-1. 选择要清除的值。
+1. Select要清理的值。
 1. 单击&#x200B;**详细信息……**&#x200B;按钮。
-1. 在下拉列表中选择新值。
+1. Select下拉列表中的新值。
 
    ![创建新别名](assets/define-new-alias.png)
 

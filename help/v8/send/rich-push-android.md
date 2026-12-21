@@ -30,16 +30,22 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2484'
+source-wordcount: '2521'
 ht-degree: 3%
 ---
 # 设计 Android 富推送投放 {#rich-push}
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用“轮播”、“输入框”和“计时器”等模板定义Android富推送内容，以及设置“通知”选项和HTTPv1附加选项，以便进一步个性化推送通知。
+
+>[!ENDSHADEBOX]
+
 >[!IMPORTANT]
 >
->在设计富推送通知之前，您首先需要配置V2连接器。 有关详细过程，请参阅[此页面](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application-android#configuring-external-account-android)。
+>在设计富推送通知之前，您首先需要配置V2连接器。 有关详细过程，请参阅[此页面](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application-android#configuring-external-account-android)。
 
 使用Firebase Cloud Messaging，您可以选择两种类型的消息：
 
@@ -120,7 +126,7 @@ ht-degree: 3%
 
    您可以选择在推送通知中最多包含三个按钮。 如果您选择&#x200B;**[!UICONTROL Remind later button]**，则最多只能包含两个按钮。
 
-1. 选择按钮链接URL的&#x200B;**[!UICONTROL Link type]**：
+1. Select按钮链接URL的&#x200B;**[!UICONTROL Link type]**：
 
    * **[!UICONTROL Web URL]**： Web URL可将用户指引到在线内容。 单击后，它们将提示设备的默认Web浏览器打开并导航到指定的URL。
 

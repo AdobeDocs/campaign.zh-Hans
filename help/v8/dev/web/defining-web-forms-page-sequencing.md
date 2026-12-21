@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '938'
+source-wordcount: '977'
 ht-degree: 0%
 ---
 # 定义Web窗体页面排序{#defining-web-forms-page-sequencing}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何插入跳转到其他页面或表单、使用测试框并添加脚本，以便您可以根据用户提供的答案对表单进行排序并显示不同的页面。
+
+>[!ENDSHADEBOX]
 
 该表单可以包含一个或多个页面。 它通过图表构建，允许您对页面进行排序、测试、脚本执行、页面跳转和记录步骤。 全局图设计模式与Campaign工作流相同。
 
@@ -114,7 +118,7 @@ ht-degree: 0%
 
 ![包含分支订单+10和订单1—>9的测试对话框以及定义其条件的“编辑分支”对话框。](assets/s_ncs_admin_survey_test_ex2.png)
 
-选择&#x200B;**[!UICONTROL Activate the default branching]**&#x200B;选项可添加过渡，以用于所有条件都不为true的情况。 如果定义的条件涵盖了所有可能的情况，则无需使用此选项。
+Select **[!UICONTROL Activate the default branching]**&#x200B;选项可添加过渡，以用于所有条件都不为true的情况。 如果定义的条件涵盖了所有可能的情况，则无需使用此选项。
 
 接下来，当以下一个或多个条件为true时，定义页面排序：
 

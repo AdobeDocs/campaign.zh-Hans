@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1314'
 ht-degree: 3%
 ---
 # 在Campaign UI中监控投放 {#delivery-dashboard}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问投放列表、使用投放仪表板选项卡以及排查投放缓慢问题，以便您可以监测投放和在发送消息期间遇到的问题。
+
+>[!ENDSHADEBOX]
 
 监测投放对于确保营销活动有效并接触到客户至关重要。 Adobe Campaign提供了一些工具，用于访问投放并通过投放列表和投放仪表板监控其性能。
 
@@ -56,7 +62,7 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->对于大型投放，您可能希望更新这些值。 要实现此目的，请选择相关投放，然后右键单击它。 选择&#x200B;**[!UICONTROL Action > Recompute delivery and tracking indicators...]**，然后使用该助理更新此信息。
+>对于大型投放，您可能希望更新这些值。 要实现此目的，请选择相关投放，然后右键单击它。 Select **[!UICONTROL Action > Recompute delivery and tracking indicators...]**，然后使用该助手更新此信息。
 
 ## 投放仪表板概述 {#delivery-dashboard-overview}
 
@@ -132,7 +138,7 @@ ht-degree: 3%
 
 这样，您就可以确保以最佳方式在各种Web客户端、Web邮件和设备上向收件人显示您的消息。
 
-有关收件箱渲染的更多信息，请参阅Campaign[&#128279;](inbox-rendering.md)中的收件箱渲染
+有关收件箱渲染的更多信息，请参阅Campaign](inbox-rendering.md)中的[收件箱渲染
 
 
 ## 投放审核 {#delivery-audit-}
@@ -159,11 +165,11 @@ ht-degree: 3%
 
 * 如果投放计数器与您的投放不匹配，请尝试重新计算指示器，方法是在Adobe Campaign资源管理器中右键单击相关投放，然后选择&#x200B;**[!UICONTROL Actions]** > **[!UICONTROL Recompute delivery and tracking indicators]**&#x200B;以重新同步。 有关跟踪指示器的详细信息，请参阅此[部分](../reporting/delivery-reports.md#tracking-indicators)。
 
-您还可以通过投放仪表板使用不同的报告跟踪您的投放。 有关更多信息，请参阅此[&#128279;](../reporting/delivery-reports.md)章节。
+您还可以通过投放仪表板使用不同的报告跟踪您的投放。 有关更多信息，请参阅此](../reporting/delivery-reports.md)章节[。
 
 >[!NOTE]
 >
->作为Campaign v8托管云服务用户，基础架构由Adobe进行监控和管理。 如果您遇到投放指示器或功能板同步的长期问题，请联系Adobe客户关怀团队。
+>作为Campaign v8 Managed Cloud Services用户，基础架构由Adobe进行监控和管理。 如果您遇到投放指示器或功能板同步的长期问题，请联系Adobe客户关怀团队。
 
 ## 对缓慢投放进行故障排除 {#troubleshooting-slow-deliveries}
 
@@ -189,4 +195,4 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->作为Campaign v8托管云服务用户，服务器基础架构监控由Adobe管理。 如果您在投放发送时遇到永久性性能问题，请联系Adobe客户关怀团队，并提供您的投放日志。
+>作为Campaign v8 Managed Cloud Services用户，服务器基础架构监控由Adobe管理。 如果您在投放发送时遇到永久性性能问题，请联系Adobe客户关怀团队，并提供您的投放日志。

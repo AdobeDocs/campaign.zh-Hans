@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3612'
+source-wordcount: '3647'
 ht-degree: 6%
 ---
 # 压力规则{#pressure-rules}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建压力规则、定义阈值和权重以及设置周期，以避免在数据库中过度招揽群体（也称为营销疲劳度）。
+
+>[!ENDSHADEBOX]
 
 通过实施销售压力管理，您可以避免在数据库中过度招徕顾客，这也称为营销疲劳度。 为此，您可以定义每个收件人的最大消息数。 它还允许您在营销活动之间实施仲裁规则，以将最佳消息发送给目标受众。
 

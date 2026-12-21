@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 1%
+source-wordcount: '419'
+ht-degree: 0%
 ---
 # 入站电子邮件{#inbound-emails}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何输入POP3服务器参数、编写处理每封邮件的脚本以及设置计划和过期时间，以便从POP3邮件服务器下载和处理电子邮件。
+
+>[!ENDSHADEBOX]
 
 通过&#x200B;**入站电子邮件**&#x200B;活动，可从POP3邮件服务器下载和处理电子邮件。
 

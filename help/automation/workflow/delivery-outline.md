@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '260'
+source-wordcount: '298'
 ht-degree: 1%
 ---
 # 投放概要{#delivery-outline}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何选择投放概要和计划的联系日期、添加类型规则以及调用优惠引擎，以便您能够显示当前营销活动中投放概要中引用的优惠。
+
+>[!ENDSHADEBOX]
 
 **投放大纲**&#x200B;允许您在营销活动工作流中使用大纲。 必须预先在营销活动中创建大纲。
 

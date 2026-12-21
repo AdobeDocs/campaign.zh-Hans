@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2989'
+source-wordcount: '3032'
 ht-degree: 1%
 ---
 # 入站渠道产品建议{#offers-on-an-inbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何向匿名访客提供优惠，以及如何切换到匿名环境以供未识别的联系人使用，以便在匿名浏览器登录后立即向其显示一般优惠和个性化优惠。
+
+>[!ENDSHADEBOX]
 
 ## 向匿名访客展示优惠 {#presenting-an-offer-to-an-anonymous-visitor}
 
@@ -47,7 +51,7 @@ Neobank网站希望在其网站上显示选件，以定向浏览页面的未识�
 
 ### 创建匿名环境 {#creating-an-anonymous-environment}
 
-按照[创建优惠环境](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"}（Campaign v8文档）中详述的过程创建基于&#x200B;**访客**&#x200B;维度的匿名环境。
+按照[创建优惠环境](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"}（Campaign v8文档）中详述的过程创建基于&#x200B;**访客**&#x200B;维度的匿名环境。
 
 您将获得一个包含新环境的树结构：
 
@@ -68,7 +72,7 @@ Neobank网站希望在其网站上显示选件，以定向浏览页面的未识�
 
    ![带有标签匿名Web高级优惠和已选择入站Web渠道的优惠空间对话框](assets/offer_inbound_anonymous_example_006.png)
 
-1. 选择用于空间的选件内容字段，并通过选中相关框根据需要指定这些字段。
+1. Select用于空间的选件内容字段，并根据需要通过选中相关框指定这些字段。
 
    这样，任何缺少以下元素之一的选件都将不符合此空间的条件：
 
@@ -116,7 +120,7 @@ Neobank网站希望在其网站上显示选件，以定向浏览页面的未识�
 
    ![Financial产品类别的“选件”列表中的“新建”按钮打开“新建选件”对话框](assets/offer_inbound_anonymous_example_013.png)
 
-1. 选择现成的匿名优惠模板或之前创建的模板。
+1. Select现成的匿名优惠模板或之前创建的模板。
 
    ![包含新匿名选件(emptyAnonOffer)和新选件(emptyOfferVisitor)的选件模板列表](assets/offer_inbound_anonymous_example_014.png)
 
@@ -147,7 +151,7 @@ Neobank网站希望在其网站上显示选件，以定向浏览页面的未识�
 
 ### 在网站上配置Web选件空间 {#configure-the-web-offer-space-on-the-website}
 
-要使您刚刚配置的选件在网站上可见，请将JavaScript代码插入到您网站的HTML页面中。 此代码调用交互引擎。 有关详细信息，请参阅[关于入站渠道](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/offers/inbound/interaction-present-offers){target="_blank"}（Campaign v8文档）。
+要使您刚刚配置的选件在网站上可见，请将JavaScript代码插入到您网站的HTML页面中。 此代码调用交互引擎。 有关详细信息，请参阅[关于入站渠道](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/inbound/interaction-present-offers){target="_blank"}（Campaign v8文档）。
 
 1. 转到HTML页面并插入一个@id属性，该属性的值与之前创建的匿名优惠空间的内部名称匹配（请参阅[创建匿名优惠空间](#creating-anonymous-offer-spaces)），前面有&#x200B;**i_**。
 
@@ -211,7 +215,7 @@ Neobank公司希望为两个不同的目标创建营销选件。 它希望为其
 
 ### 为匿名联系人创建环境 {#creating-an-environment-for-anonymous-contacts}
 
-1. 通过投放映射助手（**访客**&#x200B;映射）为匿名入站交互创建优惠环境。 有关更多信息，请参阅[创建选件环境](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"}（Campaign v8文档）。
+1. 通过投放映射助手（**访客**&#x200B;映射）为匿名入站交互创建优惠环境。 有关更多信息，请参阅[创建选件环境](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"}（Campaign v8文档）。
 
    ![优惠设计树和环境 — 访客属性，传入匿名交互的环境](assets/offer_env_anonymous_003.png)
 
@@ -318,7 +322,7 @@ Neobank公司希望为两个不同的目标创建营销选件。 它希望为其
 在此示例中，联系人识别是根据Adobe Campaign数据库中的电子邮件地址进行的。 要将收件人电子邮件添加到空间，请应用以下流程：
 
 1. 在已识别的环境中，转到选件空间文件夹。
-1. 选择&#x200B;**最佳选件**&#x200B;选件空间，然后单击&#x200B;**[!UICONTROL Advanced parameters]**。
+1. Select **最佳选件**&#x200B;选件空间，然后单击&#x200B;**[!UICONTROL Advanced parameters]**。
 
    ![使用高级参数链接打开“目标识别”选项卡](assets/offer_inbound_fallback_example_044.png)的Web最佳优惠已识别空间
 

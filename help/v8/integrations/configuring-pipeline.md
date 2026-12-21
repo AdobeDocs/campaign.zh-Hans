@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
+source-wordcount: '916'
 ht-degree: 2%
 ---
 # 配置管道 {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建Adobe Developer项目，配置管道选项和Consumer参数，并验证设置，以便发送电子邮件的营销活动工作流使用触发器进行定位。
+
+>[!ENDSHADEBOX]
 
 在实例配置文件中配置身份验证参数，例如客户ID、私钥和身份验证端点。
 
@@ -56,7 +62,7 @@ ht-degree: 2%
 在开始此配置之前，请检查您是否拥有：
 
 * Adobe Developer项目
-* 有效的组织ID — 要查找您的组织ID，请参阅[此页面](https://experienceleague.adobe.com/zh-hans/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}
+* 有效的组织ID — 要查找您的组织ID，请参阅[此页面](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}
 * 具有组织访问权限的开发人员
 * Adobe Analytics中的有效触发器配置
 
@@ -66,7 +72,7 @@ ht-degree: 2%
 
 您必须为组织启用触发器集成的Adobe Developer帐户令牌。
 
-在[本页](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}中了解如何创建您的Adobe技术帐户。 请注意，将API添加到Adobe Developer凭据时需要选择&#x200B;**[!UICONTROL Adobe Analytics]**。
+在[本页](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}中了解如何创建您的Adobe技术帐户。 请注意，将API添加到Adobe Developer凭据时需要选择&#x200B;**[!UICONTROL Adobe Analytics]**。
 
 ## 步骤2：配置管道选项 {#configuring-nmspipeline}
 

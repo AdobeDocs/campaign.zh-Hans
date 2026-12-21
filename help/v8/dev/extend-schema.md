@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '386'
 ht-degree: 1%
 ---
 # 扩展模式{#extend-schemas}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建扩展模式、更新数据库结构和调整输入表单，以便您可以自定义Campaign数据模型以满足实施的需求。
+
+>[!ENDSHADEBOX]
 
 作为技术用户，您可以自定义Campaign数据模型以满足实施的需求：将元素添加到现有架构、修改架构中的元素或删除元素。
 

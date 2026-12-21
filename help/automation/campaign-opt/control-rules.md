@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '457'
+source-wordcount: '499'
 ht-degree: 1%
 ---
 # 控制规则{#control-rules}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用现成规则执行常规检查、创建控制规则并在SQL中输入控制公式，以便您能够保证消息在投放之前的有效性和质量。
+
+>[!ENDSHADEBOX]
 
 利用控制规则，您可以保证消息在投放前的有效性和质量：字符显示、短信大小、地址格式等。
 

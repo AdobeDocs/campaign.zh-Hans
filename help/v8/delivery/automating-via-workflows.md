@@ -37,12 +37,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '841'
+source-wordcount: '881'
 ht-degree: 0%
 ---
 # 使用工作流实现自动化{#automating-via-workflows}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何自动创建和投放内容、创建内容以供以后发布，以及使用工作流创建投放及其内容，以便在目标查询和内容更新完成后开始投放。
+
+>[!ENDSHADEBOX]
 
 可以使用工作流自动创建、编辑和发布内容管理内容。
 
@@ -186,7 +192,7 @@ ht-degree: 0%
 
 ### 从Amazon Simple Storage Service (S3)连接器导入内容 {#importing-content-from-amazon-simple-storage-service--s3--connector}
 
-如果您的投放内容位于Amazon Simple Storage Service (S3)存储桶中，则可以轻松地将此内容加载到Adobe Campaign投放中。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/load-delivery-content.html?lang=zh-Hans){target="_blank"}。
+如果您的投放内容位于Amazon Simple Storage Service (S3)存储桶中，则可以轻松地将此内容加载到Adobe Campaign投放中。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/load-delivery-content.html){target="_blank"}。
 
 
 ## 半自动更新 {#semi-automatic-update}

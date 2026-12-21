@@ -26,14 +26,18 @@ feature_v2:
 subfeature_v2:
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '193'
-ht-degree: 3%
+source-wordcount: '228'
+ht-degree: 2%
 ---
 # 扩展示例{#extension-example}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用新属性扩展nms:interaction架构，在资格标准中使用它们，并在SOAP调用中引用它们，以便您可以扩充优惠的资格标准。
+
+>[!ENDSHADEBOX]
 
 对于入站联系人（呼叫中心或网站），可使用一组资格规则向给定联系人建议最相关的选件。 要扩充优惠的资格标准，请扩展&#x200B;**nms:interaction**&#x200B;架构。
 
@@ -49,4 +53,4 @@ ht-degree: 3%
 
   ![合格查询编辑器，其国家/地区代码和上次访问页面交互字段均可选作条件。](assets/s_ncs_configuration_offer_context.png)
 
-* 配置SOAP调用时，插入&#x200B;**上下文** XML元素以引用在交互架构中添加的上下文信息。 有关详细信息，请参阅[通过SOAP集成（服务器端）](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/offers/inbound/interaction-integration){target="_blank"}（Campaign v8文档）。
+* 配置SOAP调用时，插入&#x200B;**上下文** XML元素以引用在交互架构中添加的上下文信息。 有关详细信息，请参阅[通过SOAP集成（服务器端）](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/inbound/interaction-integration){target="_blank"}（Campaign v8文档）。

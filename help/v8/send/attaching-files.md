@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1290'
+source-wordcount: '1321'
 ht-degree: 3%
 ---
 # 将文件附加到电子邮件{#attaching-files}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何遵循附件护栏、附加本地文件以及创建计算附件，以便为每个收件人个性化附件内容。
+
+>[!ENDSHADEBOX]
 
 ## 关于电子邮件附件 {#about-email-attachments}
 
@@ -34,16 +40,16 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->为了避免出现性能问题，建议每封电子邮件不要附加多个附件。 可以从Campaign选项列表中配置建议的阈值。 请参阅[Campaign Classic文档](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=zh-Hans#delivery)。
+>为了避免出现性能问题，建议每封电子邮件不要附加多个附件。 可以从Campaign选项列表中配置建议的阈值。 请参阅[Campaign Classic文档](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html#delivery)。
 
 可能存在两种情况：
 
-* 选择文件并按原样将其附加到投放。
+* Select一个文件，并按原样将其附加到投放中。
 * 为每个收件人个性化附件内容。 在这种情况下，您需要创建一个&#x200B;**计算附件**：附件的名称是在每封邮件的传递时计算的，具体取决于收件人。 如果您有&#x200B;**可变数字打印**&#x200B;选项，则内容也可以在交付时个性化，并转换为PDF格式。
 
 >[!NOTE]
 >
->此类配置通常在投放模板中执行。 有关详细信息，请参见此 [&#x200B; 页面](../send/create-templates.md)。
+>此类配置通常在投放模板中执行。 有关详细信息，请参见此 [ 页面](../send/create-templates.md)。
 
 ## 护栏 {#attachments-guardrails}
 
@@ -51,7 +57,7 @@ ht-degree: 3%
 
 Adobe还建议限制附加文件的大小和数量。 默认情况下，您只能将一个文件作为附件添加到电子邮件中。 可通过`NmsDelivery_MaxRecommendedAttachments`选项配置此阈值。
 
-在[Campaign Classic文档](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=zh-Hans#delivery)的Campaign选项列表中了解详情。
+在[Campaign Classic文档](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html#delivery)的Campaign选项列表中了解详情。
 
 ## 附加本地文件 {#attaching-a-local-file}
 
@@ -69,7 +75,7 @@ Adobe还建议限制附加文件的大小和数量。 默认情况下，您只�
 
 您还可以直接将文件拖放到投放&#x200B;**[!UICONTROL Attachments]**&#x200B;字段中，或使用投放助理工具栏中的&#x200B;**[!UICONTROL Attach]**&#x200B;图标，
 
-在投放助理工具栏中，电子邮件参数部分![&#128279;](assets/s_ncs_user_wizard_add_file_ico.png)旁边的附加图标
+在投放助理工具栏中，电子邮件参数部分](assets/s_ncs_user_wizard_add_file_ico.png)旁边的![附加图标
 
 选择文件后，会立即将其上传到服务器，以便在交付时可用。 它列在&#x200B;**[!UICONTROL Attachments]**&#x200B;字段中。
 
@@ -119,9 +125,9 @@ Adobe还建议限制附加文件的大小和数量。 默认情况下，您只�
 
 对于此类附件，请应用以下配置步骤：
 
-1. 选择要上传的文件。
+1. Select要上传的文件。
 1. 根据需要指定标签。
-1. 选择&#x200B;**[!UICONTROL Upload file on the server]**，然后单击&#x200B;**[!UICONTROL Update on server]**&#x200B;开始传输。
+1. Select **[!UICONTROL Upload file on the server]**，然后单击&#x200B;**[!UICONTROL Update on server]**&#x200B;开始传输。
 1. 您可以显示预览。 要实现此目的，请选择收件人。
 
    ![附件定义对话框，用于预览从预览列表选择的收件人的个性化PDF](assets/s_ncs_user_wizard_email_calc_attachement_07.png)

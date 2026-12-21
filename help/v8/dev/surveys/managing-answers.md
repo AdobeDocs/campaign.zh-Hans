@@ -19,12 +19,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1168'
+source-wordcount: '1205'
 ht-degree: 0%
 ---
 # 管理答案{#managing-answers}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在存档字段中存储收集的答案、存档原始答案和分配得分，以便您可以保存收集的答案的原始副本，并在测试或脚本中使用得分。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -76,7 +82,7 @@ ht-degree: 0%
 
 若要在一个字段中存储不同类型的约定，请创建一个&#x200B;**[!UICONTROL Text]**&#x200B;输入字段并选择&#x200B;**[!UICONTROL Store answers to a question]**&#x200B;选项。
 
-单击&#x200B;**[!UICONTROL New field...]**&#x200B;链接并输入字段属性。 选择&#x200B;**[!UICONTROL Multiple values]**&#x200B;选项以启用多个要存储的值。
+单击&#x200B;**[!UICONTROL New field...]**&#x200B;链接并输入字段属性。 Select的&#x200B;**[!UICONTROL Multiple values]**&#x200B;选项可允许存储多个值。
 
 ![为选择了多个值选项的合同创建新的存档字段对话框。](assets/s_ncs_admin_survey_storage_multi_ex1.png)
 
@@ -112,7 +118,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->对于其他类型的字段，语法在[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"}中有详细说明（Campaign v8文档）。
+>对于其他类型的字段，语法在[此部分](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"}中有详细说明（Campaign v8文档）。
 
 ### 存储设置 {#storage-settings}
 

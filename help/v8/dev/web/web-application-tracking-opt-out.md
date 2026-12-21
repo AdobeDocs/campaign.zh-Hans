@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '740'
-ht-degree: 2%
+source-wordcount: '781'
+ht-degree: 1%
 ---
 # 选择退出 Web 应用程序跟踪{#web-application-tracking-opt-out}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何配置选择退出横幅并使用API设置选择退出Cookie，以便您可以停止跟踪通过Cookie或Web信标选择退出行为跟踪的最终用户的Web行为。
+
+>[!ENDSHADEBOX]
 
 通过Adobe Campaign，对于通过Cookie或Web信标选择退出行为跟踪的最终用户，您可以停止跟踪其Web行为。 该功能包括显示横幅以向最终用户展示该选项的功能；您可以将这些横幅添加到Web应用程序或登陆页面中。
 
@@ -47,13 +51,13 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->当脚本编写始终遵循[安全和隐私核对清单](https://helpx.adobe.com/cn/campaign/kb/acc-security.html#dev)中所述的准则时。
+>当脚本编写始终遵循[安全和隐私核对清单](https://helpx.adobe.com/campaign/kb/acc-security.html#dev)中所述的准则时。
 
 ## 配置横幅 {#configuring-the-banner-}
 
 要在Web应用程序或登陆页面中显示，需要配置横幅。
 
-Adobe Campaign附带一个横幅示例，您必须根据自己的需求进行调整。 此横幅版本在内容模型文件夹中显示为个性化块。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=zh-Hans){target="_blank"}。
+Adobe Campaign附带一个横幅示例，您必须根据自己的需求进行调整。 此横幅版本在内容模型文件夹中显示为个性化块。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html){target="_blank"}。
 
 >[!IMPORTANT]
 >

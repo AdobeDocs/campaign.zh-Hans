@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1578'
+source-wordcount: '1611'
 ht-degree: 1%
 ---
 # 创建第一个描述性分析报告 {#using-the-descriptive-analysis-wizard}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何启动描述性分析助手、定义过滤器以便生成有关部分数据的统计信息，以及配置定性和定量分发模板。
+
+>[!ENDSHADEBOX]
 
 要创建描述性分析报告，请使用专用助手。 配置取决于要分析的数据以及所需的渲染。
 

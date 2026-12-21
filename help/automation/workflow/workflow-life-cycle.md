@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '279'
-ht-degree: 2%
+source-wordcount: '314'
+ht-degree: 1%
 ---
 # 工作流生命周期 {#workflow-life-cycle}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解“正在编辑”、“已开始”和“已完成”状态的含义以及如何读取工作流显示，以便识别哪些活动已执行以及哪些活动正在进行。
+
+>[!ENDSHADEBOX]
 
 工作流周期有三个主要步骤。
 

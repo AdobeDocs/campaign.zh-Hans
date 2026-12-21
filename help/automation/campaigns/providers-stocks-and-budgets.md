@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2173'
+source-wordcount: '2211'
 ht-degree: 1%
 ---
 # 供应商、库存和预算{#providers-stocks-and-budgets}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建服务提供商及其成本结构、设置库存和订单管理以及计算预算，以便确定与交货相关的成本并管理相关库存。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign允许您定义将参与在营销活动中执行的作业的服务提供商。 Adobe Campaign管理员从主视图中定义有关服务提供商和相关成本结构的信息。 服务提供商从交付中引用，其成本结构允许计算与此交付相关的成本以及相关库存的管理。
 

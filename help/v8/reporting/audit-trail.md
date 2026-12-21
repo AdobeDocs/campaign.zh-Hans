@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '678'
-ht-degree: 2%
+source-wordcount: '710'
+ht-degree: 1%
 ---
 # 审核记录{#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问审核跟踪，检查对实体所做的最后修改，并为特定活动启用或禁用该修改以节省数据库空间。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign中的&#x200B;**[!UICONTROL Audit trail]**&#x200B;功能提供了对实例中的重要实体进行的所有修改的粒度记录，通常是对实例的顺利操作产生显着影响的修改。 作为实时日志，它可以捕获操作和事件发生的详细列表。
 
@@ -69,7 +75,7 @@ Adobe Campaign中的&#x200B;**[!UICONTROL Audit trail]**&#x200B;功能提供了�
 
 * **选项审核记录**&#x200B;允许您检查活动和对选项所做的最后修改。
 
-  有关选项的更多信息，请参阅此[页面](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options)。
+  有关选项的更多信息，请参阅此[页面](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options)。
 
 * **投放审核跟踪**&#x200B;允许您检查投放的活动和上次所做的修改。
 
@@ -109,7 +115,7 @@ Adobe Campaign中的&#x200B;**[!UICONTROL Audit trail]**&#x200B;功能提供了�
 
 1. 此时将打开&#x200B;**[!UICONTROL Audit trail]**&#x200B;窗口，其中包含您的实体列表。 Adobe Campaign将审核其他实体的创建、编辑和删除操作。
 
-   选择其中一个实体以了解有关上次修改的更多信息。
+   Select其中一个实体，用于了解有关上次修改的更多信息。
 
 1. **[!UICONTROL Audit entity]**&#x200B;窗口为您提供有关所选实体的更多详细信息，例如：
 
@@ -135,7 +141,7 @@ Adobe Campaign中的&#x200B;**[!UICONTROL Audit trail]**&#x200B;功能提供了�
 
 1. 在&#x200B;**[!UICONTROL Administration]**&#x200B;菜单下，选择&#x200B;**[!UICONTROL Platform]**，然后选择&#x200B;**[!UICONTROL Options]**。
 
-1. 根据要激活/取消激活的实体，选择以下选项之一：
+1. 根据要激活/取消激活的实体，Select提供以下选项之一：
 
    * 对于工作流： **[!UICONTROL XtkAudit_Workflows]**
    * 对于架构： **[!UICONTROL XtkAudit_DataSchema]**

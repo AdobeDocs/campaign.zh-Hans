@@ -31,20 +31,26 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '266'
-ht-degree: 3%
+source-wordcount: '302'
+ht-degree: 2%
 ---
 # 配置 A/B 测试 {#configuring-a-b-testing}
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用查询和拆分活动、生成补码选项和投放版本构建工作流，以便您可以在投放日志中跟踪子集的行为。
+
+>[!ENDSHADEBOX]
+
 本节详细介绍如何构建工作流以执行A/B测试。
 
-1. 创建新工作流，然后配置查询活动以定向所需群体。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html?lang=zh-Hans){target="_blank"}。
+1. 创建新工作流，然后配置查询活动以定向所需群体。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html){target="_blank"}。
 
-1. 添加拆分活动以将目标群体划分为多个子集。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/split.html?lang=zh-Hans){target="_blank"}。
+1. 添加拆分活动以将目标群体划分为多个子集。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/split.html){target="_blank"}。
 
-1. 打开活动，然后根据需要配置每个子集。 有关如何配置&#x200B;**[!UICONTROL Split]**&#x200B;活动的更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/workflows/wf-activities/targeting-activities/split){target="_blank"}（Campaign v8文档）。
+1. 打开活动，然后根据需要配置每个子集。 有关如何配置&#x200B;**[!UICONTROL Split]**&#x200B;活动的更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/wf-activities/targeting-activities/split){target="_blank"}（Campaign v8文档）。
 
    在本例中，我们希望通过向10%的目标群体展示新闻稿中的每一个，来测试2个新主题。
 

@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '737'
 ht-degree: 1%
 ---
 # 定义 Web 窗体布局{#defining-web-forms-layout}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何创建容器、在列和单元格中定位字段以及定义标签的位置，以便您可以组合页面的字段并配置其布局。
+
+>[!ENDSHADEBOX]
 
 ## 创建容器 {#creating-containers}
 
@@ -84,7 +88,7 @@ Web窗体的布局在每个容器中逐页定义，并且可以根据需要过�
 
 标题和列表分别占据一个单元格（因此是容器的整行），复选框会扩展到两个单元格上。 根据字段类型，归属于输入字段的单元格数定义在&#x200B;**[!UICONTROL General]**&#x200B;选项卡或&#x200B;**[!UICONTROL Advanced]**&#x200B;选项卡中：
 
-在“显示”设置![&#128279;](assets/s_ncs_admin_survey_container_ex2.png)下将单元格数设置为2的复选框元素的高级选项卡
+在“显示”设置](assets/s_ncs_admin_survey_container_ex2.png)下将单元格数设置为2的复选框元素的![高级选项卡
 
 ## 定义标签位置 {#defining-the-position-of-labels}
 

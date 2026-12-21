@@ -28,16 +28,22 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1850'
+source-wordcount: '1882'
 ht-degree: 1%
 ---
 # 选择营销活动受众 {#marketing-campaign-deliveries}
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何发送到组、在活动工作流中构建受众以及添加控制组，以便在邮件投放后监视收件人的行为。
+
+>[!ENDSHADEBOX]
+
 在营销活动中，您可以为每个投放定义：
 
-* 目标受众。 您可以向收件人[&#128279;](#send-to-a-group)的[列表发送消息，或在工作流](#build-the-main-target-in-a-workflow)中构建受众
+* 目标受众。 您可以向收件人](#send-to-a-group)的[列表发送消息，或在工作流](#build-the-main-target-in-a-workflow)中构建[受众
 * 对照组。 您可以[添加控制组](#add-a-control-group)来监视邮件传递后的收件人行为
 * 种子地址 — 在[在Campaign](../../v8/audiences/test-profiles.md)中创建测试用户档案中了解更多信息。
 
@@ -270,6 +276,6 @@ Select工作区左侧的列表中的对象，并将其链接以构建目标。
 
 以下视频介绍了如何向营销活动添加控制组。
 
->[!VIDEO](https://video.tv.adobe.com/v/3446928?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/335606?quality=12)
 
-[此处](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=zh-Hans){target="_blank"}提供了其他Campaign操作方法视频。
+[此处](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html){target="_blank"}提供了其他Campaign操作方法视频。

@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1984'
+source-wordcount: '2020'
 ht-degree: 7%
 ---
 # 全局报告 {#global-reports}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从“报告”选项卡中打开全局报告，读取诸如投放吞吐量和用户活动等报告，并使用订阅跟踪，以便监视投放活动和订阅。
+
+>[!ENDSHADEBOX]
 
 这些报告涉及整个数据库中的数据活动。 要查看报告仪表板，请转到&#x200B;**[!UICONTROL Reports]**&#x200B;选项卡。
 
@@ -74,7 +80,7 @@ Adobe Campaign主页的![报告选项卡，显示带有报告图块的全局报�
 
 >[!NOTE]
 >
->您还可以使用[控制面板](https://experienceleague.adobe.com/docs/control-panel/using/sftp-management/sftp-storage-management.html?lang=zh-Hans){target="_blank"}监控每小时发送的投放数量。
+>您还可以使用[控制面板](https://experienceleague.adobe.com/docs/control-panel/using/sftp-management/sftp-storage-management.html){target="_blank"}监控每小时发送的投放数量。
 >
 >所有管理员用户都可访问控制面板。 [此页面](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/managing-permissions.html?lang=zh-Hans#discover-control-panel){target="_blank"}详细介绍了授予用户管理员访问权限的步骤。
 >
@@ -313,7 +319,7 @@ The following indicators are used:
 
   >[!NOTE]
   >
-  >有关硬退回和软退回的详细信息，请参阅Campaign[&#128279;](../send/quarantines.md)中的隔离管理。
+  >有关硬退回和软退回的详细信息，请参阅Campaign](../send/quarantines.md)中的[隔离管理。
 
 * **[!UICONTROL Opens]**：与成功处理的邮件数相比，至少打开过一次邮件的目标收件人数的百分比。
 * **[!UICONTROL Clicks]**：与成功处理的邮件数相比，至少点击过一次投放的用户数的百分比。

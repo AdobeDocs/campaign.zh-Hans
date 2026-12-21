@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1246'
+source-wordcount: '1288'
 ht-degree: 1%
 ---
 # 创建摘要列表{#creating-a-summary-list}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何加载文件、通过引用表的链接扩充数据、在协调后更新数据库以及创建概要列表，以便您可以创建扩充数据的全局视图。
+
+>[!ENDSHADEBOX]
 
 此使用案例详细说明了如何创建工作流，在收集文件并完成几项增强后，可让您创建摘要列表。 此示例基于在商店中进行购买的联系人列表。
 

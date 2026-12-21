@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '541'
+source-wordcount: '583'
 ht-degree: 0%
 ---
 # 使用多对多关系进行查询 {#querying-using-a-many-to-many-relationship}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何筛选集合元素（使用does not exist作为运算符）、将名称切换为大写并添加计算字段，以便在定义的时间段提取不含跟踪日志的用户档案。
+
+>[!ENDSHADEBOX]
 
 在本例中，我们要恢复过去7天内未联系的收件人。 此查询涉及所有投放。
 

@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '409'
-ht-degree: 3%
+source-wordcount: '443'
+ht-degree: 2%
 ---
 # 增量查询{#incremental-query}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何计划增量查询并设置其历史记录（以天为单位），以便您可以根据条件定期选择目标，同时排除已定向的人员。
+
+>[!ENDSHADEBOX]
 
 增量查询允许您根据条件定期选择目标，同时排除已为此条件设定了目标的人员。
 

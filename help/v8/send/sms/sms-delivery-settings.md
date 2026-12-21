@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '788'
+source-wordcount: '825'
 ht-degree: 1%
 ---
 # 短信投放设置 {#sms-settings}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在投放模板中配置短信选项卡字段，如发件人地址、传输模式和每条消息的最大短信数，以避免重复设置每条短信的投放。
+
+>[!ENDSHADEBOX]
 
 短信投放所需的技术设置包括：
 

@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '528'
+source-wordcount: '564'
 ht-degree: 2%
 ---
 # 查询收件人表 {#querying-recipient-table}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何在通用查询编辑器中选择输出列、对结果进行排序、组合筛选条件和预览查询结果，以便您可以恢复满足多个条件的收件人。
+
+>[!ENDSHADEBOX]
 
 在本例中，我们要恢复其电子邮件域为“orange.co.uk”且不在伦敦居住的收件人的姓名和电子邮件。
 

@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 092262c7-768c-4e86-9b2b-c52516f6a030
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/XWkWbgrMASz-9FfrXC23tTwiw54oQH5U4iWM9fa2FDQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,18 +28,24 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '244'
+source-wordcount: '282'
 ht-degree: 4%
 ---
 # 创建预定义过滤器{#creating-pre-defined-filters}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过选择字段、运算符和值并预览结果来创建预定义过滤器，以便定义资格规则，以便在创建优惠期间轻松重复使用。
+
+>[!ENDSHADEBOX]
 
 创建预定义过滤器，定义可在选件创建期间轻松重复使用的目标群体的资格规则。 它们特定于每个环境，并将选件参数考虑在内。
 
 >[!NOTE]
 >
->Adobe Campaign Web UI为您提供了一个用户友好的界面，可轻松管理和自定义预定义过滤器以满足您的特定需求。 创建一次并保存，以供将来使用。 要了解有关Web UI预定义过滤器的更多信息，请参阅[Adobe Campaign Web UI文档](https://experienceleague.adobe.com/zh-hans/docs/campaign-web/v8/start/predefined-filters){target=_blank}。
+>Adobe Campaign Web UI为您提供了一个用户友好的界面，可轻松管理和自定义预定义过滤器以满足您的特定需求。 创建一次并保存，以供将来使用。 要了解有关Web UI预定义过滤器的更多信息，请参阅[Adobe Campaign Web UI文档](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/predefined-filters){target=_blank}。
 
 
 要创建预定义过滤器，请应用以下流程：
@@ -55,14 +62,14 @@ ht-degree: 4%
 
    ![应用程序筛选器对话框，其“标签”字段设置为“电子邮件渠道”](assets/offer_filter_create_002.png)
 
-1. 选择筛选条件将关注的字段。
+1. Select筛选条件将关注的字段。
 
    ![使用从收件人字段中选择的Email字段Select表达式对话框](assets/offer_filter_create_003.png)
 
-1. 根据需要选择运算符和值，然后保存查询。
+1. 如有必要，Select一个运算符和一个值，然后保存查询。
 
    运算符设置为的电子邮件表达式的![筛选条件不为空](assets/offer_filter_create_004.png)
 
 1. 单击&#x200B;**[!UICONTROL Preview]**&#x200B;查看筛选结果。
 
-   电子邮件渠道筛选器的“预览”选项卡，其中列出了与筛选器匹配的收件人![&#128279;](assets/offer_filter_create_006.png)
+   电子邮件渠道筛选器的“预览”选项卡，其中列出了与筛选器匹配的收件人](assets/offer_filter_create_006.png)![

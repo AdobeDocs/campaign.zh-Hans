@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '347'
+source-wordcount: '379'
 ht-degree: 3%
 ---
 # 设计 Web 应用程序{#designing-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何使用“预览”子选项卡检查Web应用程序设计期间的错误、插入图表和表，以及识别概述类型和编辑表单类型Web应用程序。
+
+>[!ENDSHADEBOX]
 
 根据与[Web窗体](about-web-forms.md)相同的原则创建和管理Web应用程序。
 

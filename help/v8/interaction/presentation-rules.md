@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '733'
 ht-degree: 0%
 ---
 # 呈现规则{#presentation-rules}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何创建优惠呈现类型规则并应用它，以便被收件人拒绝的优惠不再提供给该收件人。
+
+>[!ENDSHADEBOX]
 
 ## 创建推荐规则 {#creating-a-presentation-rule}
 
@@ -72,11 +76,11 @@ ht-degree: 0%
 
    ![建议最大数量数量字段设置为1](assets/offer_typology_example_008.png)的优惠呈现选项卡
 
-1. 选择&#x200B;**[!UICONTROL Offers for the same category]**&#x200B;筛选器以排除&#x200B;**加拿大**&#x200B;类别中的所有选件。
+1. 使用&#x200B;**[!UICONTROL Offers for the same category]**&#x200B;筛选器Select以排除&#x200B;**加拿大**&#x200B;类别中的所有选件。
 
    建议中的![选件下拉列表与所选同一类别的选件一起计数](assets/offer_typology_example_020.png)
 
-1. 选择&#x200B;**[!UICONTROL Rejected propositions]**&#x200B;筛选器以仅考虑收件人拒绝的建议。
+1. Select **[!UICONTROL Rejected propositions]**&#x200B;筛选器以仅考虑收件人拒绝的建议。
 
    在要计算且已选择被拒绝的建议的建议中的![建议状态下拉列表](assets/offer_typology_example_021.png)
 
@@ -107,13 +111,13 @@ ht-degree: 0%
    ![收件人建议选项卡，预览子选项卡，列出适用于美洲类别的优惠](assets/offer_typology_example_015.png)
 
 1. 首先，创建电子邮件投放，将选件定位到&#x200B;**频繁出差者**&#x200B;的收件人。
-1. 选择优惠引擎调用参数。
+1. Select优惠引擎调用参数。
 
    在我们的示例中，选择了&#x200B;**Travel in America**&#x200B;类别，该类别包含&#x200B;**Canada**&#x200B;和&#x200B;**United States**&#x200B;子类别。
 
    ![具有美洲类别的电子邮件投放的选件管理对话框，每封邮件2个建议](assets/offer_typology_example_016.png)
 
-1. 在消息正文中插入优惠并发送投放。 有关更多信息，请参阅[关于出站渠道](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/offers/interaction-send-offers){target="_blank"}（Campaign v8文档）。
+1. 在消息正文中插入优惠并发送投放。 有关更多信息，请参阅[关于出站渠道](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-send-offers){target="_blank"}（Campaign v8文档）。
 
    收件人已收到他们符合条件的优惠。
 

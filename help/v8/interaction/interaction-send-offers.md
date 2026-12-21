@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: d39b1768-4c39-4d64-b9b6-d9c9424a2b0d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/K-eSL7fzZ0mPQgyumhnWSDBPbvkEml80n0aGrJWazd8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1565'
+source-wordcount: '1606'
 ht-degree: 2%
 ---
 # 发送产品建议{#send}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将优惠插入到投放中，选择一个或多个类别，以便您可以优化引擎的优惠选择，并通过扩充、优惠引擎和按单元格活动的优惠在工作流中显示优惠。
+
+>[!ENDSHADEBOX]
 
 选件引擎要选择某个选件，该选件必须获得批准并且可在&#x200B;**实时**&#x200B;环境中使用。 [了解详情](interaction-offer.md#approve-offers)
 
@@ -43,7 +50,7 @@ ht-degree: 2%
 
    ![使用“选件”按钮发送电子邮件投放，打开选件管理对话框，其中显示空的选件空间字段](assets/offer_delivery_001.png)
 
-1. 选择与优惠环境匹配的空间。
+1. Select与您的选件环境匹配的空间。
 
    ![选件管理对话框中的选件空间下拉列表，其中列出了可用的电子邮件选件空间](assets/offer_delivery_002.png)
 
@@ -57,7 +64,7 @@ ht-degree: 2%
 
    ![优惠管理对话框，其中每条消息的建议数量字段设置为2](assets/offer_delivery_005.png)
 
-1. 根据需要选择&#x200B;**[!UICONTROL Exclude non-eligible recipients]**&#x200B;选项。 [了解详情](#parameters-for-calling-offer-engine)
+1. 如有必要，Select **[!UICONTROL Exclude non-eligible recipients]**&#x200B;选项。 [了解详情](#parameters-for-calling-offer-engine)
 
    ![选择了“排除不符合条件的收件人”选项的优惠管理对话框](assets/offer_delivery_006.png)
 
@@ -93,7 +100,7 @@ ht-degree: 2%
 
 ### 扩充 {#enrichment}
 
-通过&#x200B;**扩充**&#x200B;活动，您可以将优惠或链接添加到投放收件人的优惠中。[了解详情](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/enrichment.html?lang=zh-Hans){target="_blank"}。
+通过&#x200B;**扩充**&#x200B;活动，您可以将优惠或链接添加到投放收件人的优惠中。[了解详情](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/enrichment.html){target="_blank"}。
 
 例如，您可以在投放之前扩充收件人查询的数据。
 
@@ -110,7 +117,7 @@ ht-degree: 2%
 
 1. 添加并打开&#x200B;**扩充**&#x200B;活动。
 1. 在&#x200B;**[!UICONTROL Enrichment]**&#x200B;选项卡中，选择&#x200B;**[!UICONTROL Add data]**。
-1. 在要添加的数据类型中选择&#x200B;**[!UICONTROL An offer proposition]**。
+1. 要添加的数据类型中的Select **[!UICONTROL An offer proposition]**。
 
    ![选择了优惠建议选项的其他数据向导](assets/int_enrichment_offer2.png)
 
@@ -137,9 +144,9 @@ ht-degree: 2%
 
 为此请执行以下操作步骤：
 
-1. 在活动的&#x200B;**[!UICONTROL Enrichment]**&#x200B;选项卡中选择&#x200B;**[!UICONTROL Add data]**。
+1. 在活动的&#x200B;**[!UICONTROL Enrichment]**&#x200B;选项卡中Select **[!UICONTROL Add data]**。
 1. 在选择要添加的数据类型的窗口中，选择&#x200B;**[!UICONTROL A link]**。
-1. 选择要建立的链接类型及其目标。 在本例中，目标是选件架构。
+1. Select要建立的链接类型及其目标。 在本例中，目标是选件架构。
 
    ![链接定义步骤，其中链接的目标始终可用，且营销选件架构作为目标](assets/int_enrichment_link1.png)
 
@@ -180,7 +187,7 @@ ht-degree: 2%
 
 **[!UICONTROL Offer engine]**&#x200B;活动还允许您在投放之前指定对优惠引擎的调用。
 
-有关&#x200B;**优惠引擎**&#x200B;活动的详细信息，请参阅[此页面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offer-engine.html?lang=zh-Hans){target="_blank"}。
+有关&#x200B;**优惠引擎**&#x200B;活动的详细信息，请参阅[此页面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offer-engine.html){target="_blank"}。
 
 此活动与引擎调用中的&#x200B;**扩充**&#x200B;活动的工作原理相同，即在投放前使用引擎计算的优惠扩充集客群体数据。
 
@@ -203,7 +210,7 @@ ht-degree: 2%
 
 利用&#x200B;**[!UICONTROL Offers by cell]**&#x200B;活动，可将集客群体（例如从查询）分发到多个区段中，并指定要为每个区段呈现的选件。
 
-有关&#x200B;**单元格选件**&#x200B;活动的详细信息，请参阅[此页面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offers-by-cell.html?lang=zh-Hans){target="_blank"}。
+有关&#x200B;**单元格选件**&#x200B;活动的详细信息，请参阅[此页面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offers-by-cell.html){target="_blank"}。
 
 为此，请使用以下流程：
 

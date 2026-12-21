@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '534'
+source-wordcount: '569'
 ht-degree: 0%
 ---
 # 假设验证跟踪{#hypothesis-tracking}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何读取假设的指标、查看收件人反应以及打开假设报告，以便查看对营销活动和投放执行的假设的结果。
+
+>[!ENDSHADEBOX]
 
 假设计算的结果可在Adobe Campaign平台的各个级别上获得：通过假设计算出的指标和目标群体反应可通过实际假设以及营销活动和投放提供的假设报告中查看。
 
@@ -88,7 +92,7 @@ ht-degree: 0%
 1. 假设验证计算完成后，转到Adobe Campaign树的&#x200B;**[!UICONTROL Campaign management > Measurement hypotheses]**&#x200B;节点。
 1. Select所需的假设验证，然后单击&#x200B;**[!UICONTROL Reactions]**&#x200B;选项卡以查看营销活动后可能购买产品的收件人列表。
 
-   假设验证的回应选项卡，其中列出了回应者以及每个回应是否属于控制组。![&#128279;](assets/response_hypothesis_reactions_001.png)
+   假设验证的回应选项卡，其中列出了回应者以及每个回应是否属于控制组。](assets/response_hypothesis_reactions_001.png)![
 
 ## 报告 {#reports}
 

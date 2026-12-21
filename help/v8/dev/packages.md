@@ -47,12 +47,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2026'
+source-wordcount: '2060'
 ht-degree: 1%
 ---
 # 使用数据包{#data-packages}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何选择包类型、导出包、管理包定义和导入包，以便您可以导出数据配置并将其集成到另一个Adobe Campaign环境中。
+
+>[!ENDSHADEBOX]
 
 ## 包入门 {#gs-data-packages}
 
@@ -126,7 +132,7 @@ XML文档必须以`<package>`元素开始和结束。 后续的任何`<entities>
 要导出数据包中的一组对象，请执行以下步骤：
 
 1. 通过资源管理器的&#x200B;**[!UICONTROL Tools > Advanced > Export package...]**&#x200B;菜单浏览到资源包导出助手。
-1. 选择[类型的包](#types-of-packages)。
+1. Select [类型的包](#types-of-packages)。
 
    ![包导出向导，包含用户包、平台包和管理员包选项，已选择用户包](assets/package_type.png)
 
@@ -134,7 +140,7 @@ XML文档必须以`<package>`元素开始和结束。 后续的任何`<entities>
 
    >[!CAUTION]
    >
-   >如果导出&#x200B;**[!UICONTROL Offer category]**、**[!UICONTROL Offer environment]**、**[!UICONTROL Program]**&#x200B;或&#x200B;**[!UICONTROL Plan]**&#x200B;类型文件夹，请勿选择&#x200B;**xtk:folder**，因为可能会丢失一些数据。 选择与文件夹对应的实体：选件类别为&#x200B;**nms:offerCategory**，选件环境为&#x200B;**nms:offerEnv**，程序为&#x200B;**nms:program**，计划为&#x200B;**nms:plan**。
+   >如果导出&#x200B;**[!UICONTROL Offer category]**、**[!UICONTROL Offer environment]**、**[!UICONTROL Program]**&#x200B;或&#x200B;**[!UICONTROL Plan]**&#x200B;类型文件夹，请勿选择&#x200B;**xtk:folder**，因为可能会丢失一些数据。 Select与文件夹对应的实体： **nms:offerCategory** （选件类别）、**nms:offerEnv** （选件环境）、**nms:program** （程序）和&#x200B;**nms:plan** （计划）。
 
    依赖关系机制控制实体导出顺序。 有关详细信息，请参阅[管理依赖项](#manage-dependencies)。
 
@@ -159,7 +165,7 @@ XML文档必须以`<package>`元素开始和结束。 后续的任何`<entities>
 
 >[!NOTE]
 >
->在Campaign架构[&#128279;](database-links.md)的链接管理中定义了链接到架构元素的完整性类型。
+>在Campaign架构](database-links.md)的[链接管理中定义了链接到架构元素的完整性类型。
 
 #### 导出营销活动 {#export-a-campaign}
 
@@ -261,7 +267,7 @@ template="xtk:folder" pkgAdmin="@id != 0">
 
 1. 右键单击所需的实体，然后选择&#x200B;**[!UICONTROL Actions > Export in a package]**。
 
-1. 选择&#x200B;**[!UICONTROL Add to a package definition]**，然后选择要向其中添加实体的包定义。
+1. Select **[!UICONTROL Add to a package definition]**，然后选择要向其中添加实体的包定义。
 
 1. 实体已添加到包定义并将随包一起导出（请参阅[从包定义导出包](#export-packages-from-a-package-definition)）。
 
@@ -285,7 +291,7 @@ template="xtk:folder" pkgAdmin="@id != 0">
 
 要从资源包定义导出资源包，请执行以下步骤：
 
-1. 选择要导出的包定义，单击&#x200B;**[!UICONTROL Actions]**&#x200B;按钮，然后选择&#x200B;**[!UICONTROL Export the package]**。
+1. Select要导出的包定义，单击&#x200B;**[!UICONTROL Actions]**&#x200B;按钮，然后选择&#x200B;**[!UICONTROL Export the package]**。
 1. 检查导出文件的名称和位置。
 1. 单击&#x200B;**[!UICONTROL Start]**&#x200B;按钮启动导出。
 
@@ -298,7 +304,7 @@ template="xtk:folder" pkgAdmin="@id != 0">
 要导入现有的数据包，请执行以下步骤：
 
 1. 通过客户端控制台的主菜单&#x200B;**[!UICONTROL Tools > Advanced > Import package]**&#x200B;访问导入助手。
-1. 选择XML文件并单击&#x200B;**[!UICONTROL Open]**。
+1. Select XML文件并单击&#x200B;**[!UICONTROL Open]**。
 
 然后，要导入的包的内容将显示在编辑器的中间部分。
 

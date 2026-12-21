@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '210'
+source-wordcount: '243'
 ht-degree: 3%
 ---
 # 测试{#test}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何在测试活动中将条件定义为JavaScript表达式，并在初始化脚本中计算结果，以便您可以在不同的条件下重复使用该结果。
+
+>[!ENDSHADEBOX]
 
 **Test**&#x200B;类型活动激活满足与其关联的条件的第一个过渡。 如果未满足任何条件，并且激活了&#x200B;**[!UICONTROL Use the default fork]**&#x200B;选项，则将激活默认过渡。
 

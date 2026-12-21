@@ -15,12 +15,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '996'
+source-wordcount: '1033'
 ht-degree: 2%
 ---
 # 设计调查{#building-a-survey}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建调查、添加字段以及配置多选控件和问题容器，以便让用户能够使用该调查并在数据库中收集并存档答案。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -34,7 +40,7 @@ ht-degree: 2%
 
 Web窗体通过树的&#x200B;**[!UICONTROL Resources > Online > Web applications]**&#x200B;节点访问。 要创建调查，请单击应用程序列表上方的&#x200B;**[!UICONTROL New]**&#x200B;按钮，或者右键单击列表并选择&#x200B;**[!UICONTROL New]**。
 
-选择调查模板（默认为&#x200B;**[!UICONTROL newSurvey]**）。
+Select调查模板（默认为&#x200B;**[!UICONTROL newSurvey]**）。
 
 ![打开模板列表以选择调查或Web窗体模板的“新建Web应用程序”对话框。](assets/s_ncs_admin_survey_select_template.png)
 
@@ -116,7 +122,7 @@ Web窗体通过树的&#x200B;**[!UICONTROL Resources > Online > Web applications
 
 ![选中“以HTML格式输入标题”选项并显示HTML编辑器的“问题容器常规”选项卡。](assets/s_ncs_admin_question_label.png)
 
-在标签字段中输入问题的标签。 在这种情况下，将应用表单样式表中的样式。 选择&#x200B;**[!UICONTROL Enter the title in HTML format]**&#x200B;选项以对其进行个性化。 这将为您提供HTML编辑器的访问权限。
+在标签字段中输入问题的标签。 在这种情况下，将应用表单样式表中的样式。 Select **[!UICONTROL Enter the title in HTML format]**&#x200B;选项可对其进行个性化。 这将为您提供HTML编辑器的访问权限。
 
 >[!NOTE]
 >

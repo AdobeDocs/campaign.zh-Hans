@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '292'
-ht-degree: 10%
+source-wordcount: '333'
+ht-degree: 9%
 ---
 # 定期投放{#recurring-delivery}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何从投放模板配置循环投放活动，了解每次执行时都会创建一个新的投放实例，并取消活动或停止工作流以避免进一步创建实例。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Recurring delivery]**&#x200B;活动允许您配置特定于营销活动的投放模板发生次数。
 
@@ -68,6 +72,6 @@ ht-degree: 10%
 
 此视频介绍如何配置循环投放和调度程序活动。
 
->[!VIDEO](https://video.tv.adobe.com/v/27510?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/25040?quality=12)
 
-[此处](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=zh-Hans){target="_blank"}提供了其他Campaign操作方法视频。
+[此处](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html){target="_blank"}提供了其他Campaign操作方法视频。

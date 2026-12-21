@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '566'
-ht-degree: 1%
+source-wordcount: '603'
+ht-degree: 0%
 ---
 # 添加明细列表类型计算字段 {#adding-an-enumeration-type-calculated-field}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何将Enumerations类型计算字段添加到查询中并处理带有警告或错误的缺少的枚举值，以使查询结果更易于读取。
+
+>[!ENDSHADEBOX]
 
 在此处，我们要创建具有&#x200B;**[!UICONTROL Enumerations]**&#x200B;类型计算字段的查询。 此字段将在数据预览窗口中生成附加列。 此列将指定作为每个收件人（0、1和2）的结果返回的数值。 将为新列中的每个值指定性别：如果值等于“0”，则“1”为“男性”、“2”为“女性”或“未指示”。
 

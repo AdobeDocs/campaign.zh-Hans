@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '777'
+source-wordcount: '819'
 ht-degree: 2%
 ---
 # 配置对报告的访问权限{#configuring-access-to-the-report}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何设置显示上下文和访问授权、创建指向报告的链接、预览并发布该链接，以便您可以与其他操作员共享该链接并在可用报告列表中显示该链接。
+
+>[!ENDSHADEBOX]
 
 ## 报告显示上下文 {#report-display-context}
 
@@ -141,7 +145,7 @@ ht-degree: 2%
 
 通过特定设置，您可以控制错误。 在报告的URL中找到&#x200B;**_uuid**&#x200B;设置。 您可以将&#x200B;**&amp;_preview**&#x200B;或&#x200B;**&amp;_debug**&#x200B;设置添加到其中。
 
-要了解有关这些设置的更多信息，请参阅[Web窗体](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"}（Campaign v8文档）章节的&#x200B;**定义Web窗体属性**&#x200B;部分。
+要了解有关这些设置的更多信息，请参阅[Web窗体](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"}（Campaign v8文档）章节的&#x200B;**定义Web窗体属性**&#x200B;部分。
 
 ## 发布报告 {#publishing-the-report}
 

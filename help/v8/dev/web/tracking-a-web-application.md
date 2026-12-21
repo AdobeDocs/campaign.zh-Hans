@@ -32,14 +32,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '511'
+source-wordcount: '548'
 ht-degree: 3%
 ---
 # 跟踪 Web 应用程序访问{#tracking-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用跟踪标记跟踪访问、识别流量源以及在使用数字内容编辑器设计的页面中插入标记，以便您可以定义多个导航路径并评估其成功与否。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign允许您通过插入跟踪标记来跟踪和测量Web应用程序页面上的访问次数。 此功能可用于所有Web应用程序类型（表单、网页等）。
 

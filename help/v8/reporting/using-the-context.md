@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '549'
 ht-degree: 1%
 ---
 # 在报表中使用上下文{#using-the-context}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何直接筛选表和图表中的数据并使用报表上下文中的数据，以便您能够选择要在报表中显示的数据，而无需预先使用其他查询。
+
+>[!ENDSHADEBOX]
 
 当您想要以&#x200B;**[!UICONTROL tables]**&#x200B;或&#x200B;**[!UICONTROL charts]**&#x200B;的形式表示数据时，可以从两个来源获取数据：新查询（请参阅[定义数据的直接筛选器](#defining-a-direct-filter-on-data)）或报表上下文（请参阅[使用上下文数据](#using-context-data)）。
 
@@ -55,7 +59,7 @@ ht-degree: 1%
 
 在以下示例中，我们希望图表仅显示生活在法国以及年内购买产品的收件人用户档案。
 
-要定义此筛选器，请将页面放入图表并对其进行编辑。 单击&#x200B;**[!UICONTROL Filter data]**&#x200B;链接并创建与要显示的数据匹配的过滤器。 有关在Adobe Campaign中构建查询的更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"}（Campaign v8文档）。
+要定义此筛选器，请将页面放入图表并对其进行编辑。 单击&#x200B;**[!UICONTROL Filter data]**&#x200B;链接并创建与要显示的数据匹配的过滤器。 有关在Adobe Campaign中构建查询的更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"}（Campaign v8文档）。
 
 ![](assets/s_ncs_advuser_report_wizard_029.png)
 

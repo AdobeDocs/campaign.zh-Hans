@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1339'
+source-wordcount: '1372'
 ht-degree: 1%
 ---
 # 管理营销资源{#managing-marketing-resources}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何添加、锁定、批准和发布营销资源，并将它们链接到营销活动，以便您可以随时跟踪每个资源的状态和历史记录。
+
+>[!ENDSHADEBOX]
 
 使用Adobe Campaign管理和跟踪活动生命周期中涉及的营销资源。 这些营销资源可以是白皮书、数据文件、徽标或任何其他与活动相关的资产。
 
@@ -44,7 +50,7 @@ ht-degree: 1%
 
 1. 单击 **[!UICONTROL Create]** 按钮。
    ![营销活动选项卡中的营销资源列表，其中突出显示“创建”按钮。](assets/add-a-mkt-resource.png)
-1. 将该文件拖放到“营销资源”窗口中，以将其上传到Campaign服务器。 您还可以使用&#x200B;**[!UICONTROL Upload file to server...]**&#x200B;链接。
+1. 将该文件拖放到“营销资源”窗口中，以将其上传到Campaign服务器。 您还可以使用&#x200B;**[!UICONTROL Upload file to server...]**链接。
    ![具有上载文件到服务器链接的市场营销资源创建窗口以添加文件。](assets/mkt-resource-creation.png)
 
 上传完成后，资源将添加到可用资源列表中。

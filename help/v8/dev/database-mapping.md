@@ -30,12 +30,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '372'
-ht-degree: 1%
+source-wordcount: '411'
+ht-degree: 0%
 ---
 # 数据库映射{#database-mapping}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何生成架构的SQL名称和字段约束，以及如何以XML格式存储字段，以便添加字段而无需修改数据库的物理结构。
+
+>[!ENDSHADEBOX]
 
 示例架构的SQL映射提供了以下XML文档：
 

@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '245'
 ht-degree: 2%
 ---
 # 筛选重复的收件人 {#filtering-duplicated-recipients}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用存在（如运算符）查询收件人投放日志，并将每个投放的一个条件与AND相结合，以便您可以恢复投放中出现两次或更多次的收件人。
+
+>[!ENDSHADEBOX]
 
 在本例中，我们要筛选在投放中出现两次或更多次的收件人，以恢复重复的用户档案。
 

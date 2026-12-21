@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '154'
+source-wordcount: '190'
 ht-degree: 3%
 ---
 # 执行设置{#execution-settings}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何根据优先级安排低活动时间的模拟，并在日志中记录SQL查询，以优化Adobe Campaign性能并检测可能发生的故障。
+
+>[!ENDSHADEBOX]
 
 创建模拟时，您可以根据需要指定执行设置。 利用这些设置，可在活动较少时执行模拟（取决于其优先级），或在日志中记录SQL查询。 此阶段是可选的。
 

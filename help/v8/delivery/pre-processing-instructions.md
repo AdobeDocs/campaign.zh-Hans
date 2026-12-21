@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '577'
+source-wordcount: '606'
 ht-degree: 1%
 ---
 # 预处理指令 {#pre-processing-instructions}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在投放内容中使用include、value和foreach预处理指令，以便编写跟踪电子邮件的URL脚本。
+
+>[!ENDSHADEBOX]
 
 您可以在投放内容中使用特定语法来添加说明，并为跟踪电子邮件的URL编写脚本。 &lt;%@说明不是JavaScript：此语法特定于Adobe Campaign。
 

@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '467'
-ht-degree: 2%
+source-wordcount: '508'
+ht-degree: 1%
 ---
 # 向操作员发送个性化提醒{#sending-personalized-alerts-to-operators}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何将查询群体保存到实例变量中，测试群体计数，并设置警报活动，以便在发送给操作员的警报中包含目标群体的字段。
+
+>[!ENDSHADEBOX]
 
 在本例中，我们希望向操作员发送警报，该警报将包含打开了新闻稿但未单击新闻稿所包含链接的用户档案名称。
 

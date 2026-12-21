@@ -32,14 +32,18 @@ subfeature_v2:
     internal-label: Access management
   - id: e519a22f-a06a-42fc-9d09-d78a3ab2c434
     internal-label: Monitoring guidelines
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '184'
-ht-degree: 36%
+source-wordcount: '225'
+ht-degree: 29%
 ---
 # 监测作业执行 {#monitoring-job-execution}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何读取作业的日志消息和拒绝的记录并检查其状态，以便直接从导入/导出作业列表中跟踪导入和导出作业的执行。
+
+>[!ENDSHADEBOX]
 
 您可以直接从导入/导出作业列表中跟踪导入和导出作业的执行情况。
 

@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '956'
+source-wordcount: '988'
 ht-degree: 2%
 ---
 # 一致性规则{#consistency-rules}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建容量类型规则、定义最大负载以及排除多余的消息，以避免消息投放所关注的平台过载。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign通过营销活动类型中包含的一组规则，确保通信的连续性。 其目的是控制发送给收件人的投放，如数量、性质、相关性等。
 

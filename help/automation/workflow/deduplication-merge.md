@@ -23,14 +23,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '745'
-ht-degree: 10%
+source-wordcount: '785'
+ht-degree: 9%
 ---
 # 使用外部重复数据删除活动的合并功能 {#deduplication-merge}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何激活合并功能、配置要合并的字段的规则以及查看合并记录，以便定义要合并到单个结果数据记录中的一组字段。
+
+>[!ENDSHADEBOX]
 
 ## 关于此用例 {#about-this-use-case}
 

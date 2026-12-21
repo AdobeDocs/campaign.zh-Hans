@@ -5,6 +5,7 @@ feature: Monitoring
 role: User, Developer
 level: Beginner
 exl-id: ed88e1d6-c0d5-4a85-9f3e-be670f4bcc10
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/VeDV3OsmWKOlAGNhUiDb5uDmjX0lXWa1RnA3KHm6F-w'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -28,12 +29,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '621'
-ht-degree: 6%
+source-wordcount: '654'
+ht-degree: 5%
 ---
 # 配置跟踪的链接 {#how-to-configure-tracked-links}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何显示URL、设置每个链接的跟踪模式和类别，以及如何用分隔符将URL括起来，以便您可以跟踪收件人行为并避免链接损坏。
+
+>[!ENDSHADEBOX]
 
 对于每次投放，您可以跟踪邮件是否收到，以及邮件内容中插入的链接是否被点击。 这样即可在目标投放行动实施后，跟踪收件人的行为。
 
@@ -88,8 +95,8 @@ ht-degree: 6%
 * 括号[ ]
 * 大括号{ }
 
-在此示例中，URL https://www.adobe.com/cn后跟一个分号。 收件人电子邮件客户端可能会将分号解释为URL的一部分。 因此，链接可能会断开。 要避免出现此问题，您可以通过以下方式之一以分隔符括住URL：
+在此示例中，URL https://www.adobe.com后跟一个分号。 收件人电子邮件客户端可能会将分号解释为URL的一部分。 因此，链接可能会断开。 要避免出现此问题，您可以通过以下方式之一以分隔符括住URL：
 
-* (https://www.adobe.com/cn)；
-* [https://www.adobe.com/cn]；
-* {https://www.adobe.com/cn}；
+* (https://www.adobe.com)；
+* [https://www.adobe.com]；
+* {https://www.adobe.com}；

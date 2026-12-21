@@ -21,12 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '180'
-ht-degree: 5%
+source-wordcount: '215'
+ht-degree: 4%
 ---
 # 投放控制{#delivery-control}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何开始、暂停或停止投放并生成叫客过渡，以避免在启动时重复上一个工作流活动已执行的步骤。
+
+>[!ENDSHADEBOX]
 
 **投放控制**&#x200B;类型的操作允许您启动、暂停或停止投放。
 

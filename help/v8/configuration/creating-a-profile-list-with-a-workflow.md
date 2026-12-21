@@ -25,13 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 11%
+source-wordcount: '222'
+ht-degree: 9%
 ---
 # 使用工作流创建轮廓列表{#creating-a-profile-list-with-a-workflow}
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用查询活动和列表更新活动构建定位工作流，然后运行它，以便您可以基于新的收件人表创建列表类型列表。
+
+>[!ENDSHADEBOX]
 
 要基于新的收件人表创建&#x200B;**[!UICONTROL List]**&#x200B;类型列表，您需要创建将生成该列表的定向工作流。
 

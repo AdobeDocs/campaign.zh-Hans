@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: e3de776affbaac06f235dce8e03e6bdabbcfcd8a
 workflow-type: tm+mt
-source-wordcount: '1058'
+source-wordcount: '1091'
 ht-degree: 8%
 ---
 # 应用分类规则{#applying-rules}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将分类应用于投放，限制规则的应用字段，并调整计算频率以避免不必要的每日重新计算，使数据库过载。
+
+>[!ENDSHADEBOX]
 
 ## 将分类应用于投放 {#apply-a-typology-to-a-delivery}
 

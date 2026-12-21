@@ -38,14 +38,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1204'
+source-wordcount: '1241'
 ht-degree: 1%
 ---
 # 为自定义实施配置事件 {#events}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何在JavaScript中处理事件、将这些事件存储在管道事件表中，并将它们与收件人协调，以便您可以启用营销活动以定位客户并使用触发器扩充电子邮件。
+
+>[!ENDSHADEBOX]
 
 此配置的组成部分是自定义开发，需要满足以下条件：
 

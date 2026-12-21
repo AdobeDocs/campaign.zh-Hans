@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '892'
+source-wordcount: '935'
 ht-degree: 3%
 ---
 # 输入表单{#input-forms}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何构建输入表单，以便获得自动适应相应数据类型的编辑控件，并使用架构中定义的标签，然后设置其格式并使用列表类型控件和容器。
+
+>[!ENDSHADEBOX]
 
 以下是有关在Adobe Campaign中使用输入表单的一些一般原则。
 
@@ -105,7 +111,7 @@ XPath是一种语法，允许您在XML文档的树中查找节点。
 
 控件彼此相对的排列方式类似于HTML表格中使用的排列方式，可以将控件划分为若干列、交错元素或指定可用空间的占用。 但是，请记住，格式设置仅授权分配比例；您不能为对象指定固定维度。
 
-有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/forms#formatting){target="_blank"}（Campaign v8文档）。
+有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms#formatting){target="_blank"}（Campaign v8文档）。
 
 ## 列表类型控件 {#list-type-controls}
 
@@ -214,7 +220,7 @@ XPath是一种语法，允许您在XML文档的树中查找节点。
 
 容器允许您对一组控件进行分组。 它们通过&#x200B;**`<container>`**&#x200B;元素存在。 它们已用于格式化多个列中的控件以及选项卡列表的控件。
 
-有关容器以及如何在输入表单中使用这些容器的更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/developer/schemas-forms/forms#containers){target="_blank"}（Campaign v8文档）。
+有关容器以及如何在输入表单中使用这些容器的更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms#containers){target="_blank"}（Campaign v8文档）。
 
 ## 编辑窗体 {#editing-forms}
 

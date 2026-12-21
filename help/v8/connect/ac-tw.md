@@ -5,6 +5,7 @@ role: User, Admin
 feature: Social Marketing
 level: Beginner, Intermediate
 exl-id: 5523217a-b95f-4639-b941-52eb7d5a0203
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/7Vd-T9MF-QnXjdkZJe0m0Z0r5n2HL3uWC3Md2C0lZAU'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -38,12 +39,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1168'
+source-wordcount: '1206'
 ht-degree: 2%
 ---
 # 使用Campaign和X (Twitter) {#tw-ac-ovv}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何设置X开发人员帐户和应用程序、在Campaign中创建Twitter服务以及同步您的X帐户，以便您能够向关注者发布消息和发送私信。
+
+>[!ENDSHADEBOX]
 
 通过&#x200B;**管理社交网络（社交营销）**&#x200B;模块，您可以通过X（以前称为Twitter）与客户交互。 使用此功能可以：
 
@@ -54,7 +61,7 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->作为托管云服务用户，[联系Adobe](../start/campaign-faq-comprehensive.md#support)以将Campaign与X连接。必须通过专用包在您的环境中安装&#x200B;**管理社交网络（社交营销）**&#x200B;加载项，并且必须配置Twitter外部帐户。
+>作为Managed Cloud Services用户，[联系Adobe](../start/campaign-faq-comprehensive.md#support)以将Campaign与X连接。必须通过专用包在您的环境中安装&#x200B;**管理社交网络（社交营销）**&#x200B;加载项，并且必须配置Twitter外部帐户。
 
 
 要将Adobe Campaign配置为将推文发布到您的X帐户，请为这些帐户委派对Adobe Campaign的写入权限。 为此，您必须：
@@ -69,7 +76,7 @@ ht-degree: 2%
 
 若要开始使用此集成，您必须注册[X开发人员帐户](https://developer.twitter.com){target="_blank"}。
 
-Campaign使用1.1版本的X API。 要使用它，您需要通过开发人员门户申请提升的访问权限。 在此页面[&#128279;](https://developer.twitter.com/en/portal/products/elevated){target="_blank"}中了解有关X提升的访问权限的更多信息。
+Campaign使用1.1版本的X API。 要使用它，您需要通过开发人员门户申请提升的访问权限。 在此页面](https://developer.twitter.com/en/portal/products/elevated){target="_blank"}中了解有关X提升的访问权限[的更多信息。
 
 ## 在X上创建应用程序 {#create-an-app-on-twitter}
 
@@ -77,9 +84,9 @@ Campaign使用1.1版本的X API。 要使用它，您需要通过开发人员门
 
 1. 登录到您的X帐户。
 1. 连接到[X开发人员门户](https://developer.twitter.com/en/apps){target="_blank"}。
-1. 选择&#x200B;**创建应用程序**。
+1. Select **创建应用程序**。
 1. 让X助手引导您完成该过程。
-1. 要允许Adobe Campaign在您的帐户上创建帖子，请在应用程序的“用户身份验证设置”部分中编辑&#x200B;**应用程序权限**。 选择&#x200B;**读取、写入和直接消息**。
+1. 要允许Adobe Campaign在您的帐户上创建帖子，请在应用程序的“用户身份验证设置”部分中编辑&#x200B;**应用程序权限**。 Select **读取、写入和直接消息**。
 
    ![已选择“读/写”和“直接”消息的应用权限](assets/tw-permissions.png)
 
@@ -112,7 +119,7 @@ Campaign使用1.1版本的X API。 要使用它，您需要通过开发人员门
 
 1. 在&#x200B;**Adobe Campaign**&#x200B;中，浏览到&#x200B;**[!UICONTROL Profiles and targets]**&#x200B;选项卡，然后选择&#x200B;**[!UICONTROL Services and Subscriptions]**&#x200B;链接
 1. 创建新服务。
-1. 选择&#x200B;**[!UICONTROL Twitter]**&#x200B;类型。
+1. Select **[!UICONTROL Twitter]**&#x200B;类型。
 1. 输入服务的标签和内部名称。
 
    >[!CAUTION]
@@ -137,7 +144,7 @@ Campaign使用1.1版本的X API。 要使用它，您需要通过开发人员门
 要检查您的设置，您可以：
 
 * 编辑您刚刚创建的&#x200B;**Twitter**&#x200B;服务。
-* 浏览&#x200B;**[!UICONTROL Twitter page]**&#x200B;选项卡：应显示您的Twitter帐户。
+* 浏览&#x200B;**[!UICONTROL Twitter page]**选项卡：应显示您的Twitter帐户。
   在Adobe Campaign控制台中，此服务的![Twitter页面选项卡显示链接的Jane Marge帐户](assets/tw-page.png)
 
 ## 同步您的X帐户 {#synchro-tw-accounts}

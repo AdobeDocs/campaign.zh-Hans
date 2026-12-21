@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '885'
+source-wordcount: '922'
 ht-degree: 2%
 ---
 # 定义审批 {#defining-approvals}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何通过电子邮件或在控制台中响应审批、分配操作员组和设置过期时间，以便让操作员做出管理工作流的决策或确认工作流的继续执行。
+
+>[!ENDSHADEBOX]
 
 通过批准，操作员能够做出管理工作流的决策或确认工作流的继续执行情况。
 

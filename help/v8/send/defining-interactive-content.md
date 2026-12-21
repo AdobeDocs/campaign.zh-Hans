@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1553'
+source-wordcount: '1588'
 ht-degree: 3%
 ---
 # 定义交互式内容{#defining-interactive-content}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何为电子邮件内容构建AMP、满足投放要求以及定位和发送AMP电子邮件，以便您可以利用丰富且切实可行的内容改善电子邮件体验。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign允许您使用交互式[AMP for Email](https://amp.dev/about/email/)格式，该格式允许您在特定条件下发送动态电子邮件。
 
@@ -117,7 +123,7 @@ AMP for Email与现有电子邮件兼容。 除了HTML和/或纯文本之外，�
 
 1. 在AMP内容通过验证之前，根据需要进行修改。
 
-   ![已选择AMP4EMAIL格式的AMP验证器，验证状态：高亮显示PASS &#x200B;](assets/amp_validator_pass.png)
+   ![已选择AMP4EMAIL格式的AMP验证器，验证状态：高亮显示PASS ](assets/amp_validator_pass.png)
 
 1. 要预览您的内容，请将验证的内容复制并粘贴到[AMP Playground](https://playground.amp.dev)或类似的网站中。
 
@@ -152,7 +158,7 @@ AMP for Email与现有电子邮件兼容。 除了HTML和/或纯文本之外，�
 * AMP MIME部分必须包含[有效的AMP文档](https://amp.dev/documentation/guides-and-tutorials/learn/validation-workflow/validate_emails/?format=email)。
 * AMP MIME部分必须小于100KB。
 
-您还可以查阅Gmail[&#128279;](https://developers.google.com/gmail/ampemail/tips)文档的提示和已知限制。
+您还可以查阅Gmail](https://developers.google.com/gmail/ampemail/tips)文档的[提示和已知限制。
 
 ## 定位AMP电子邮件 {#targeting-amp-email}
 
@@ -160,7 +166,7 @@ AMP for Email与现有电子邮件兼容。 除了HTML和/或纯文本之外，�
 
 1. Adobe Campaign允许您测试向经适当配置的选定电子邮件地址投放AMP支持的动态电子邮件，以验证其内容和行为。 请参阅[测试选定地址的AMP电子邮件投放](#testing-amp-delivery-for-selected-addresses)。
 
-1. 测试后，您可以通过向相关电子邮件提供商注册以将您的发件人域添加到，将投放或促销活动作为AMP for Email计划的一部分发送。 请参阅向电子邮件提供商[&#128279;](#delivering-amp-emails-by-registering)注册以传递AMP电子邮件。
+1. 测试后，您可以通过向相关电子邮件提供商注册以将您的发件人域添加到，将投放或促销活动作为AMP for Email计划的一部分发送。 请参阅向电子邮件提供商](#delivering-amp-emails-by-registering)注册以传递AMP电子邮件[。
 
 ### 测试选定地址的AMP电子邮件投放 {#testing-amp-delivery-for-selected-addresses}
 
@@ -216,4 +222,4 @@ AMP for Email与现有电子邮件兼容。 除了HTML和/或纯文本之外，�
 
 以下视频介绍如何在 Adobe Campaign 中激活 AMP 并展示其用法。
 
->[!VIDEO](https://video.tv.adobe.com/v/33566?captions=chi_hans&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/29940?quality=12&learn=on)

@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1710'
+source-wordcount: '1743'
 ht-degree: 0%
 ---
 # 定义Web窗体属性{#defining-web-forms-properties}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何设置表单数据存储、错误页面、渲染、访问控制和URL参数，以便完全配置和个性化Web表单以满足您的要求。
+
+>[!ENDSHADEBOX]
 
 您可以完全配置和个性化Web窗体，以满足您的要求。 必须在属性窗口中输入参数。
 
@@ -159,7 +163,7 @@ ht-degree: 0%
 
 ![具有“登录”和“密码”字段以及“登录”按钮的身份验证表单，在启用访问控制时显示](assets/s_ncs_admin_survey_access_login.png)
 
-登录名和密码由Adobe Campaign操作员使用。 如需详细信息，请参阅[此小节](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}。
+登录名和密码由Adobe Campaign操作员使用。 如需详细信息，请参阅[此小节](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}。
 
 **[!UICONTROL Use a specific account]**&#x200B;选项允许您限制访问表单的操作员的读取或写入权限。 使用下拉框选择将负责授予这些权限的操作员或操作员组。
 

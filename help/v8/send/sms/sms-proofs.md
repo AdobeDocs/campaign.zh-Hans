@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '303'
+source-wordcount: '343'
 ht-degree: 1%
 ---
 # 发送短信投放的证明 {#sms-proof}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何发送包含特定验证目标、地址替换或种子地址的短信投放验证，并运行分析以确保您的内容在发送给受众之前获得批准。
+
+>[!ENDSHADEBOX]
 
 Adobe强烈建议您设置投放验证周期。 在将内容发送给受众之前，请确保内容已获批准。
 
@@ -45,7 +51,7 @@ Adobe强烈建议您设置投放验证周期。 在将内容发送给受众之�
 
    * **[!UICONTROL Definition of a specific proof target]**：允许您使用过滤器查询数据库中的地址作为验证目标
    * **[!UICONTROL Substitution of the address]**：允许您输入测试地址，并使用目标收件人数据验证内容。 可以手动输入替代地址，也可以从下拉列表中选择替代地址。 关联的[枚举](../../config/enumerations.md)是&#x200B;**[!UICONTROL Substitution address (rcpAddress)]**。
-     默认情况下，会随机执行替换，但您可以通过&#x200B;**[!UICONTROL Detail]**&#x200B;图标从主目标中选择特定收件人。
+     默认情况下，会随机执行替换，但您可以通过**[!UICONTROL Detail]**&#x200B;图标从主目标中选择特定收件人。
    * **[!UICONTROL Seed addresses]**：允许您访问种子地址作为验证目标。 这些地址可以从文件导入或手动输入。
    * **[!UICONTROL Specific target and Seed addresses]**：允许您合并来自收件人的种子地址和地址。
 

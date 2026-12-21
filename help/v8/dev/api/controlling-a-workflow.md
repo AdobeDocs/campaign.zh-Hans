@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '80'
-ht-degree: 12%
+source-wordcount: '113'
+ht-degree: 8%
 ---
 # 控制工作流 {#controlling-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过包含工作流ID的POST请求启动、暂停、恢复和停止工作流，以便您可以直接从REST API控制工作流。
+
+>[!ENDSHADEBOX]
 
 您可以通过包含工作流ID和所需执行命令的POST请求，直接从REST API控制工作流：
 

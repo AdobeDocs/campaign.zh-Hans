@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 3%
+source-wordcount: '213'
+ht-degree: 2%
 ---
 # 产品建议引擎{#offer-engine}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用要保留的优惠空间、联系日期和优惠数量来定义对优惠引擎的调用，以便您可以使用引擎在投放之前计算的优惠来扩充入站群体数据。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Offer engine]**&#x200B;活动允许您在投放之前定义对优惠引擎的调用。
 

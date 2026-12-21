@@ -28,12 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '200'
-ht-degree: 4%
+source-wordcount: '233'
+ht-degree: 3%
 ---
 # 什么是描述性分析 {#about-descriptive-analysis}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用助手创建定量或定性描述性分析报告，然后共享或导出这些报告，以便生成有关数据库中数据的统计信息。
+
+>[!ENDSHADEBOX]
 
 为了生成关于数据库中数据的统计数据，请使用专用助理创建描述性分析报告，并根据您的需要调整其内容和演示。
 

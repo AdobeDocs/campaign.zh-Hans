@@ -6,6 +6,7 @@ feature: Email, Push, SMS, Direct Mail, Cross Channel Orchestration
 role: User
 level: Beginner
 exl-id: 3a4de36e-ba24-49ec-8113-f32f12c8ecdd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/bgnDExQAdWAsulXRjLGA46VthqPYWfNZRJ66C4ppF9M'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -39,12 +40,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1153'
-ht-degree: 16%
+source-wordcount: '1188'
+ht-degree: 15%
 ---
 # 使用投放模板 {#work-with-delivery-template}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何复制内置模板、转换投放、从头开始创建模板以及使用模板，以便您可以重复使用配置来简化和标准化实施。
+
+>[!ENDSHADEBOX]
 
 ## 投放模板入门
 
@@ -85,7 +92,7 @@ Campaign为每个渠道提供了一组内置模板：电子邮件、推送、短
 要复制投放模板，请执行以下步骤：
 
 1. 浏览Adobe Campaign资源管理器中的&#x200B;**[!UICONTROL Resources > Templates > Delivery templates]**。
-1. 选择内置投放模板。 内置模板在列表中加粗。
+1. Select是内置的投放模板。 内置模板在列表中加粗。
 1. 右键单击并选择&#x200B;**[!UICONTROL Duplicate]**。
 
    ![已打开右键单击菜单并在内置模板上选择“复制”的投放模板列表](assets/duplicate-built-in-template.png)
@@ -104,7 +111,7 @@ Campaign为每个渠道提供了一组内置模板：电子邮件、推送、短
 
 要将投放转换为模板，请执行以下步骤：
 
-1. 从可通过Campaign资源管理器的&#x200B;**[!UICONTROL Campaign management]**&#x200B;节点访问的投放列表中选择投放。
+1. Select投放列表中的投放，可通过Campaign资源管理器的&#x200B;**[!UICONTROL Campaign management]**&#x200B;节点访问。
 
 1. 右键单击并选择&#x200B;**[!UICONTROL Actions > Save as template...]**。
 
@@ -130,7 +137,7 @@ Campaign为每个渠道提供了一组内置模板：电子邮件、推送、短
 1. 在&#x200B;**常规**&#x200B;选项卡中，确认或更改在&#x200B;**执行文件夹**、**文件夹**&#x200B;和&#x200B;**路由**&#x200B;下拉菜单中选定的位置。
 1. 使用您的电子邮件主题和目标群体完成&#x200B;**电子邮件参数**&#x200B;类别。
 1. 添加您的&#x200B;**HTML内容**&#x200B;以个性化您的模板，您可以显示[镜像页面链接](../send/mirror-page.md)和退订链接。
-1. 选择&#x200B;**预览**&#x200B;选项卡。 在&#x200B;**测试个性化**&#x200B;下拉菜单中，选择&#x200B;**收件人**&#x200B;以预览您的模板作为所选配置文件。
+1. 在&#x200B;**预览**&#x200B;选项卡上Select。 在&#x200B;**测试个性化**&#x200B;下拉菜单中，选择&#x200B;**收件人**&#x200B;以预览您的模板作为所选配置文件。
 1. 单击&#x200B;**保存**。 您的模板现已准备就绪，可用于投放。
 
 
@@ -152,7 +159,7 @@ Select要使用的投放模板，然后单击&#x200B;**[!UICONTROL Ok]**。
 
 ### 执行模板 {#execute-a-template}
 
-您可以直接从模板列表启动模板执行，而无需先创建投放。 投放模板可以手动执行（如下所述），也可以由事件触发（在设置时间执行，当文件在服务器中可用等），如[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign/automation/workflows/wf-activities/action-activities/delivery)中所述。
+您可以直接从模板列表启动模板执行，而无需先创建投放。 投放模板可以手动执行（如下所述），也可以由事件触发（在设置时间执行，当文件在服务器中可用等），如[此部分](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/wf-activities/action-activities/delivery)中所述。
 
 要手动执行模板，请执行以下步骤：
 
@@ -172,18 +179,18 @@ Select要使用的投放模板，然后单击&#x200B;**[!UICONTROL Ok]**。
 
 以下视频演示了如何为临时投放配置模板。
 
->[!VIDEO](https://video.tv.adobe.com/v/3409243?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/342082?quality=12)
 
 ### 如何设置投放模板属性
 
 以下视频介绍了如何设置投放模板属性，并详细说明每个属性。
 
->[!VIDEO](https://video.tv.adobe.com/v/3443411?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/338969?quality=12)
 
 ### 如何部署临时投放模板
 
 此视频介绍了如何部署临时电子邮件投放模板，并说明了电子邮件投放与投放工作流之间的区别。
 
->[!VIDEO](https://video.tv.adobe.com/v/3444967?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/338965?quality=12)
 
-[此处](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=zh-Hans){target="_blank"}提供了其他Campaign操作方法视频。
+[此处](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html){target="_blank"}提供了其他Campaign操作方法视频。

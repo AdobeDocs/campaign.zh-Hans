@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2636'
+source-wordcount: '2662'
 ht-degree: 1%
 ---
 # 建立和管理审批流程 {#approval-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何启用批准、选择审阅人以及审阅和批准投放，以便在需要操作时通知操作员。
+
+>[!ENDSHADEBOX]
 
 创建和批准营销活动所涉及的方法和人员特定于每个组织。 活动审批流程涉及协调多个利益相关者：数字营销人员、投放经理、内容经理以及外部所有者，例如合作伙伴或供应商。
 
@@ -310,7 +316,7 @@ ht-degree: 1%
 
 在创建定位工作流时，如果批准是自动的（默认模式），Adobe Campaign会显示批准链接，或者在需要批准时立即发送通知。
 
-要选择审批模式（手动或自动），请单击营销活动或营销活动模板的&#x200B;**[!UICONTROL Edit > Properties]**&#x200B;选项卡，然后单击&#x200B;**[!UICONTROL Advanced campaign parameters...]**，最后点击&#x200B;**[!UICONTROL Approvals]**&#x200B;选项卡。
+要选择审批模式（手动或自动），请单击营销活动或营销活动模板的&#x200B;**[!UICONTROL Edit > Properties]**&#x200B;选项卡，然后单击&#x200B;**[!UICONTROL Advanced campaign parameters...]**，最后点击&#x200B;**[!UICONTROL Approvals]**选项卡。
 票面值
 ![高级设置审批选项卡，审批模式下拉列表处于打开状态，显示自动和手动。](assets/approval-mode.png)
 

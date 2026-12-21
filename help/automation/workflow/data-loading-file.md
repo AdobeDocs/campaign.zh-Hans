@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1287'
-ht-degree: 12%
+source-wordcount: '1325'
+ht-degree: 11%
 ---
 # 数据加载（文件）{#data-loading-file}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何预处理文件、定义文件格式以及从收集的文件更新数据库，以便您可以直接访问外部数据源并在Adobe Campaign中使用它。
+
+>[!ENDSHADEBOX]
 
 ## 使用 {#use}
 
@@ -45,7 +49,7 @@ ht-degree: 12%
 
 >[!CAUTION]
 >
->仅支持“平面”结构文件（例如CSV、TXT等）。 不建议使用XML格式。 使用客户端控制台，您可以加载最大大小为150 MB的文件。 在Web用户界面中，加载文件活动的限制为50MB。 [了解详情](https://experienceleague.adobe.com/docs/campaign-web/v8/wf/design-workflows/load-file.html?lang=zh-Hans){target="_blank"}
+>仅支持“平面”结构文件（例如CSV、TXT等）。 不建议使用XML格式。 使用客户端控制台，您可以加载最大大小为150 MB的文件。 在Web用户界面中，加载文件活动的限制为50MB。 [了解详情](https://experienceleague.adobe.com/docs/campaign-web/v8/wf/design-workflows/load-file.html){target="_blank"}
 
 ![使用示例文件加载（文件）数据活动、列预览、文件名选项和拒绝管理。](assets/s_advuser_wf_etl_file.png)
 

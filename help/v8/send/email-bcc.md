@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '423'
 ht-degree: 1%
 ---
 # 将邮件副本发送到密件抄送地址 {#bcc}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在投放模板上启用电子邮件密件抄送并遵循护栏，以便您可以在密件抄送地址中保留已发送电子邮件的副本，外部系统可以在该地址处理并存档这些电子邮件。
+
+>[!ENDSHADEBOX]
 
 <!--
 >[!NOTE]
@@ -51,7 +57,7 @@ Adobe Campaign本身不会管理存档文件。 然后，对应于所发送电�
 
 >[!NOTE]
 >
->作为托管Cloud Services用户，[联系Adobe](../start/campaign-faq-comprehensive.md#support){target="_blank"}以传达要用于归档的密件抄送电子邮件地址。
+>作为Managed Cloud Services用户，[联系Adobe](../start/campaign-faq-comprehensive.md#support){target="_blank"}以传达要用于归档的密件抄送电子邮件地址。
 
 ## 启用电子邮件密送 {#enable-bcc}
 

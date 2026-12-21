@@ -30,20 +30,24 @@ topic_v2:
     internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '462'
-ht-degree: 3%
+source-wordcount: '496'
+ht-degree: 2%
 ---
 # 报告的属性{#properties-of-the-report}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何编辑常规属性、控制访问权限、翻译报告以及个性化HTML渲染和错误页面，以便您可以根据自己的需求配置报告。
+
+>[!ENDSHADEBOX]
 
 您可以根据自己的需求，对报表进行充分的个性化和配置。 为此，请编辑其属性。 通过活动序列图上方的&#x200B;**[!UICONTROL Properties]**&#x200B;按钮访问报表属性。
 
 ![](assets/s_ncs_advuser_report_properties_01.png)
 
-常规属性如下所述。 此部分[&#128279;](advanced-functionalities.md)中介绍了&#x200B;**[!UICONTROL Parameters]**、**[!UICONTROL Variables]**&#x200B;和&#x200B;**[!UICONTROL Scripts]**&#x200B;选项卡中配置的高级功能。
+常规属性如下所述。 此部分](advanced-functionalities.md)中介绍了&#x200B;**[!UICONTROL Parameters]**、**[!UICONTROL Variables]**&#x200B;和&#x200B;**[!UICONTROL Scripts]**&#x200B;选项卡中配置的高级功能[。
 
 ## 常规属性 {#overall-properties}
 
@@ -69,7 +73,7 @@ ht-degree: 3%
 
 * **[!UICONTROL Anonymous access]**：此选项启用对报告的无限制访问。 但是，操作是不可能的。
 
-  “webapp”技术操作员的权限用于显示报表元素。 在本节[&#128279;](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}中了解更多。
+  “webapp”技术操作员的权限用于显示报表元素。 在本节](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}中了解更多[。
 
 * **[!UICONTROL Access control]**：此选项允许Adobe Campaign操作员在登录后访问它。
 * **[!UICONTROL Specific account]**：此选项允许您使用在&#x200B;**[!UICONTROL Operator]**&#x200B;字段中选择的操作员的权限执行报告。
@@ -86,7 +90,7 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->有关Campaign中网页本地化的详细信息，请参阅[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"}（Campaign v8文档）。
+>有关Campaign中网页本地化的详细信息，请参阅[此部分](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"}（Campaign v8文档）。
 
 ## 个性化HTML呈现 {#personalizing-html-rendering}
 

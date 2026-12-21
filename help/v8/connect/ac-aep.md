@@ -23,12 +23,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '627'
+source-wordcount: '666'
 ht-degree: 0%
 ---
 # 与Adobe Experience Platform共享和同步受众 {#gs-ac-aep}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将Adobe Experience Platform受众发送到Campaign、将投放和跟踪日志发送回Adobe Experience Platform以供分析以及同步配置文件属性，以便定期更新它们。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Managed Cloud Service目标和Source连接器允许Adobe Campaign与Adobe Experience Platform之间的无缝集成。 通过此集成，您可以：
 
@@ -46,7 +52,7 @@ Adobe Campaign Managed Cloud Service目标和Source连接器允许Adobe Campaign
 
      ![在Experience Platform中配置新的目标页面，并将Select同步类型设置为“受众”同步](assets/aep-audience-sync.png){width="800" align="center"}
 
-  1. 选择要发送到Adobe Campaign的区段。
+  1. Select要发送到Adobe Campaign的区段。
   1. 在受众中配置要导出的属性。
   1. 配置流后，即可将所选受众激活到Adobe Campaign中。
 
@@ -77,7 +83,7 @@ Adobe Campaign Managed Cloud Service目标和Source连接器允许Adobe Campaign
 
    ![在Experience Platform中配置新的目标页面，并将Select同步类型设置为配置文件同步（仅更新）](assets/aep-profile-sync.png){width="800" align="center"}
 
-1. 选择定向要更新到Adobe Campaign数据库中的用户档案的区段。
+1. Select定向用户档案的区段将更新到Adobe Campaign数据库中。
 1. 配置要更新到Adobe Campaign中的配置文件属性。
 1. 配置流后，选定的配置文件属性将与Adobe Campaign同步，并针对目标中配置的区段定向的所有配置文件进行更新。
 

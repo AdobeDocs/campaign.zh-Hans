@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '801'
-ht-degree: 3%
+source-wordcount: '837'
+ht-degree: 2%
 ---
 # Campaign增强安全性加载项 {#enhanced-security}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何设置安全客户管理的密钥集成和安全虚拟专用网络隧道，以使网络连接更加安全并为资源提供更好的安全性。
+
+>[!ENDSHADEBOX]
 
 此页面是Adobe为Campaign v8公开提供的[推荐的安全配置指南](security.md#public-guidance)的一部分。
 

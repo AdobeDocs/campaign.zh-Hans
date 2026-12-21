@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '689'
-ht-degree: 16%
+source-wordcount: '718'
+ht-degree: 15%
 ---
 # 使用个性化块{#personalization-blocks}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何插入内置个性化块并创建自定义块，以便向投放添加具有特定渲染的动态内容。
+
+>[!ENDSHADEBOX]
 
 个性化块是动态内容，其中包含您可以插入到投放中的特定渲染。 例如，您可以添加徽标、问候语消息或指向镜像页面的链接。
 
@@ -42,7 +48,7 @@ ht-degree: 16%
 要在消息中插入个性化块，请执行以下步骤：
 
 1. 在投放向导的内容编辑器中，单击个性化图标并选择&#x200B;**[!UICONTROL Include]**&#x200B;菜单。
-1. 从列表中选择个性化块，或单击&#x200B;**[!UICONTROL Other...]**&#x200B;菜单访问完整列表。
+1. 从列表中Select个性化块，或单击&#x200B;**[!UICONTROL Other...]**&#x200B;菜单访问完整列表。
 
    ![在个性化菜单中包含子菜单，该菜单列出块（如镜像页面的链接），末尾是“其他……”](assets/perso-content-block.png)
 
@@ -100,4 +106,4 @@ ht-degree: 16%
 
 请在以下视频中了解如何创建动态内容块以及如何使用动态内容块将电子邮件投放内容个性化。
 
->[!VIDEO](https://video.tv.adobe.com/v/3449016?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/342088?quality=12)

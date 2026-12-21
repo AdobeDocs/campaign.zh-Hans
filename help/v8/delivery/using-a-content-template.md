@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '429'
+source-wordcount: '462'
 ht-degree: 3%
 ---
 # 使用内容模板{#using-a-content-template}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何在投放中引用内容模板、创建内容实例并进行投放，以便您可以根据所选内容自动创建投放。
+
+>[!ENDSHADEBOX]
 
 ## 关于内容模板 {#about-content-templates}
 

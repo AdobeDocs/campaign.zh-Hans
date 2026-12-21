@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1151'
+source-wordcount: '1189'
 ht-degree: 2%
 ---
 # 创建协作活动{#creating-a-collaborative-campaign-intro}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何通过表单、营销活动、目标批准或简单的营销活动创建协作营销活动，并创建营销活动包，以便让营销活动可供本地实体使用。
+
+>[!ENDSHADEBOX]
 
 中央实体从&#x200B;**分布式营销**&#x200B;营销活动模板创建协作营销活动。 请参阅[分布式营销入门](about-distributed-marketing.md)。
 

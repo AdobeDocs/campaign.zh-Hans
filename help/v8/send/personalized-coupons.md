@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1159'
+source-wordcount: '1194'
 ht-degree: 1%
 ---
 # 个性化产品建议券{#personalized-coupons}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建匿名优惠券和单个优惠券，在电子邮件投放中插入优惠券，以及管理不足的优惠券，以便您能够为收件人提供增强的产品和服务价值。
+
+>[!ENDSHADEBOX]
 
 向投放添加优惠券可增强收件人的产品和服务价值。 您可以使用Campaign优惠券模块创建一组优惠券，并预计将其添加到即将推出的营销优惠中。 当您准备好创建投放时，请分配适用的优惠券。 由于优惠券在特定时段内有效，因此分配的优惠券将唯一链接到其投放消息。 此外，Campaign会确认在发送投放之前有足够的邮件数优惠券。
 
@@ -170,7 +176,7 @@ ht-degree: 1%
 >
 >默认情况下，优惠券管理模块使用&#x200B;**nms:recipient**&#x200B;表。 [了解详情](../dev/datamodel.md#ootb-profiles)。
 >
->在此页面[&#128279;](../dev/custom-recipient.md)中了解如何使用自定义收件人表。
+>在此页面](../dev/custom-recipient.md)中了解如何使用自定义收件人表[。
 
 ## 管理优惠券不足 {#managing-insufficient-coupons}
 

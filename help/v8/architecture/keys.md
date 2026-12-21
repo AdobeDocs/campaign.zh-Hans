@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
+source-wordcount: '720'
 ht-degree: 2%
 ---
 # 密钥管理和唯一性 {#key-management}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何使用Unicity警报工作流、读取Audit Unicity表并应用投放、更新数据和查询护栏，以降低在企业(FFDA)部署中插入重复密钥的风险。
+
+>[!ENDSHADEBOX]
 
 在[Enterprise (FFDA)部署](enterprise-deployment.md)的上下文中，主键是一个通用唯一标识符(UUID)，它是一个字符串。 要创建此UUID，架构的主元素必须包含设置为&#x200B;**true**&#x200B;的&#x200B;**autouuid**&#x200B;和&#x200B;**autopk**&#x200B;属性。
 
@@ -85,7 +91,7 @@ Unicity Service附带专用的&#x200B;**[!UICONTROL Unicity alerting]**&#x200B;�
 
 检测到重复的键时，会向&#x200B;**[!UICONTROL Workflow Supervisors]**&#x200B;操作员组发送特定通知。 可以在&#x200B;**[!UICONTROL Unicity alerting]**&#x200B;工作流的&#x200B;**警报**&#x200B;活动中更改此警报的内容和受众。
 
-![&#x200B; Unicity警报中的警报活动，已使用重复的密钥消息分配给工作流主管组](assets/wf-alert-activity.png)
+![ Unicity警报中的警报活动，已使用重复的密钥消息分配给工作流主管组](assets/wf-alert-activity.png)
 
 
 ## 附加护栏 {#duplicates-guardrails}

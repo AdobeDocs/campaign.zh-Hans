@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '429'
+source-wordcount: '457'
 ht-degree: 10%
 ---
 # 创建条件内容{#conditional-content}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用if、else和else if表达式创建条件内容，并构建多语言电子邮件，以便您可以创建高级个性化。
+
+>[!ENDSHADEBOX]
 
 通过配置条件内容字段，您可以创建高级个性化。 满足特定条件时可替换完整的文本块和/或图像。
 
@@ -48,13 +54,13 @@ ht-degree: 10%
 
 1. 填写&#x200B;**if**&#x200B;表达式的参数。
 
-   * 选择表达式的第一个元素&#x200B;**`<FIELD>`**，然后单击个性化图标以将其替换为测试字段。
+   * Select表达式的第一个元素&#x200B;**`<FIELD>`**，然后单击个性化图标以将其替换为测试字段。
    * 将&#x200B;**`<VALUE>`**&#x200B;替换为将满足条件的字段的值。 此值必须在引号中。
    * 指定满足条件时要插入的内容。 这可以是文本、图像、表单、超文本链接等。
 
    电子邮件中的![条件](assets/condition-in-email.png)
 
-1. 单击&#x200B;**[!UICONTROL Preview]**&#x200B;选项卡以根据投放收件人查看消息的内容。 选择条件为true的收件人以检查内容。 然后选择另一个为false的收件人，并再次检查。
+1. 单击&#x200B;**[!UICONTROL Preview]**&#x200B;选项卡以根据投放收件人查看消息的内容。 Select为条件为true的收件人以检查内容。 然后选择另一个为false的收件人，并再次检查。
 
 您可以添加其他案例，并根据一个或多个字段的值定义不同的内容。 为此，请使用&#x200B;**[!UICONTROL Conditional content > Else]**&#x200B;和&#x200B;**[!UICONTROL Conditional content > Else if]**。 这些表达式的配置方式与&#x200B;**if**&#x200B;表达式相同。
 
@@ -74,18 +80,18 @@ ht-degree: 10%
    <% if (language == "EN" ) { %>
    <DIV id=en-version>Hello <%= recipient.firstName %>,</DIV>
    <DIV>Discover your new offers!</DIV>
-   <DIV><a href="https://www.adobe.com/cn/products/en">www.adobe.com/products/en</A></FONT></DIV><%
+   <DIV><a href="https://www.adobe.com/products/en">www.adobe.com/products/en</A></FONT></DIV><%
     } %>
    <% if (language == "FR" ) { %>
    <DIV id=fr-version>Bonjour <%= recipient.firstName %>,</DIV>
    <DIV>Découvrez nos nouvelles offres !</DIV>
-   <DIV><a href="https://www.adobe.com/cn/products/fr">www.adobe.com/products/fr</A></DIV><%
+   <DIV><a href="https://www.adobe.com/products/fr">www.adobe.com/products/fr</A></DIV><%
     } %>
     <% if (language == "ES" ) { %>
    <DIV id=es-version><FONT face=Arial>
    <DIV>Olà <%= recipient.firstName %>,</DIV>
    <DIV>Descubra nuestros nuevas ofertas !</DIV>
-   <DIV><a href="https://www.adobe.com/cn/products/es">www.adobe.com/products/es</A></DIV>
+   <DIV><a href="https://www.adobe.com/products/es">www.adobe.com/products/es</A></DIV>
    <% } %>
    ```
 
@@ -99,4 +105,4 @@ ht-degree: 10%
 
 了解如何在多语言新闻稿的示例中向投放添加条件内容。
 
->[!VIDEO](https://video.tv.adobe.com/v/3446721?captions=chi_hans&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/335682?quality=12)

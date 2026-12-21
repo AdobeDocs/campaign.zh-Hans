@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '507'
+source-wordcount: '546'
 ht-degree: 1%
 ---
 # 子工作流{#sub-workflow}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用Jump活动构建子工作流，从主工作流中调用它，并查看运行后它将发生什么情况，以便在使用简化界面时可以使用复杂的工作流。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Sub-workflow]**&#x200B;活动允许您触发另一个工作流的执行并恢复结果。 通过此活动，您可在使用简化界面的同时使用复杂的工作流。
 

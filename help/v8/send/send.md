@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '838'
+source-wordcount: '867'
 ht-degree: 2%
 ---
 # 发送和监控电子邮件  {#send-and-monitor-emails}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何监视电子邮件投放、了解Campaign MTA并遵循电子邮件反馈服务状态，以便您可以确认邮件已正确发送。
+
+>[!ENDSHADEBOX]
 
 当投放已配置并准备好发送时，请确保已运行投放分析。 [了解详情](delivery-analysis.md)
 
@@ -49,7 +55,7 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->投放状态不会实时显示。 在此部分[&#128279;](#email-feedback-service)中了解有关电子邮件反馈服务的更多信息。
+>投放状态不会实时显示。 在此部分](#email-feedback-service)中了解有关电子邮件反馈服务[的更多信息。
 
 ## Campaign MTA {#mta}
 
@@ -77,7 +83,7 @@ MTA鉴定SMTP退回资格，并以映射到Campaign退回原因和资格的退�
 >
 >当前&#x200B;**异步**&#x200B;退回由inMail进程通过&#x200B;**[!UICONTROL Inbound email]**&#x200B;规则进行鉴别。
 
-了解有关Campaign[&#128279;](delivery-failures.md)中投放失败的详细信息。
+了解有关Campaign](delivery-failures.md)中[投放失败的详细信息。
 
 
 ### 特定的MX规则
@@ -92,7 +98,7 @@ Domain Keys Identified Mail (DKIM)是一种用于检测伪造发件人地址（�
 
 在Adobe Campaign中，DKIM电子邮件身份验证签名由MTA执行。
 
-在[Adobe可投放性最佳实践指南](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html?lang=zh-Hans#authentication){target="_blank"}中了解有关DKIM的更多信息。
+在[Adobe可投放性最佳实践指南](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html#authentication){target="_blank"}中了解有关DKIM的更多信息。
 
 ## 电子邮件反馈服务 {#email-feedback-service}
 

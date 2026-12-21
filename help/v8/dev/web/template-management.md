@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '148'
-ht-degree: 4%
+source-wordcount: '181'
+ht-degree: 3%
 ---
 # 模板管理{#template-management}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何为登陆页类型Web应用程序选择标准模板并将投放另存为模板，以便将来投放时重复使用。
+
+>[!ENDSHADEBOX]
 
 数字内容编辑器为Web应用程序和投放提供&#x200B;**标准模板**。
 

@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '212'
-ht-degree: 16%
+source-wordcount: '250'
+ht-degree: 14%
 ---
 # AND-连接{#and-join}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解AND-join如何在激活所有集客过渡时触发其叫客过渡，以及如何选择其主集，以便在工作流继续之前确认某些活动已完成。
+
+>[!ENDSHADEBOX]
 
 只有激活所有集客过渡时，即之前的所有活动都已完成时，联接才会触发其叫客过渡。 这使您可以在继续执行工作流之前确保某些活动已完成。
 

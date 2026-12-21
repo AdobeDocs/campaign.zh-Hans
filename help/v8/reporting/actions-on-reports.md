@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '572'
+source-wordcount: '606'
 ht-degree: 2%
 ---
 # 对报告执行操作{#actions-on-reports}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何以Excel、PDF或OpenOffice格式导出报告、打印该报告以及创建报告存档，以便您可以在不同时段查看报告。
+
+>[!ENDSHADEBOX]
 
 在查看报表时，您可以通过工具栏执行特定数量的操作。 下文将详细介绍这些内容。
 
@@ -102,9 +106,9 @@ document.nl_waitBeforeRender = true;
 
 若要应用对配置所做的更改，需要重新启动&#x200B;**nlserver**&#x200B;服务。
 
-要了解有关&#x200B;**serverConf.xml**&#x200B;文件的详细信息，请参阅[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}。
+要了解有关&#x200B;**serverConf.xml**&#x200B;文件的详细信息，请参阅[此部分](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}。
 
-要了解有关&#x200B;**nlserver**&#x200B;服务的更多信息，请参阅[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}。
+要了解有关&#x200B;**nlserver**&#x200B;服务的更多信息，请参阅[此部分](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}。
 
 ## 打印报表 {#printing-a-report}
 

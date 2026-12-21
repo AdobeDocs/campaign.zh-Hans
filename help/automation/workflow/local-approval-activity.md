@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1640'
+source-wordcount: '1680'
 ht-degree: 1%
 ---
 # 使用本地审批活动{#using-the-local-approval-activity}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建数据分发模板、使用本地审批和等待活动构建定位工作流以及跟踪审批任务，以便在发送投放之前设置收件人审批流程。
+
+>[!ENDSHADEBOX]
 
 集成到定位工作流中的&#x200B;**[!UICONTROL Local approval]**&#x200B;活动允许您在发送投放之前设置收件人审批流程。
 
@@ -165,7 +171,7 @@ ht-degree: 1%
 
 利用等待活动，可延迟启动将发送投放反馈通知的第二个本地审批活动。 在&#x200B;**[!UICONTROL Duration]**&#x200B;字段中，我们输入了&#x200B;**[!UICONTROL 5d]**&#x200B;值（5天）。 发送投放后5天内收件人执行的操作将包含在反馈通知中。
 
-持续时间字段设置为5d![&#128279;](assets/local_validation_workflow_3.png)的等待活动
+持续时间字段设置为5d](assets/local_validation_workflow_3.png)的![等待活动
 
 ### 反馈通知 {#feedback-notification}
 

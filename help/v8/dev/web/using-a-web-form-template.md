@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '293'
 ht-degree: 5%
 ---
 # 使用 Web 窗体模板{#using-a-web-form-template}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何将现有表单转换为模板并创建新表单模板，以便可以重复使用其配置并创建新表单。
+
+>[!ENDSHADEBOX]
 
 表单模板是可重复使用的配置，可用于创建新表单。 默认情况下，表单模板与Web应用程序模板一起存储在&#x200B;**[!UICONTROL Resources > Templates > Web application templates]**&#x200B;节点中。
 

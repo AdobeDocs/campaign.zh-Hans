@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1473'
+source-wordcount: '1504'
 ht-degree: 0%
 ---
 # 格式化{#formatting}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建JavaScript模板和XSL样式表、引用图像以及设置日期格式，以便您随时生成输出文档的预览。
+
+>[!ENDSHADEBOX]
 
 ## JavaScript 模板 {#javascript-templates}
 
@@ -590,7 +596,7 @@ XSLT语言允许将XML文档更改为输出文档。 根据样式表的输出方
 
 >[!NOTE]
 >
->有关&#x200B;**[!UICONTROL Public resources]**&#x200B;以及如何配置和使用它们的详细信息，请参阅[本节](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}。
+>有关&#x200B;**[!UICONTROL Public resources]**&#x200B;以及如何配置和使用它们的详细信息，请参阅[本节](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}。
 
 ## 日期显示 {#date-display}
 

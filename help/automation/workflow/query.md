@@ -27,14 +27,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1915'
+source-wordcount: '1954'
 ht-degree: 1%
 ---
 # 查询{#query}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何构建一个查询来选择一个目标，向其中添加数据并应用联接和索引的最佳实践，以便您可以限制数据库的工作量并改善用户体验。
+
+>[!ENDSHADEBOX]
 
 ## 创建查询 {#creating-a-query}
 

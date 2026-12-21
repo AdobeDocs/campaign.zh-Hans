@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '822'
+source-wordcount: '861'
 ht-degree: 2%
 ---
 # 本地审批{#local-approval}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何为目标审批通知和投放反馈报告配置本地审批活动，以及审批工作流投放，以便在发送投放之前设置收件人审批流程。
+
+>[!ENDSHADEBOX]
 
 集成到定位工作流中后，**[!UICONTROL Local approval]**&#x200B;活动允许您在发送投放之前设置收件人审批流程。
 

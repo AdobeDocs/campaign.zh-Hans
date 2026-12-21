@@ -18,14 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '581'
-ht-degree: 1%
+source-wordcount: '610'
+ht-degree: 0%
 ---
 # 跟踪活动{#tracking-a-campaign}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何过滤包、编辑包、取消包和重新初始化包，以便您可以按本地实体和状态跟踪促销活动订单。
+
+>[!ENDSHADEBOX]
 
 中央实体运算符可以跟踪营销活动包列表中的营销活动订单。
 

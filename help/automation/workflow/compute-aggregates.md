@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '277'
+source-wordcount: '317'
 ht-degree: 0%
 ---
 # 执行聚合计算 {#performing-aggregate-computing}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在要提取的数据中定义计数和分组、按条件筛选数据并预览结果，以便根据字段（如性别）对收件人进行计数。
+
+>[!ENDSHADEBOX]
 
 在本例中，我们要根据性别统计居住在伦敦的接收人数。
 

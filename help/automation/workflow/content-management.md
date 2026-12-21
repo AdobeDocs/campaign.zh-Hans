@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '566'
+source-wordcount: '600'
 ht-degree: 1%
 ---
 # 内容管理{#content-management}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何选择内容、更新其主题或XML内容，以及保存或生成该内容，以便您可以根据此内容创建和处理内容并生成文件。
+
+>[!ENDSHADEBOX]
 
 通过&#x200B;**内容管理**&#x200B;活动，您可以创建和处理内容并根据此内容生成文件。 然后，可以通过“投放”活动交付此内容。
 
@@ -39,7 +45,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->Adobe Campaign Web用户界面允许您为内容使用内容片段。 借助可在一条或多条消息中引用的可重用组件，营销用户可预建多个自定义内容块，从而允许您在改进的设计过程中快速组合消息内容。 要了解有关内容片段的更多信息，请参阅[Adobe Campaign Web UI文档。](https://experienceleague.adobe.com/zh-hans/docs/campaign-web/v8/content/manage-reusable-content/fragments/fragments){target=_blank}
+>Adobe Campaign Web用户界面允许您为内容使用内容片段。 借助可在一条或多条消息中引用的可重用组件，营销用户可预建多个自定义内容块，从而允许您在改进的设计过程中快速组合消息内容。 要了解有关内容片段的更多信息，请参阅[Adobe Campaign Web UI文档。](https://experienceleague.adobe.com/en/docs/campaign-web/v8/content/manage-reusable-content/fragments/fragments){target=_blank}
 
 活动的属性分为三个步骤：
 

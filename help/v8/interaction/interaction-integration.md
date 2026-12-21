@@ -5,6 +5,7 @@ description: 了解如何在网页中添加优惠
 feature: Interaction, Offers
 role: User, Admin
 exl-id: 1eb0775a-5da9-4a27-aa7b-339372748f9c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/KBMGNRM-vmeYoar4Bdr2uILvjiIBHA3KlkELyirtuvk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1566'
+source-wordcount: '1605'
 ht-degree: 0%
 ---
 # 在网页中添加优惠{#add-an-offer-in-web}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在HTML模式或XML模式下以及通过SOAP调用选件引擎，以便您可以在目标元素中返回选件内容并提供或更新给定联系人的选件。
+
+>[!ENDSHADEBOX]
 
 要在网页中调用选件引擎，请直接在页面中插入对JavaScript代码的调用。 此调用会返回目标元素中的选件内容。
 
@@ -107,7 +114,7 @@ HTML页面必须包含一个元素，该元素的@id属性具有已创建选件�
 
 ### 提供已识别的优惠 {#presenting-an-identified-offer}
 
-若要向已识别的联系人提供选件，该过程类似于此部分[&#128279;](#presenting-an-anonymous-offer)中详细的过程。
+若要向已识别的联系人提供选件，该过程类似于此部分](#presenting-an-anonymous-offer)中详细的[过程。
 
 在网页的内容中，您需要添加以下脚本，以在调用优惠引擎期间识别联系人：
 

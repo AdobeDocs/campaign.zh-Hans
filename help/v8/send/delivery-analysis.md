@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 1526048d-9f02-4853-948f-8fb618670dbd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/A1EyDmVc2Y7okJFeFT7lsckZm8-IFDD-XFIqpb-Q7v8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '748'
+source-wordcount: '779'
 ht-degree: 5%
 ---
 # 投放分析 {#analyze-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何开始投放分析、读取其结果、配置分析设置和审批模式，以便您可以无风险地启动或取消分析。
+
+>[!ENDSHADEBOX]
 
 分析是投放准备步骤。 一旦定义了目标受众，并且消息内容已准备就绪并进行了测试，就可以启动定向功能。 在投放分析期间，会计算目标群体并准备投放内容。 完成后，即可发送投放。
 
@@ -98,7 +105,7 @@ ht-degree: 5%
 
   如果在分析期间生成警告（例如，如果投放主题中强调某些字符等），则可以配置投放以定义是否应仍执行此投放。 默认情况下，用户必须在分析阶段结束时确认消息的发送：这是&#x200B;**手动**&#x200B;验证。
 
-  从相应字段的下拉列表中选择其他审批模式。
+  Select是相应字段下拉列表中的另一种审批模式。
 
   可以使用以下审批模式：
 

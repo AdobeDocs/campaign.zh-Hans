@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '501'
+source-wordcount: '536'
 ht-degree: 4%
 ---
 # 配置Campaign-AEM集成{#configuring-the-integration}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何安装AEM集成包、配置外部帐户和筛选AEM资源，以便您可以检索专门设计用于Adobe Campaign的Experience Manager内容。
+
+>[!ENDSHADEBOX]
 
 ## Adobe Campaign中的配置步骤 {#configuring-in-adobe-campaign}
 
@@ -53,7 +57,7 @@ ht-degree: 4%
 1. [配置外部帐户](#configure-the-external-account)
 1. [配置AEM资源筛选](#configure-aem-resources-filtering)
 
-用于高级配置，例如管理个性化字段和块。 请参阅Adobe Experience Manager [文档](https://helpx.adobe.com/cn/experience-manager/6-5/sites/administering/using/campaignonpremise.html)。
+用于高级配置，例如管理个性化字段和块。 请参阅Adobe Experience Manager [文档](https://helpx.adobe.com/experience-manager/6-5/sites/administering/using/campaignonpremise.html)。
 
 ### 在Adobe Campaign中安装AEM集成包 {#install-the-aem-integration-package-in-adobe-campaign}
 
@@ -135,12 +139,12 @@ ht-degree: 4%
 
 1. 将&#x200B;**replication**&#x200B;配置为从AEM创作实例复制到AEM发布实例。
 
-   要了解如何配置复制，请参阅Adobe Experience Manager [文档](https://helpx.adobe.com/cn/experience-manager/6-5/sites/deploying/using/replication.html)。
+   要了解如何配置复制，请参阅Adobe Experience Manager [文档](https://helpx.adobe.com/experience-manager/6-5/sites/deploying/using/replication.html)。
 
 1. 通过配置专用的&#x200B;**Adobe Experience Manager**&#x200B;将Cloud Service连接到Adobe Campaign。
 
-   要了解如何通过Cloud Service连接两个解决方案，请参阅Adobe Experience Manager [文档](https://helpx.adobe.com/cn/experience-manager/6-5/sites/administering/using/campaignonpremise.html#ConfiguringAdobeExperienceManager) 。
+   要了解如何通过Cloud Service连接两个解决方案，请参阅Adobe Experience Manager [文档](https://helpx.adobe.com/experience-manager/6-5/sites/administering/using/campaignonpremise.html#ConfiguringAdobeExperienceManager) 。
 
 1. 配置&#x200B;**外部化器服务**。
 
-   要了解如何配置它，请参阅Adobe Experience Manager [文档](https://helpx.adobe.com/cn/experience-manager/6-5/sites/developing/using/externalizer.html)。
+   要了解如何配置它，请参阅Adobe Experience Manager [文档](https://helpx.adobe.com/experience-manager/6-5/sites/developing/using/externalizer.html)。

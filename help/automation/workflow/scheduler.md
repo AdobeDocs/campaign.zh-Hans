@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 7%
+source-wordcount: '509'
+ht-degree: 6%
 ---
 # 调度程序 {#scheduler}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何应用调度程序最佳实践，例如限制频率以避免系统性能下降和数据库拥塞，以及配置调度程序活动的激活频率和有效期。
+
+>[!ENDSHADEBOX]
 
 **计划程序**&#x200B;是一个永久性任务，它会在计划指定的时间激活其转换。
 

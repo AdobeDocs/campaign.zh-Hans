@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '175'
-ht-degree: 3%
+source-wordcount: '208'
+ht-degree: 2%
 ---
 # 开始和结束{#start-and-end}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用“开始”和“结束”活动标记工作流的开始和结束、中断正在进行的任务以及禁用最后一个过渡以避免不必要的加载。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Start]**&#x200B;和&#x200B;**[!UICONTROL End]**&#x200B;活动允许您以图形方式标记工作流的开始和结束。 这些活动没有功能影响，因此是可选的。
 

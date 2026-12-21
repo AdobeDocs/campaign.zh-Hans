@@ -28,12 +28,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: 2e08b477-1993-5928-975d-5f4cabe8fbe0
     internal-label: Asset Sharing
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '506'
+source-wordcount: '548'
 ht-degree: 2%
 ---
 # 配置对Assets的访问权限 {#configuring-access-to-assets}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何安装与Adobe Experience Cloud包的集成并配置Adobe Experience Cloud外部帐户，以便您可以插入Adobe Experience Cloud库中的图像，以及如何设置AEM Assets。
+
+>[!ENDSHADEBOX]
 
 此部分详细介绍Adobe Campaign中的必要配置步骤，以便能够将集成功能与Assets或Adobe Experience Manager Assets (AEM Assets)库一起使用。
 
@@ -69,7 +75,7 @@ ht-degree: 2%
 
 >[!CAUTION]
 >
->此功能已从Adobe Experience Manager 6.4开始停用。 [了解详情](https://experienceleague.adobe.com/docs/experience-manager-64/release-notes/deprecated-removed-features.html?lang=zh-Hans#removed-features)
+>此功能已从Adobe Experience Manager 6.4开始停用。 [了解详情](https://experienceleague.adobe.com/docs/experience-manager-64/release-notes/deprecated-removed-features.html#removed-features)
 
 要将AEM Assets与Adobe Campaign集成，您必须首先配置Adobe Experience Manager与Adobe Campaign之间的集成。 此配置主要需要：
 

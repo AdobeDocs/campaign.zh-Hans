@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 83947f69-9f8e-4829-9a64-fd734d0cde37
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/LnD-S-HBatlyWX-Tbjf6QVdWetgY--eqUxshYlMNq-8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '232'
+source-wordcount: '267'
 ht-degree: 2%
 ---
 # 实时互动历史记录和报告
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何查看优惠、收件人个人资料或优惠空间的建议历史记录，并阅读优惠分析报告以了解已接受或拒绝的建议的概况。
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >

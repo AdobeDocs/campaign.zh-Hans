@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1472'
+source-wordcount: '1509'
 ht-degree: 2%
 ---
 # 使用Campaign和Microsoft Dynamics 365{#crm-ms-dynamics}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何配置Microsoft Dynamics 365、创建Campaign外部帐户、选择要同步的表以及同步枚举，以便您可以将联系人传递到Adobe Campaign并共享回促销活动效果数据。
+
+>[!ENDSHADEBOX]
 
 在跨渠道通信上激活您的CRM数据：了解如何将联系人从&#x200B;**Microsoft Dynamics 365**&#x200B;传递到Adobe Campaign，并将营销活动效果数据（发送、打开、点击和退回）从Adobe Campaign共享回Microsoft Dynamics 365。
 
@@ -89,7 +95,7 @@ ht-degree: 2%
 按照下面的步骤进行操作：
 
 1. 浏览到&#x200B;**Azure Active Directory >应用程序注册**，然后选择之前创建的应用程序。
-1. 在&#x200B;**证书和密钥**&#x200B;上选择。
+1. **证书和密钥**&#x200B;上的Select。
 1. 在&#x200B;**证书**&#x200B;选项卡中，单击&#x200B;**上载证书**
 1. 上载您的公共证书。
 1. 浏览到&#x200B;**清单**&#x200B;链接以获取&#x200B;**证书密钥标识符(customKeyIdentifier)**&#x200B;和&#x200B;**密钥ID (keyId)**。
@@ -120,15 +126,15 @@ ht-degree: 2%
 
 1. 导航到&#x200B;**Azure Active Directory >应用程序注册**，然后选择之前创建的应用程序。
 1. 单击左上方的&#x200B;**设置**。
-1. 在&#x200B;**所需权限**&#x200B;上，单击&#x200B;**添加**&#x200B;和&#x200B;**选择API > Dynamics CRM Online**。
-1. 单击&#x200B;**选择**，启用&#x200B;**以组织用户身份访问Dynamics 365**&#x200B;复选框，然后单击&#x200B;**选择**。
+1. 在&#x200B;**所需权限**&#x200B;上，单击&#x200B;**添加**&#x200B;和&#x200B;**Select API > Dynamics CRM Online**。
+1. 单击&#x200B;**Select**，启用&#x200B;**以组织用户身份访问Dynamics 365**&#x200B;复选框，然后单击&#x200B;**Select**。
 1. 然后，从应用程序的&#x200B;**管理**&#x200B;菜单下选择&#x200B;**清单**。
 1. 在&#x200B;**清单**&#x200B;编辑器中，将`allowPublicClient`属性从`null`设置为`true`，然后单击&#x200B;**保存**。
 
 **步骤2**：授予管理员同意
 
 1. 导航到&#x200B;**Azure Active Directory >企业应用程序**。
-1. 选择要向其授予租户范围管理员同意的应用程序。
+1. 要向其授予租户范围管理员同意的应用程序，请在Select中添加。
 1. 从左窗格菜单中选择&#x200B;**安全性**&#x200B;下的&#x200B;**权限**。
 1. 单击&#x200B;**授予管理员同意**。
 
@@ -170,7 +176,7 @@ ht-degree: 2%
 首先，您必须创建Microsoft Dynamics 365外部帐户。
 
 1. 浏览Campaign资源管理器的&#x200B;**[!UICONTROL Administration > Platform > External accounts]**&#x200B;节点并创建外部帐户。
-1. 在&#x200B;**类型**&#x200B;部分中选择&#x200B;**[!UICONTROL Microsoft Dynamics CRM]**&#x200B;外部帐户。
+1. **类型**&#x200B;部分中的Select **[!UICONTROL Microsoft Dynamics CRM]**&#x200B;外部帐户。
 1. 在&#x200B;**[!UICONTROL CRM O-Auth type]**&#x200B;下拉列表中Select身份验证方法。
 
    ![Microsoft Dynamics CRM外部帐户，具有服务器、帐户、CRM O-Auth类型、密码和CRM版本](assets/ms-dyn-external-account.png)
@@ -192,18 +198,18 @@ ht-degree: 2%
       * **客户端标识符**：可以从Microsoft Azure管理门户找到的应用程序（客户端）ID，如[获取Dynamics 365客户端ID](#get-client-id-microsoft)中所述。
       * **CRM版本**：选择Dynamics CRM 365 CRM版本。
 
-1. 选择&#x200B;**启用**&#x200B;选项以在Campaign中激活帐户。
+1. 使用&#x200B;**启用**&#x200B;选项Select以在Campaign中激活帐户。
 
 >[!NOTE]
 >
 >要批准设置，请注销并重新登录到Adobe Campaign客户端控制台。
 
-### 选择要同步的表{#ms-dyn-create-tables}
+### 要同步的Select表{#ms-dyn-create-tables}
 
 您现在可以配置要同步的表。
 
 1. 单击&#x200B;**[!UICONTROL Microsoft CRM configuration wizard...]**。
-1. 选择要同步的表，然后启动进程。
+1. Select要同步的表，并启动该过程。
 1. 在&#x200B;**[!UICONTROL Administration > Configuration > Data schemas]**&#x200B;节点中检查Adobe Campaign中生成的架构。
 
 >[!NOTE]
@@ -215,8 +221,8 @@ ht-degree: 2%
 创建架构后，您可以自动将枚举从Dynamics 365同步到Adobe Campaign。
 
 1. 从&#x200B;**[!UICONTROL Synchronizing enumerations...]**&#x200B;链接打开助手。
-1. 选择与Dynamics 365枚举匹配的Adobe Campaign枚举。
-您可以将Adobe Campaign枚举的所有值替换为CRM的值：要实现此目的，请在&#x200B;**[!UICONTROL Replace]**&#x200B;列中选择&#x200B;**[!UICONTROL Yes]**。
+1. Select与Dynamics 365枚举匹配的Adobe Campaign枚举。
+您可以将Adobe Campaign枚举的所有值替换为CRM的值：要实现此目的，请在**[!UICONTROL Replace]**&#x200B;列中选择&#x200B;**[!UICONTROL Yes]**。
 1. 单击&#x200B;**[!UICONTROL Next]**，然后单击&#x200B;**[!UICONTROL Start]**&#x200B;以开始导入枚举。
 1. 浏览&#x200B;**[!UICONTROL Administration > Platform > Enumerations]**&#x200B;节点以检查导入的值。
 
@@ -224,9 +230,9 @@ Adobe Campaign和Microsoft Dynamics 365现已连接。 您可以设置两个系�
 
 要在Adobe Campaign数据和Microsoft CRM之间同步数据，请创建工作流并使用&#x200B;**[!UICONTROL CRM connector]**&#x200B;活动。
 
-在此页面[&#128279;](crm-data-sync.md)中了解有关数据同步的更多信息。
+在此页面](crm-data-sync.md)中了解有关数据同步[的更多信息。
 
-在此页面[&#128279;](../config/enumerations.md)中了解有关Campaign 中枚举管理的更多信息。
+在此页面](../config/enumerations.md)中了解有关Campaign [中枚举管理的更多信息。
 
 ### 支持的字段数据类型 {#ms-dyn-supported-types}
 

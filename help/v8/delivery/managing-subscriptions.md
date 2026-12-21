@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1199'
+source-wordcount: '1230'
 ht-degree: 2%
 ---
 # 管理订阅{#managing-subscriptions}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建信息服务、添加和删除订阅者、向其投放，以及设置订阅和退订机制以自动执行进程和订阅者管理。
+
+>[!ENDSHADEBOX]
 
 ## 关于信息服务 {#about-information-services}
 
@@ -66,7 +72,7 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->[此部分](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/web-forms/use-cases-web-forms#create-a-subscription--form-with-double-opt-in){target="_blank"}中详细描述了使用双重选择加入创建订阅表单的示例（Campaign v8文档）。
+>[此部分](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/use-cases-web-forms#create-a-subscription--form-with-double-opt-in){target="_blank"}中详细描述了使用双重选择加入创建订阅表单的示例（Campaign v8文档）。
 
 ## 创建信息服务 {#creating-an-information-service}
 
@@ -160,7 +166,7 @@ Select目标信息服务并单击&#x200B;**[!UICONTROL Finish]**。
 
 * 使用Web窗体，以便收件人可以订阅服务。
 
-  有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"}（Campaign v8文档）。
+  有关更多信息，请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"}（Campaign v8文档）。
 
 * 创建定位工作流并使用&#x200B;**[!UICONTROL Subscription service]**&#x200B;框。
 
@@ -176,7 +182,7 @@ Select目标信息服务并单击&#x200B;**[!UICONTROL Finish]**。
 
 默认退订链接通过投放助理中提供的内容编辑器工具栏中的最后一个按钮插入（请参阅[关于个性化](../send/personalize.md)）。 当收件人单击此链接时，会将用户档案添加到（选择退出）阻止列表，这意味着任何投放操作都将不再以该收件人为目标。
 
-但是，收件人可以选择取消订阅服务而不取消订阅所有服务。 要允许此操作，您可以使用Web表单(请参阅[此章节](https://experienceleague.adobe.com/zh-hans/docs/campaign/campaign-v8/content/web-forms/adding-fields-to-a-web-form#subscription-checkboxes){target="_blank"}（Campaign v8文档）)或插入个性化的取消订阅链接。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=zh-Hans){target="_blank"}。
+但是，收件人可以选择取消订阅服务而不取消订阅所有服务。 要允许此操作，您可以使用Web表单(请参阅[此章节](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/adding-fields-to-a-web-form#subscription-checkboxes){target="_blank"}（Campaign v8文档）)或插入个性化的取消订阅链接。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html){target="_blank"}。
 
 您还可以从收件人用户档案手动取消订阅收件人。 为此，请单击相关收件人的&#x200B;**[!UICONTROL Subscriptions]**&#x200B;选项卡，选择相关信息服务，然后单击&#x200B;**[!UICONTROL Delete]**。
 

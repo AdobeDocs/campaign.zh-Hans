@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '373'
+source-wordcount: '414'
 ht-degree: 2%
 ---
 # 加载投放内容{#loading-delivery-content}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何定义外部帐户、从S3、FTP或SFTP服务器下载HTML文件，以及使用交付活动脚本加载该文件，以便您可以轻松将此内容加载到Adobe Campaign交付中。
+
+>[!ENDSHADEBOX]
 
 如果您的交付内容位于Amazon S3、FTP或SFTP服务器上的HTML文件中，则可以轻松地将此内容加载到Adobe Campaign交付中。
 
@@ -64,7 +70,7 @@ ht-degree: 2%
    delivery.content.html.source=loadFile(vars.filename)
    ```
 
-   使用命令delivery.content.html.source=loadFile(vars.filename)![&#128279;](assets/delivery_loadcontent_script.png)的投放活动的脚本选项卡
+   使用命令delivery.content.html.source=loadFile(vars.filename)](assets/delivery_loadcontent_script.png)的投放活动的![脚本选项卡
 
 1. 保存并执行工作流。 在&#x200B;**[!UICONTROL Campaign management]** > **[!UICONTROL Deliveries]**&#x200B;下创建了包含已加载内容的新投放。
 

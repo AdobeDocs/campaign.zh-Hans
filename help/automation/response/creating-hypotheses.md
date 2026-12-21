@@ -27,14 +27,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1375'
+source-wordcount: '1411'
 ht-degree: 2%
 ---
 # 创建假设验证{#creating-hypotheses}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何针对投放创建假设验证，在营销活动投放中引用一个假设验证，以便在投放发送后自动启动该投放，以及对选件创建假设验证。
+
+>[!ENDSHADEBOX]
 
 创建/将假设关联到Campaign选件或投放的可能性有多种：
 
@@ -173,7 +177,7 @@ ht-degree: 2%
 
    >[!NOTE]
    >
-   >有关更多信息，请参阅 [Campaign v8 文档](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html?lang=zh-Hans#add-a-control-group){target="_blank"}。
+   >有关更多信息，请参阅 [Campaign v8 文档](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html#add-a-control-group){target="_blank"}。
 
 1. 打开&#x200B;**[!UICONTROL Direct mail delivery]**&#x200B;并单击&#x200B;**[!UICONTROL Delivery measurement]**&#x200B;图标，然后单击&#x200B;**[!UICONTROL Add]**。
 
@@ -195,7 +199,7 @@ ht-degree: 2%
 
    ![Campaign Measurement部分的“测量假设验证”选项卡，列出针对投放购买的假设验证](assets/response_hypothesis_delivery_example_008.png)
 
-1. 启动定位工作流并运行必要的检查，直到营销活动完成。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-deliveries.html?lang=zh-Hans#start-a-delivery){target=_blank}。
+1. 启动定位工作流并运行必要的检查，直到营销活动完成。 请参阅[Campaign v8文档](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-deliveries.html#start-a-delivery){target=_blank}。
 
    ![正在发送直邮的营销活动信息板及其状态、目标群体和验证](assets/response_hypothesis_delivery_example_009.png)
 

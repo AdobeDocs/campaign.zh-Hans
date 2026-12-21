@@ -6,6 +6,7 @@ role: User
 level: Beginner
 hide: true
 exl-id: c4d30771-db5e-40be-8af6-50f0fab9f9af
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/Q7eY7lPXlHWEcaj-Hx4Bbqj-hwzMvrlxGGYeN5AxzRE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,7 +25,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 78c7c829db59e45548b707d6674b6362d456f545
 workflow-type: tm+mt
 source-wordcount: '346'
 ht-degree: 40%

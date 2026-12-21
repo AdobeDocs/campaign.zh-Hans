@@ -43,7 +43,7 @@ ht-degree: 7%
 
   使用Select的收件人配置文件的“订阅”选项卡从“添加”打开的“服务”对话框![](assets/subscribe-to-a-service.png)
 
-  请参阅 [Campaign Classic v7 文档](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html#deliveries-tab){target="_blank"}以了解详情
+  请参阅 [Campaign Classic v7 文档](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html?lang=zh-Hans#deliveries-tab){target="_blank"}以了解详情
 
 * 自动为一组收件人订阅该服务。 收件人列表可能来自筛选操作、组、文件夹、导入或直接手动选择。 要订阅这些收件人，请选择用户档案并右键单击。 选择 **[!UICONTROL Actions > Subscribe selection to a service...]**。
 
@@ -53,7 +53,7 @@ ht-degree: 7%
 
   ![服务订阅向导，服务选择步骤，带有发送确认消息选项](assets/subscribe-confirm.png)
 
-  请参阅 [Campaign Classic v7 文档](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html#deliveries-tab){target="_blank"}以了解详情
+  请参阅 [Campaign Classic v7 文档](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html?lang=zh-Hans#deliveries-tab){target="_blank"}以了解详情
 
 
 * 导入收件人并自动为其订阅信息服务。 要执行此操作，请在导入向导的最后一步中选择相关的服务。
@@ -75,7 +75,7 @@ ht-degree: 7%
 
   ![包含读取列表、查询和文件收集器的工作流，用于馈送重复数据删除和订阅服务](assets/wf-subscription.png)
 
-  请参阅[此页面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/subscription-services.html){target="_blank"}以了解详情。
+  请参阅[此页面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/subscription-services.html?lang=zh-Hans){target="_blank"}以了解详情。
 
 要取消订阅（选择退出）服务的配置文件，可用选项包括：
 

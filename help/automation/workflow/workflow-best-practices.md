@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1391'
+source-wordcount: '1420'
 ht-degree: 13%
 ---
 # 工作流最佳实践{#workflow-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何组织、命名和监视工作流、设置活动、更新工作流和计划执行，以优化活动工作流性能并改进工作流设计。
+
+>[!ENDSHADEBOX]
 
 下面列出了优化Campaign工作流性能、改进工作流设计和选择正确设置的一般准则。
 

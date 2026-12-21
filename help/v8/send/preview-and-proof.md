@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 5b9fa90c-c23e-47a7-b2ca-de75da4da2ab
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uVVmB-6U7nTrC0ypEHAINNtp5tcE0gr8ambKwDK56ls'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -23,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '829'
-ht-degree: 9%
+source-wordcount: '862'
+ht-degree: 8%
 ---
 # 预览和测试电子邮件 {#preview-test}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何预览电子邮件内容、定义验证收件人、发送验证和设置验证属性，以便检测邮件内容或个性化设置中可能出现的错误。
+
+>[!ENDSHADEBOX]
 
 定义消息内容后，您可以使用测试用户档案对其进行预览和测试。 如果插入[个性化内容](personalize.md)，则可以使用测试用户档案数据检查此内容在消息中的显示方式。 此外，要检测消息内容或个性化设置中可能出现的错误，请向测试用户档案发送校样。 每次进行更改时都应发送校样，以验证最新内容。
 
@@ -47,7 +54,7 @@ ht-degree: 9%
 
    ![电子邮件预览（主题和标题使用所选测试配置文件名字进行个性化）](assets/test-personalization-with-a-recipient.png)
 
-1. 选择其他测试用户档案以预览消息的每个变体的电子邮件渲染。
+1. Select其他测试用户档案，用于预览消息的每个变体的电子邮件渲染。
 
 ## 发送校样 {#send-proofs}
 

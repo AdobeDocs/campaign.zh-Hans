@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1850'
+source-wordcount: '1882'
 ht-degree: 1%
 ---
 # 选择营销活动受众 {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何发送到组、在活动工作流中构建受众以及添加控制组，以便在邮件投放后监视收件人的行为。
+
+>[!ENDSHADEBOX]
 
 在营销活动中，您可以为每个投放定义：
 

@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1290'
+source-wordcount: '1321'
 ht-degree: 3%
 ---
 # 将文件附加到电子邮件{#attaching-files}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何遵循附件护栏、附加本地文件以及创建计算附件，以便为每个收件人个性化附件内容。
+
+>[!ENDSHADEBOX]
 
 ## 关于电子邮件附件 {#about-email-attachments}
 
@@ -38,7 +44,7 @@ ht-degree: 3%
 
 可能存在两种情况：
 
-* 选择文件并按原样将其附加到投放。
+* Select一个文件，并按原样将其附加到投放中。
 * 为每个收件人个性化附件内容。 在这种情况下，您需要创建一个&#x200B;**计算附件**：附件的名称是在每封邮件的传递时计算的，具体取决于收件人。 如果您有&#x200B;**可变数字打印**&#x200B;选项，则内容也可以在交付时个性化，并转换为PDF格式。
 
 >[!NOTE]
@@ -119,9 +125,9 @@ Adobe还建议限制附加文件的大小和数量。 默认情况下，您只�
 
 对于此类附件，请应用以下配置步骤：
 
-1. 选择要上传的文件。
+1. Select要上传的文件。
 1. 根据需要指定标签。
-1. 选择&#x200B;**[!UICONTROL Upload file on the server]**，然后单击&#x200B;**[!UICONTROL Update on server]**&#x200B;开始传输。
+1. Select **[!UICONTROL Upload file on the server]**，然后单击&#x200B;**[!UICONTROL Update on server]**&#x200B;开始传输。
 1. 您可以显示预览。 要实现此目的，请选择收件人。
 
    ![附件定义对话框，用于预览从预览列表选择的收件人的个性化PDF](assets/s_ncs_user_wizard_email_calc_attachement_07.png)

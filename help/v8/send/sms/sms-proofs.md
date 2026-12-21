@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '303'
+source-wordcount: '343'
 ht-degree: 1%
 ---
 # 发送短信投放的证明 {#sms-proof}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何发送包含特定验证目标、地址替换或种子地址的短信投放验证，并运行分析以确保您的内容在发送给受众之前获得批准。
+
+>[!ENDSHADEBOX]
 
 Adobe强烈建议您设置投放验证周期。 在将内容发送给受众之前，请确保内容已获批准。
 

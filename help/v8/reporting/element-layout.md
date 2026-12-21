@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '458'
+source-wordcount: '497'
 ht-degree: 1%
 ---
 # 元素布局{#element-layout}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何定义每个页面的选项、添加页眉和页脚，以及使用“文本”子选项卡，以便您可以集中报告中使用的文本并管理其翻译。
+
+>[!ENDSHADEBOX]
 
 除了详细介绍[此处](creating-a-chart.md#chart-types-and-variants)的各种图表之外，您还可以调整显示并将元素添加到报告页面。
 

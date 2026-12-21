@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1339'
+source-wordcount: '1372'
 ht-degree: 1%
 ---
 # 管理营销资源{#managing-marketing-resources}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何添加、锁定、批准和发布营销资源，并将它们链接到营销活动，以便您可以随时跟踪每个资源的状态和历史记录。
+
+>[!ENDSHADEBOX]
 
 使用Adobe Campaign管理和跟踪活动生命周期中涉及的营销资源。 这些营销资源可以是白皮书、数据文件、徽标或任何其他与活动相关的资产。
 

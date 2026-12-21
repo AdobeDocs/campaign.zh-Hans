@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1481'
+source-wordcount: '1517'
 ht-degree: 0%
 ---
 # 发布 Web 窗体{#publishing-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何预加载表单数据、管理表单的生命周期、发布表单、通过电子邮件发送表单以及记录响应，以便您可以监控Web表单的影响。
+
+>[!ENDSHADEBOX]
 
 ## 预加载表单数据 {#pre-loading-the-form-data}
 
@@ -181,7 +185,7 @@ ht-degree: 0%
 
 Web表单的![响应选项卡列出了每个表单响应的日期和收件人](assets/s_ncs_admin_survey_trace_tab.png)
 
-选择收件人并单击&#x200B;**[!UICONTROL Detail...]**&#x200B;按钮以查看提供的响应。
+Select一个收件人，然后单击“**[!UICONTROL Detail...]**”按钮以查看提供的响应。
 
 ![“回应”选项卡上的“详细信息”按钮打开带有收件人输入的答案的表单回应窗口](assets/s_ncs_admin_survey_trace_edit.png)
 

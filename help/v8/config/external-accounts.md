@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2303'
+source-wordcount: '2333'
 ht-degree: 1%
 ---
 # 配置外部帐户 {#config-external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何配置特定于Campaign的外部帐户、外部数据库的帐户以及传输数据的帐户，以便与外部系统建立连接。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign提供了一组预定义的外部帐户。 要设置与外部系统的连接，您可以创建新的外部帐户。
 
@@ -52,7 +58,7 @@ Adobe Campaign提供了一组预定义的外部帐户。 要设置与外部系�
 
 >[!CAUTION]
 >
->* 作为托管Cloud Services用户，外部帐户由Adobe为您的实例配置，不得修改。
+>* 作为Managed Cloud Services用户，外部帐户由Adobe为您的实例配置，不得修改。
 >
 >* 在[企业(FFDA)部署](../architecture/enterprise-deployment.md)的上下文中，特定的&#x200B;**[!UICONTROL Full FDA]** (ffda)外部帐户管理Campaign本地数据库和云数据库([!DNL Snowflake])之间的连接。
 >

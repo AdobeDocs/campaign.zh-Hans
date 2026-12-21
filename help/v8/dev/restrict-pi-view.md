@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Implementation
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '435'
-ht-degree: 2%
+source-wordcount: '469'
+ht-degree: 1%
 ---
 # 限制 PI 视图{#restricting-pii-view}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将accessibleIf属性应用于架构字段并保护日志表，以便您可以对营销用户隐藏收件人个人信息并防止数据被滥用。
+
+>[!ENDSHADEBOX]
 
 ## 概述 {#overview}
 

@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '784'
 ht-degree: 0%
 ---
 # 管理事务型消息 {#managing-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用REST事务性消息API发送事务性事件，设置请求标头和正文，并检查事件状态，以便将事件的触发集成到您的网站中。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

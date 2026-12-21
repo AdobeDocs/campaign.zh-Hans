@@ -27,12 +27,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '861'
+source-wordcount: '894'
 ht-degree: 0%
 ---
 # 营销活动投放 {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何向营销活动添加投放、启动电子邮件或移动投放，以及启动直邮投放，以便在获得批准后发送它们。
+
+>[!ENDSHADEBOX]
 
 在营销策划中编排跨渠道投放：通过个性化的电子邮件、短信、推送通知和应用程序内消息，简化与Adobe Campaign的通信。 您可以使用视频、表情符号或GIF等富媒体，并直接集成它们。
 

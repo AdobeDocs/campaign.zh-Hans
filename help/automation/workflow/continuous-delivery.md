@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '388'
-ht-degree: 8%
+source-wordcount: '423'
+ht-degree: 7%
 ---
 # 持续投放{#continuous-delivery}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何通过“连续投放”操作将新收件人添加到现有投放、处理错误并进行设置，以避免每次都创建新投放。
+
+>[!ENDSHADEBOX]
 
 **连续投放**&#x200B;类型操作允许您向现有投放添加新收件人。 此投放类型使您每次都无需创建新投放：此模式通常更有效，尤其是对于在需要时发送的小流量警报或通知。
 

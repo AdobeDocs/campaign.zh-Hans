@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '737'
 ht-degree: 1%
 ---
 # 定义 Web 窗体布局{#defining-web-forms-layout}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何创建容器、在列和单元格中定位字段以及定义标签的位置，以便您可以组合页面的字段并配置其布局。
+
+>[!ENDSHADEBOX]
 
 ## 创建容器 {#creating-containers}
 

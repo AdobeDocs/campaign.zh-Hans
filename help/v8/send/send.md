@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '838'
+source-wordcount: '867'
 ht-degree: 2%
 ---
 # 发送和监控电子邮件  {#send-and-monitor-emails}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何监视电子邮件投放、了解Campaign MTA并遵循电子邮件反馈服务状态，以便您可以确认邮件已正确发送。
+
+>[!ENDSHADEBOX]
 
 当投放已配置并准备好发送时，请确保已运行投放分析。 [了解详情](delivery-analysis.md)
 

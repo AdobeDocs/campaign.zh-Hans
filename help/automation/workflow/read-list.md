@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '621'
+source-wordcount: '663'
 ht-degree: 0%
 ---
 # 读取列表{#read-list}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用读取列表活动，将数据从列表复制到工作流工作表中，过滤该列表并从投放目标中排除电子邮件地址，以便在整个工作流中使用该数据。
+
+>[!ENDSHADEBOX]
 
 在工作流中处理的数据可以来自事先准备或结构化数据的列表（在之前分段或文件上传之后）。
 

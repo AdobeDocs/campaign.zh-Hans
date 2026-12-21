@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3478'
+source-wordcount: '3512'
 ht-degree: 6%
 ---
 # 了解投放失败 {#delivery-failures}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何区分硬退件与软退件、读取同步和异步错误、管理重试并排除失败的投放故障，以便您能够诊断和解决常见的投放失败问题。
+
+>[!ENDSHADEBOX]
 
 退回是投放尝试和失败的结果，其中ISP会提供回失败通知。 退回处理是列表安全机制的关键部分。 在给定的电子邮件已连续多次退回后，此过程会将其标记以进行抑制。
 

@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '506'
+source-wordcount: '544'
 ht-degree: 2%
 ---
 # 目标映射{#target-mapping}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建链接到自定义表的架构，运行目标映射创建助手，并将映射用作投放的目标，以便您可以使用自定义表。
+
+>[!ENDSHADEBOX]
 
 在以下两种情况下，需要创建目标映射：
 

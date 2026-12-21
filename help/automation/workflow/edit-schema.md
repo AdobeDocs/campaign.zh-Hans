@@ -25,14 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '149'
+source-wordcount: '184'
 ht-degree: 2%
 ---
 # 编辑架构{#edit-schema}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何重命名输出列、修改其内容以及使用“编辑架构”活动通过“链接”选项卡创建联接，以便您可以标准化工作流中的数据结构。
+
+>[!ENDSHADEBOX]
 
 可以使用&#x200B;**[!UICONTROL Edit schema]**&#x200B;活动在工作流中转换、规范化和扩充数据（如有必要）。 它通常用于标准化数据结构：您可以重命名输出列或修改其内容，例如通过计算字段或聚合的平均值。
 

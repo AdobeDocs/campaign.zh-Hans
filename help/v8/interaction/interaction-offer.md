@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 4dc2008d-681c-4a79-8fc8-c270c9224ab9
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RcdMeKFZIeitseKyZb72sz6O1y7lhtwajxwAr5V9vLo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -29,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1151'
 ht-degree: 2%
 ---
 # 创建产品建议
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建选件、设置其资格期限和过滤器、分配权重以使引擎能够在多个选件之间做出决定、定义其内容以及预览该选件。
+
+>[!ENDSHADEBOX]
 
 要创建选件，请执行以下步骤：
 
@@ -178,7 +185,7 @@ ht-degree: 2%
 
    ![优惠的“预览”选项卡，列出了要预览的每个优惠空间的呈现。](assets/offer_preview_create_001.png)
 
-1. 选择要查看的优惠的表示形式。
+1. Select表示您要查看的优惠。
 
    ![展开了Email /clients呈现的“预览”选项卡，以显示呈现的选件内容。](assets/offer_preview_create_002.png)
 

@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '820'
+source-wordcount: '856'
 ht-degree: 0%
 ---
 # 配置Campaign响应管理器{#configuration}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何为Campaign响应管理器配置架构和管理指示器，以使标准数据模型能够适应Adobe Campaign外部事务表的特定性质。
+
+>[!ENDSHADEBOX]
 
 本节适用于负责配置响应管理的人员。 它假定您有一定的知识来扩展模式、定义工作流和SQL编程。
 

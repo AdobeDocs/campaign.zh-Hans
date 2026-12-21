@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '777'
+source-wordcount: '819'
 ht-degree: 2%
 ---
 # 配置对报告的访问权限{#configuring-access-to-the-report}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何设置显示上下文和访问授权、创建指向报告的链接、预览并发布该链接，以便您可以与其他操作员共享该链接并在可用报告列表中显示该链接。
+
+>[!ENDSHADEBOX]
 
 ## 报告显示上下文 {#report-display-context}
 

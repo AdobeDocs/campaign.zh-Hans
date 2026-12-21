@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '320'
+source-wordcount: '350'
 ht-degree: 5%
 ---
 # 种子地址{#seed-addresses}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何扩展nms:seedMember架构并修改seedMember表单，以便在种子地址中引用自定义收件人表的字段。
+
+>[!ENDSHADEBOX]
 
 如果收件人表是自定义表，则需要其他配置。 必须扩展&#x200B;**[!UICONTROL nms:seedMember]**&#x200B;架构。 向种子地址添加了一个附加选项卡，用于定义适当的字段，如下所示：
 

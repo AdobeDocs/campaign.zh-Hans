@@ -27,14 +27,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1375'
+source-wordcount: '1411'
 ht-degree: 2%
 ---
 # 创建假设验证{#creating-hypotheses}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何针对投放创建假设验证，在营销活动投放中引用一个假设验证，以便在投放发送后自动启动该投放，以及对选件创建假设验证。
+
+>[!ENDSHADEBOX]
 
 创建/将假设关联到Campaign选件或投放的可能性有多种：
 

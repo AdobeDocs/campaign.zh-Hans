@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1199'
+source-wordcount: '1230'
 ht-degree: 2%
 ---
 # 管理订阅{#managing-subscriptions}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建信息服务、添加和删除订阅者、向其投放，以及设置订阅和退订机制以自动执行进程和订阅者管理。
+
+>[!ENDSHADEBOX]
 
 ## 关于信息服务 {#about-information-services}
 

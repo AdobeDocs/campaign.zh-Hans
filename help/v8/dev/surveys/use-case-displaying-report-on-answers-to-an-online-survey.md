@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '688'
 ht-degree: 1%
 ---
 # 用例：显示在线调查的答案报告{#use-case-displaying-report-on-answers-to-an-online-survey}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建在列表中收集调查答案的工作流、从列表中构建多维数据集以及创建包含数据透视表的报表，以便查看答案的细分。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

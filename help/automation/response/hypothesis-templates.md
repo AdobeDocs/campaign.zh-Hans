@@ -29,14 +29,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1828'
+source-wordcount: '1864'
 ht-degree: 1%
 ---
 # 假设验证模板{#hypothesis-templates}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何创建假设验证模板，并设置其执行设置、事务和范围，以便您可以定义用于衡量反应的上下文（无论是用于投放还是用于优惠）。
+
+>[!ENDSHADEBOX]
 
 ## 创建假设验证模型 {#creating-a-hypothesis-model}
 

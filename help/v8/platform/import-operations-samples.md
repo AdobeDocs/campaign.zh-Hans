@@ -31,14 +31,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1001'
-ht-degree: 55%
+source-wordcount: '1042'
+ht-degree: 53%
 ---
 # 通用导入范例 {#import-operations-samples}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何导入收件人列表、从文本文件导入新记录以及更新、插入或扩充记录，以便您可以优先处理数据库或文本文件中的值。
+
+>[!ENDSHADEBOX]
 
 ## 从收件人清单导入 {#example--import-from-a-list-of-recipients}
 

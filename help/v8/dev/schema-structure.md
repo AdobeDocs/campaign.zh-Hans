@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1524'
+source-wordcount: '1558'
 ht-degree: 0%
 ---
 # 架构结构{#schema-structure}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何描述元素和属性、设置数据类型、标签和默认值，以及使用枚举，以便您提供下拉列表以便于输入和统一数据。
+
+>[!ENDSHADEBOX]
 
 `<srcschema>`的基本结构如下所示：
 

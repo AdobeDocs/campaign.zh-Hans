@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2149'
+source-wordcount: '2189'
 ht-degree: 3%
 ---
 # 拆分{#split}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建子集、通过随机取样、数据分组或使用分布式营销插件限制子集记录的数目或数据分发，并生成补码以便使用剩余群体。
+
+>[!ENDSHADEBOX]
 
 **拆分**&#x200B;类型的活动允许您将目标拆分为多个子集。 使用所有接收结果构建目标：因此，必须完成所有先前的活动才能执行此活动。
 

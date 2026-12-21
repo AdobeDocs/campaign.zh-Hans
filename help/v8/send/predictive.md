@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Customer journeys
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '817'
-ht-degree: 54%
+source-wordcount: '858'
+ht-degree: 52%
 ---
 # 发送时间优化和预测参与度评分{#optimize-message-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解预测发送时间优化和预测参与度评分模型可为Managed Cloud Services客户提供什么，以便您预测最佳发送时间和收件人参与消息或选择退出的概率。
+
+>[!ENDSHADEBOX]
 
 借助人工智能和机器学习，Adobe Campaign的发送时间优化和预测参与度评分可以根据历史参与指标分析和预测开放率、最佳发送时间和可能的客户流失。
 

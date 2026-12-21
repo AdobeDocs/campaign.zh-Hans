@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '517'
-ht-degree: 83%
+source-wordcount: '550'
+ht-degree: 78%
 ---
 # Campaign 控制面板 {#ac-control-panel}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何访问Campaign控制面板并使用它来管理SFTP、监视子域和证书以及管理实例设置，以便您无需联系Adobe即可更改设置。
+
+>[!ENDSHADEBOX]
 
 Campaign 控制面板允许管理每个实例的设置并跟踪使用情况，从而帮助 Adobe Campaign 产品管理员提高工作效率。 其直观的界面可让您轻松监控关键资产的使用情况，并执行管理任务，如将 IP 地址添加到允许列表、SFTP 存储监控、密钥管理等。
 
@@ -81,7 +87,7 @@ Campaign 控制面板允许管理每个实例的设置并跟踪使用情况，�
 
 控制面板提供了多项功能，可帮助您监测实例并确保实现最佳性能。 [单击此处](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/about-performance-monitoring.html?lang=zh-Hans){target="_blank"}
 
-对于Campaign v8托管云服务，Adobe还代表您监控基础架构、平台和软件流程。 了解有关[Adobe管理的监视](../start/monitor.md#adobe-cloud-monitoring)的详细信息。
+对于Campaign v8 Managed Cloud Services，Adobe还代表您监控基础架构、平台和软件流程。 了解有关[Adobe管理的监视](../start/monitor.md#adobe-cloud-monitoring)的详细信息。
 
 
 ## 实例设置

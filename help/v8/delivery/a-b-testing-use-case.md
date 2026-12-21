@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '258'
+source-wordcount: '300'
 ht-degree: 4%
 ---
 # AB测试：A/B测试此用例 {#ab-testing-use-case}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将两个电子邮件投放内容与定位工作流进行比较，并等待5天，以便您可以将得分最高的内容发送给未用作测试组的群体。
+
+>[!ENDSHADEBOX]
 
 在此使用案例中，我们将通过定位工作流比较两个电子邮件投放内容。 消息和文本在两种投放中都相同：只有布局发生变化。
 

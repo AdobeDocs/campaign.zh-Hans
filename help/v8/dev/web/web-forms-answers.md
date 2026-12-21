@@ -21,13 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1069'
+source-wordcount: '1107'
 ht-degree: 0%
 ---
 # Web窗体答案{#web-forms-answers}
 
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何在数据库字段或本地变量中存储答案，如何在字段和标签中重用收集的信息，以及如何使用存储框保存答案，以便您可以跨页面使用表单数据。
+
+>[!ENDSHADEBOX]
 
 ## 响应存储字段 {#response-storage-fields}
 

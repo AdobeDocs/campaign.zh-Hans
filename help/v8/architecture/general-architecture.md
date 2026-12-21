@@ -50,12 +50,18 @@ topic_v2:
     internal-label: Personalization
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1180'
+source-wordcount: '1220'
 ht-degree: 7%
 ---
 # 一般架构{#general-architecture}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解个性化客户端环境、开发环境和数据库容器的功能以及哪些服务器进程运行Campaign，以便您了解分布式架构如何提供从数千条消息到数百万条消息的线性系统可扩展性。
+
+>[!ENDSHADEBOX]
 
 典型的Adobe Campaign解决方案部署包含以下组件：
 

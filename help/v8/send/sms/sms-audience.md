@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '524'
+source-wordcount: '563'
 ht-degree: 6%
 ---
-# 选择短信投放的受众 {#sms-audience}
+# Select短信投放的受众 {#sms-audience}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从Adobe Campaign数据库中选择目标并添加限制过滤器，或者使用外部文件，以便您可以针对其数据库中不存在的受众发送投放。
+
+>[!ENDSHADEBOX]
 
 在选择受众之前，[请在此处](../../audiences/gs-audiences.md)了解有关受众的更多信息。
 
@@ -47,7 +53,7 @@ ht-degree: 6%
 
    ![选择“在数据库中定义”选项的Select目标对话框，从“收件人”链接打开](assets/audience_to.png){zoomable="yes"}
 
-1. 在下拉列表中选择&#x200B;**[!UICONTROL Target mapping]**。 Adobe Campaign默认目标映射为收件人，基于&#x200B;**[!UICONTROL nms:recipient]**&#x200B;架构。
+1. 在下拉列表中Select **[!UICONTROL Target mapping]**。 Adobe Campaign默认目标映射为收件人，基于&#x200B;**[!UICONTROL nms:recipient]**&#x200B;架构。
 
    可以使用其他目标映射，其中一些映射可能与您的特定配置相关。 有关目标映射的详细信息，请参阅[使用目标映射](../../audiences/target-mappings.md)。
 

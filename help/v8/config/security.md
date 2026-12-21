@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3322'
+source-wordcount: '3354'
 ht-degree: 41%
 ---
 # Campaign安全最佳实践 {#ac-security}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用安全核对清单、处理隐私和跟踪以及应用访问管理和编码准则，以使您的配置与推荐的安全默认值保持一致。
+
+>[!ENDSHADEBOX]
 
 Adobe非常重视您的数字体验的安全性。 安全实践深深地植入到我们的内部软件开发与运行流程和工具中，我们的跨职能团队严格遵循这些惯例，以预防、检测事件并快速做出响应。
 

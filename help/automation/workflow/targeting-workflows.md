@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2646'
+source-wordcount: '2681'
 ht-degree: 3%
 ---
 # 创建定位工作流{#target-data}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何设置定位和筛选维度、使用附加数据创建查询、使用“并集”、“交集”、“排除和拆分”对数据进行分段，以及管理数据以便生成多个投放目标。
+
+>[!ENDSHADEBOX]
 
 工作流可用于查询数据库和划分数据。 Campaign工作流模块是一个功能强大的工具，可用于执行数据管理活动、提取、扩充和转换数据、管理受众以及优化群体。
 

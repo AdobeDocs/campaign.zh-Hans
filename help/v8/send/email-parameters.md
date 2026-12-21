@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 8%
+source-wordcount: '1084'
+ht-degree: 7%
 ---
 # 电子邮件参数 {#email-parameters}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何选择邮件格式、设置字符编码和启用一键式列表取消订阅，以便正确显示特殊字符并降低投诉率，同时帮助保护您的声誉。
+
+>[!ENDSHADEBOX]
 
 此部分介绍投放属性中特定于电子邮件投放的可用选项和参数。
 
@@ -33,13 +39,13 @@ ht-degree: 8%
 
 您可以配置Adobe Campaign以保留从您的平台发送的电子邮件副本。 [将邮件副本发送到密件抄送地址](email-bcc.md)中详细介绍了此选项。
 
-## 选择消息格式 {#selecting-message-formats}
+## Select消息格式 {#selecting-message-formats}
 
 您可以更改已发送电子邮件的格式。 为此，请编辑投放属性并单击&#x200B;**[!UICONTROL Delivery]**&#x200B;选项卡。
 
 ![邮件格式部分突出显示的投放属性的“投放”选项卡和三个格式选项](assets/email-message-format.png)
 
-在窗口的下半部分选择电子邮件的格式：
+在窗口的下半部分Select电子邮件的格式：
 
 * **[!UICONTROL Use recipient preferences]** （默认模式）
 

@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Beginner, Intermediate
 exl-id: 858c9216-c5a0-4bf9-b4b0-91e403293f73
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uHf2o7h-iEwuPhNgjT-sAOES0A-uzpye9UGgZkgxdOA'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1489'
+source-wordcount: '1525'
 ht-degree: 0%
 ---
 # 创建并发布事务性消息传递模板{#template-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建模板及其内容，使用种子地址对其进行测试，预览和校样，然后发布该模板，以便您可以发送链接到实时事件和批量事件的消息。
+
+>[!ENDSHADEBOX]
 
 每个事件都可以触发个性化消息。 要做到这一点，您需要创建一个消息模板以匹配每个事件类型。 模板包含个性化事务型消息的必需信息。 您还可以使用模板测试消息预览，并在将消息交付到最终目标之前使用种子地址发送校样。
 

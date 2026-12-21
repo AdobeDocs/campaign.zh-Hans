@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '105'
-ht-degree: 42%
+source-wordcount: '142'
+ht-degree: 31%
 ---
 # 访问外部数据库（联合数据访问）{#accessing-an-external-database-fda}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何使用联合数据访问选项处理存储在一个或多个外部数据库中的信息，以及哪些活动与该数据交互，而不更改Adobe Campaign数据的结构。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 提供了联合数据访问 (FDA) 选项，以处理存储在一个或多个外部数据库中的信息：无需改变 Adobe Campaign 数据的结构就可以访问外部数据。
 

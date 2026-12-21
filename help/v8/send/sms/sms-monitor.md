@@ -28,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '311'
+source-wordcount: '348'
 ht-degree: 0%
 ---
 # 监控和跟踪短信
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何阅读SMS投放仪表板的“摘要”、“投放”、“排除”、“跟踪”和“审核”选项卡，并了解SMS失败，以便您能够了解发送投放后发生的情况。
+
+>[!ENDSHADEBOX]
 
 务必监测短信投放，以确保营销活动有效。
 

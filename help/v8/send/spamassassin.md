@@ -19,12 +19,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '315'
+source-wordcount: '354'
 ht-degree: 2%
 ---
 # SpamAssassin{#spamassassin}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在“预览”选项卡中选择收件人并阅读“点数/规则/描述”部分，以便对电子邮件进行评分，并查看邮件是否具有被视为垃圾邮件的风险。
+
+>[!ENDSHADEBOX]
 
 可以将Adobe Campaign配置为与用于电子邮件垃圾邮件过滤的第三方服务[SpamAssassin](https://spamassassin.apache.org){target="_blank"}一起使用。 这允许您对电子邮件进行评分，以确定邮件在接收时是否会被反垃圾邮件工具视为垃圾邮件。
 
@@ -50,7 +56,7 @@ SpamAssassin利用多种垃圾邮件检测技术，包括：
 
 
 1. 转到 **[!UICONTROL Preview]** 选项卡。
-1. 选择一个收件人以预览您的投放。
+1. Select收件人以预览您的投放。
 
    ![打开收件人列表的“投放预览”选项卡，以选择用于反垃圾邮件检查的收件人](assets/s_tn_del_preview_spamassassin_recipient.png)
 

@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2783'
+source-wordcount: '2822'
 ht-degree: 4%
 ---
 # 数据模型最佳实践 {#data-model-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何确定要发送到Adobe Campaign的数据、管理标识符和链接以及应用性能和大表推荐，以便在设计Adobe Campaign数据模型时奠定坚实的基础。
+
+>[!ENDSHADEBOX]
 
 本文档概述了设计Adobe Campaign数据模型时的主要建议。
 
@@ -217,7 +223,7 @@ Adobe Campaign既不是Data Warehouse也不是报表工具。 因此，要确保
 
 您可以在架构中声明“deleteStatus”属性。 将记录标记为已删除，然后在清理任务中延迟删除会更有效。
 
-作为托管Cloud Services用户，请联系Adobe顾问或技术管理员，以详细了解保留，或者您是否需要为自定义表设置保留。
+作为Managed Cloud Services用户，请联系Adobe顾问或技术管理员，以详细了解保留，或者您是否需要为自定义表设置保留。
 
 ## 性能 {#performance}
 

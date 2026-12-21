@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '704'
-ht-degree: 7%
+source-wordcount: '740'
+ht-degree: 6%
 ---
 # 设计和发送电子邮件
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用个性化数据、跟踪链接和镜像页面创建电子邮件投放，然后对其进行测试和验证，以便向目标群体发送个性化电子邮件。
+
+>[!ENDSHADEBOX]
 
 使用Adobe Campaign创建电子邮件投放，向目标群体发送个性化电子邮件。 [了解详情](../send/send.md)
 
@@ -59,9 +65,9 @@ ht-degree: 7%
 
    在“营销活动”选项卡中显示![投放列表，其中“投放”节点和“创建”按钮突出显示](assets/delivery_step_1.png)
 
-1. **选择模板**
+1. **Select模板**
 
-   选择投放模板，然后命名您的投放。 此名称仅对Adobe Campaign控制台的用户可见，收件人不可见，不过此标题将显示在投放列表中。 单击 **[!UICONTROL Continue]**。
+   Select投放模板，然后命名您的投放。 此名称仅对Adobe Campaign控制台的用户可见，收件人不可见，不过此标题将显示在投放列表中。 单击 **[!UICONTROL Continue]**。
 
    ![选定电子邮件投放模板并输入标签的新投放对话框，然后继续](assets/dce_delivery_model.png)
 

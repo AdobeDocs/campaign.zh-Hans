@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '820'
+source-wordcount: '862'
 ht-degree: 0%
 ---
 # 用例：创建引用窗体{#use-case-creating-a-refer-a-friend-form}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建包含反向链接块的Web窗体，在脚本中将反向链接链接到被推荐人，并向被推荐人发送消息，以便收件人可以通过电子邮件地址引用朋友。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -99,7 +105,7 @@ ht-degree: 0%
 
    此模板具有以下特性：
 
-   * 选择访客表作为目标映射。
+   * 将访客表Select为目标映射。
 
      ![Select目标对话框，其中包含已选为投放目标映射的访客(nms:visitor)](assets/s_ncs_admin_survey_viral_sample_7b.png)
 

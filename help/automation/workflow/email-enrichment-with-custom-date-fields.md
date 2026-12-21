@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '790'
+source-wordcount: '831'
 ht-degree: 2%
 ---
 # 具有自定义日期字段的电子邮件扩充{#email-enrichment-with-custom-date-fields}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何通过拆分活动定位收件人，添加具有扩充活动的自定义日期字段，以及设计电子邮件投放，以便在电子邮件中将它们用作特殊优惠的有效日期。
+
+>[!ENDSHADEBOX]
 
 在本例中，我们希望向本月即将过生日的收件人发送一封包含自定义数据字段的电子邮件。 电子邮件将包含优惠券，有效期限为他们生日前后一周。
 

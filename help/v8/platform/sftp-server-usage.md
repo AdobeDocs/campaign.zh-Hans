@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1068'
-ht-degree: 25%
+source-wordcount: '1106'
+ht-degree: 24%
 ---
 # SFTP 服务器最佳实践和故障排除 {#sftp-server-usage}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何应用SFTP服务器建议，遵循存储最佳实践以避免文件在后续上载时被截断，为外部SFTP服务器指定路径，以及解决Adobe托管的SFTP服务器的连接问题。
+
+>[!ENDSHADEBOX]
 
 ## SFTP服务器全局推荐 {#global-recommendations}
 

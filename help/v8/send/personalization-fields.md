@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '364'
 ht-degree: 4%
 ---
 # 添加个性化字段{#personalization-fields}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何编写个性化标记语法、插入个性化字段以及个性化电子邮件主题和正文，以便您能够一对一地提供个性化内容。
+
+>[!ENDSHADEBOX]
 
 使用个性化字段，根据您为每个收件人设置的规则，一对一地提供个性化内容。
 
@@ -72,7 +78,7 @@ ht-degree: 4%
 1. 单击&#x200B;**[!UICONTROL OK]**&#x200B;进行验证。
 1. 在消息正文中插入个性化设置。 要执行此操作，请单击消息内容，然后单击字段插入按钮。
 1. 选择 **[!UICONTROL Recipient>Other...]**。
-1. 选择要显示信息的字段，然后单击&#x200B;**[!UICONTROL OK]**。
+1. Select包含要显示信息的字段，然后单击&#x200B;**[!UICONTROL OK]**。
 1. 单击&#x200B;**[!UICONTROL Preview]**&#x200B;选项卡以查看个性化结果。 您必须选择一个收件人以显示该收件人的消息。
 
 

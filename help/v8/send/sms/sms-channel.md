@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d7b0f2882114b0d5c88e438af5018a962deeb141
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1354'
+source-wordcount: '1389'
 ht-degree: 1%
 ---
 # 短信渠道特征 {#sms-channel}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解SMS MT、MO和SR是什么，SMS携带哪些信息，以及文本编码和多部分SMS的工作方式，以便您可以通过区分确认和SR来排除错误。
+
+>[!ENDSHADEBOX]
 
 ## 短信类型 {#sms-types}
 

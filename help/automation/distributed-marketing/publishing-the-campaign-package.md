@@ -18,12 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '563'
+source-wordcount: '600'
 ht-degree: 2%
 ---
 # 发布活动包{#publishing-the-campaign-package}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过客户端控制台分配审阅人、添加其他审阅人、设置包含提醒的审批时间线，以及进行审批，以便您可以向本地实体发布要提供的营销活动。
+
+>[!ENDSHADEBOX]
 
 中央实体运算符将希望提供的营销活动发布到&#x200B;**[!UICONTROL list of campaign packages]**&#x200B;中的本地实体。
 

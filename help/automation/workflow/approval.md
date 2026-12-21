@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '609'
+source-wordcount: '646'
 ht-degree: 0%
 ---
 # 审批{#approval}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何向操作员分配批准任务、自定义他们收到的消息以及定义可能的答案，以便让工作流在等待回复时执行其他任务。
+
+>[!ENDSHADEBOX]
 
 **审批**&#x200B;任务需要操作员的参与。 操作员被分配了一项任务，可以通过电子邮件、使用电子邮件中链接的网页或通过控制台进行响应。
 

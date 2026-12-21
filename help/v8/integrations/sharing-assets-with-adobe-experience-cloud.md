@@ -28,12 +28,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: 2e08b477-1993-5928-975d-5f4cabe8fbe0
     internal-label: Asset Sharing
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '158'
+source-wordcount: '193'
 ht-degree: 0%
 ---
 # 与Adobe Experience Cloud共享资产{#sharing-assets-with-adobe-experience-cloud}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在编辑电子邮件投放或登陆页面时放置您的Adobe Experience Cloud库中的资产，以便您可以使用营销就绪型资产的集中式存储库。
+
+>[!ENDSHADEBOX]
 
 [Experience Cloud Assets](https://experienceleague.adobe.com/zh-hans/docs/core-services/interface/services/audiences/overview){target="_blank"}为可在解决方案间共享的营销就绪型资源提供了一个集中的存储库。 资产是数字文档、图像、视频或音频文件。
 

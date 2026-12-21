@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2232'
+source-wordcount: '2272'
 ht-degree: 1%
 ---
 # 创建本地活动{#creating-a-local-campaign}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何创建本地营销活动模板、创建营销活动包和订购营销活动，以便您可以使用中央实体设置和配置的营销活动模板满足本地通信需求。
+
+>[!ENDSHADEBOX]
 
 本地营销活动是从包含&#x200B;**特定执行计划**&#x200B;的&#x200B;**[!UICONTROL campaign packages]**&#x200B;列表中引用的模板创建的实例。 其目标是使用由中央实体设置和配置的活动模板满足本地通信需求。 实施本地操作的主要阶段如下：
 

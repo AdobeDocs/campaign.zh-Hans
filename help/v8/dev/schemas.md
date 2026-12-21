@@ -5,6 +5,7 @@ feature: Schema Extension, Configuration, Data Model
 role: Developer
 level: Intermediate, Experienced
 exl-id: 87af72fe-6c84-4d9a-afed-015900890cce
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/6mA-RBg1EohscNSZkxXng-e3ya4ePoAG66meI1zRVwE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -38,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1376'
+source-wordcount: '1410'
 ht-degree: 5%
 ---
 # 使用架构{#gs-ac-schemas}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何标识方案、定义枚举、键、属性和链接以及更新数据库结构，以便您可以定义数据对象如何与基础数据库表绑定。
+
+>[!ENDSHADEBOX]
 
 应用中所承载数据的物理和逻辑结构以 XML 格式进行描述。 它遵循Adobe Campaign特有的语法，称为&#x200B;**架构**。
 

@@ -39,12 +39,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '571'
+source-wordcount: '611'
 ht-degree: 1%
 ---
 # 在Campaign中使用数据架构{#data-schemas}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用数据类型、属性、收藏集元素和元素引用来构造内容管理架构，以便您可以分解元素的定义并在具有相同结构的其他元素上重复使用它。
+
+>[!ENDSHADEBOX]
 
 以下是有关在Adobe Campaign中使用数据架构的一些一般原则。
 

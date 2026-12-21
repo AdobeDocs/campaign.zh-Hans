@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1298'
+source-wordcount: '1331'
 ht-degree: 1%
 ---
 # 窗体渲染{#form-rendering}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何选择渲染模板、自定义布局、页眉和页脚、定义控件设置以及从现有表单导入元素以创建可重复使用的块库。
+
+>[!ENDSHADEBOX]
 
 ## 选择表单渲染模板 {#selecting-the-form-rendering-template}
 
@@ -62,7 +66,7 @@ ht-degree: 1%
 
 **[!UICONTROL Page headers]**&#x200B;和&#x200B;**[!UICONTROL Page footers]**&#x200B;部分的每一行都对应于HTML页面中的一行。 单击&#x200B;**[!UICONTROL Add]**&#x200B;以创建新行。
 
-选择现有行并单击&#x200B;**[!UICONTROL Detail]**&#x200B;按钮对其进行个性化。
+Select现有行，然后单击&#x200B;**[!UICONTROL Detail]**&#x200B;按钮对其进行个性化。
 
 ![包含页面布局、边框和字体选项卡以及左右区域内容的页眉详细信息对话框。](assets/s_ncs_admin_survey_render_edit_header_detail.png)
 
@@ -102,7 +106,7 @@ ht-degree: 1%
 
 ### 定义页眉和页脚 {#defining-headers-and-footers}
 
-字段以树结构排序，树结构的根与页面同名。 选择它以修改名称。
+字段以树结构排序，树结构的根与页面同名。 Select，用于修改名称。
 
 必须在表单属性窗口的&#x200B;**[!UICONTROL Page]**&#x200B;选项卡中输入窗口标题。 您还可以向页眉和页脚添加设置的内容（此信息将显示在每个页面上）。 此内容输入到&#x200B;**[!UICONTROL Texts]**&#x200B;选项卡的匹配部分中，如下所示：
 
@@ -188,7 +192,7 @@ ht-degree: 1%
 
    ![突出显示导入现有块按钮的页面编辑器工具栏。](assets/s_ncs_admin_survey_import_block.png)
 
-1. 选择包含要导入的字段的Web窗体，然后选择要导入的容器和字段。
+1. Select包含要导入的字段的Web窗体，并选择要导入的容器和字段。
 
    ![导入现有块对话框，其中包含源Web应用程序和要导入的块已选中。](assets/s_ncs_admin_survey_import_block_selection.png)
 

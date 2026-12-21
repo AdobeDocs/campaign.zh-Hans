@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1201'
+source-wordcount: '1238'
 ht-degree: 0%
 ---
 # 管理优惠演示{#managing-offer-presentation}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何创建和引用优惠呈现规则，并将其应用程序条件、句点和建议设置为计数，以便您可以根据已提出的建议历史记录排除优惠。
+
+>[!ENDSHADEBOX]
 
 ## 推荐规则概述 {#presentation-rules-overview}
 

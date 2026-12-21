@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1612'
 ht-degree: 0%
 ---
 # 编辑内容{#editing-content}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何定义可见性条件、将表单字段链接到数据库字段以及添加操作和链接，以便根据条件显示页面元素。
+
+>[!ENDSHADEBOX]
 
 ## 定义可见性条件 {#defining-a-visibility-condition}
 
@@ -173,7 +177,7 @@ ht-degree: 0%
 
 ![为具有Web应用程序和目标字段的Web应用程序插入链接对话框](assets/dce_toolbar_imgblock_appweb.png)
 
-从相应的字段中选择Web应用程序。
+从相应的字段中Select Web应用程序。
 
 建议的Web应用程序列表对应于&#x200B;**[!UICONTROL Resources > Online > Web Applications]**&#x200B;节点中的可用应用程序。
 

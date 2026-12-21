@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 3%
+source-wordcount: '649'
+ht-degree: 2%
 ---
 # 高级功能{#advanced-functionalities}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何引用外部脚本、添加脚本活动和添加URL参数，以便您可以处理数据、创建复杂查询并使报表更易于访问。
+
+>[!ENDSHADEBOX]
 
 作为技术用户，除了[常规属性](properties-of-the-report.md)之外，您还可以利用高级功能来配置报告，例如：
 

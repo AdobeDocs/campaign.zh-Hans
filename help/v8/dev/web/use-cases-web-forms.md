@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1435'
+source-wordcount: '1469'
 ht-degree: 1%
 ---
 # 用例：Web 窗体{#use-cases-web-forms}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何创建包含双重选择加入的订阅表单，以避免不正确的通信，确保收件人有意订阅，并根据所选值显示不同的选项。
+
+>[!ENDSHADEBOX]
 
 ## 创建包含双重选择加入的订阅表单 {#create-a-subscription--form-with-double-opt-in}
 

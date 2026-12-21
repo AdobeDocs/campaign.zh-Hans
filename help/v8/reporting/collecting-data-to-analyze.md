@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '539'
+source-wordcount: '570'
 ht-degree: 3%
 ---
 # 收集数据进行分析{#collecting-data-to-analyze}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何从数据库架构、导入列表或多维数据集收集报告数据，并筛选查询以避免在整个数据库上运行查询。
+
+>[!ENDSHADEBOX]
 
 可以直接在报告页面中选择用于生成报告的数据（有关更多信息，请参阅[使用上下文](using-the-context.md)），或通过一个或多个查询收集这些数据。
 

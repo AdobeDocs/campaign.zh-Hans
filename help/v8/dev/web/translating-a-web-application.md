@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '428'
-ht-degree: 3%
+source-wordcount: '461'
+ht-degree: 2%
 ---
 # 解释 Web 应用程序{#translating-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何在DCE中标记HTML块、收集要翻译的字符串以及翻译和批准它们，以便通过选择所需的语言预览翻译。
+
+>[!ENDSHADEBOX]
 
 您可以翻译使用Adobe Campaign数字内容编辑器(DCE)创建的Web应用程序页面。
 

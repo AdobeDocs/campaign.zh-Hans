@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '436'
-ht-degree: 3%
+source-wordcount: '471'
+ht-degree: 2%
 ---
 # SQL 数据管理{#sql-data-management}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何检查先决条件、配置SQL数据管理活动并使用脚本示例，以便您可以编写自己的SQL脚本来创建和填充工作表。
+
+>[!ENDSHADEBOX]
 
 **SQL数据管理**&#x200B;活动允许您编写自己的SQL脚本来创建和填充工作表。
 

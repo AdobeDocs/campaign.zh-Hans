@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '881'
+source-wordcount: '917'
 ht-degree: 0%
 ---
 # 管理资源和文档 {#manage-assets-documents}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将文档与营销活动关联并创建直邮的投放概要，以便对文档和促销优惠券等元素进行分组，并将它们附加到投放中。
+
+>[!ENDSHADEBOX]
 
 您可以将各种文档与营销活动关联：报表、照片、网页、图表等。这些文档可以是任何格式。
 

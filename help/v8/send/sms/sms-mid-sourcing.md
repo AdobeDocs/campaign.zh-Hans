@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '762'
-ht-degree: 1%
+source-wordcount: '801'
+ht-degree: 0%
 ---
 # 中间源基础设施中的SMS {#sms-mid}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建SMS运算符、SMS外部帐户和SMPP外部帐户，并配置引用外部帐户的投放模板以简化中间源基础架构中的发送过程。
+
+>[!ENDSHADEBOX]
 
 使用中间源基础设施发送SMS投放需要：
 

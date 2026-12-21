@@ -22,12 +22,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '888'
+source-wordcount: '924'
 ht-degree: 0%
 ---
 # 循环和定期活动 {#recurring-and-periodic-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何为定期活动创建模板、创建定期活动以及创建定期活动，以便您可以根据计划自动创建工作流和活动实例。
+
+>[!ENDSHADEBOX]
 
 **周期性营销活动**&#x200B;是基于特定模板的营销活动，其工作流配置为根据关联计划执行。 每次执行时都会重复定位，并跟踪各种流程和目标群体。  配置完毕后，定期活动将自动创建新工作流（通过复制工作流模板）并运行它。 例如，如果您需要向受众区段发送每月提醒，请配置定期营销活动，以便在每年年初创建12个工作流，每个月一个。 [了解详情](#create-a-recurring-campaign)
 

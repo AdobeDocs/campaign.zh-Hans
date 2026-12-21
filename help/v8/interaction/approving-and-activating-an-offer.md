@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '848'
+source-wordcount: '878'
 ht-degree: 0%
 ---
 # 批准和激活优惠{#approving-and-activating-an-offer}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何批准优惠内容和资格、跟踪批准和发布优惠，以便将其复制到实时环境中并投放。
+
+>[!ENDSHADEBOX]
 
 选件内容完成后，您需要批准它以复制到实时环境中并进行交付。 批准涉及优惠内容及其资格。
 

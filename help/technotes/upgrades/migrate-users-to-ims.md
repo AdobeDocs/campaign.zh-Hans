@@ -7,12 +7,18 @@ product_v2:
     internal-label: Campaign
   - id: d0e9f0b2-1f2b-4134-9844-49cd4e950f27
     internal-label: Campaign v8
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1592'
+source-wordcount: '1628'
 ht-degree: 2%
 ---
 # 将Campaign操作员迁移到Adobe Identity Management System (IMS) {#migrate-users-to-ims}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何确定您是否受影响，执行关键迁移步骤，并向本机操作员添加电子邮件，以便您的环境在Adobe Identity Management System上安全且标准化。
+
+>[!ENDSHADEBOX]
 
 从Campaign v8.6开始，改进了Campaign v8的身份验证过程。 所有操作员都将使用[Adobe Identity Management System (IMS)](https://helpx.adobe.com/cn/enterprise/using/identity.html){target="_blank"} **only**&#x200B;连接到Campaign。 不再允许使用用户/密码（又称本机身份验证）连接。 Adobe建议在Campaign v8.5.2中执行此迁移，以便能够顺利迁移到Campaign v8.6。
 

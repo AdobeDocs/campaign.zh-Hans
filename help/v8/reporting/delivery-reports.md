@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1071'
+source-wordcount: '1106'
 ht-degree: 7%
 ---
 # 投放报告 {#delivery-reports}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从投放概述访问投放报告，并阅读跟踪指示器、投放摘要、热门点击和跟踪统计信息报告，以便您可以跟踪投放的执行情况。
+
+>[!ENDSHADEBOX]
 
 您可以通过可从投放概述访问的各种报告来跟踪投放的执行情况。
 
@@ -36,7 +42,7 @@ ht-degree: 7%
 
 1. 浏览到&#x200B;**[!UICONTROL Campaigns]**&#x200B;选项卡并单击&#x200B;**[!UICONTROL Delivery]**&#x200B;链接以显示投放列表。
 1. 单击要访问其报告的投放的名称。
-1. 选择&#x200B;**[!UICONTROL Summary]**&#x200B;选项卡并单击&#x200B;**[!UICONTROL Reports]**&#x200B;链接以访问特定于投放的报告。
+1. 在&#x200B;**[!UICONTROL Summary]**&#x200B;选项卡Select中单击&#x200B;**[!UICONTROL Reports]**&#x200B;链接可访问特定于投放的报告。
 
    ![突出显示“报告”链接的“传递摘要”选项卡，列出可用的传递报告。](assets/detailed-report-2.png)
 

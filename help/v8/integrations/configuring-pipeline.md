@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
+source-wordcount: '916'
 ht-degree: 2%
 ---
 # 配置管道 {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建Adobe Developer项目，配置管道选项和Consumer参数，并验证设置，以便发送电子邮件的营销活动工作流使用触发器进行定位。
+
+>[!ENDSHADEBOX]
 
 在实例配置文件中配置身份验证参数，例如客户ID、私钥和身份验证端点。
 

@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '968'
+source-wordcount: '1007'
 ht-degree: 5%
 ---
 # 创建直邮投放
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建直邮投放、定义其受众和文件内容并验证它，以便您可以与将邮件传递到目标群体的提供商共享提取文件。
+
+>[!ENDSHADEBOX]
 
 直邮投放允许您生成包含目标群体数据的提取文件。 然后，您可以与将向其定向群体投放消息的提供商共享此文件。
 

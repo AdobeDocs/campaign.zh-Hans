@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '836'
-ht-degree: 4%
+source-wordcount: '862'
+ht-degree: 3%
 ---
 # 管理和配置分析报告 {#processing-a-report}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何保存分析报告、配置其布局和图表选项以及将分析存档以存储数据和比较报告结果。
+
+>[!ENDSHADEBOX]
 
 ## 保存分析报告 {#saving-an-analysis-report}
 

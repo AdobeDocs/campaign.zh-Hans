@@ -5,6 +5,7 @@ feature: Email
 role: User
 level: Beginner
 exl-id: 36033255-1e75-41c1-9816-126777f7330a
+version: Campaign v8, Campaign Classic v7
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -19,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1440'
+source-wordcount: '1473'
 ht-degree: 7%
 ---
 # 配置和发送投放 {#configure-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何设置投放优先级、使用多个批次发送、确认投放和计划发送，以便平衡负载和避免过度招徕群体。
+
+>[!ENDSHADEBOX]
 
 访问投放参数以配置更多设置并定义消息发送方式。 您可以定义投放[优先级](#delivery-priority)，设置[波次](#sending-using-multiple-waves)，并测试投放发送。 完成此配置后，您可以按照[确认投放](#confirm-delivery)中所述确认发送。 然后立即发送消息，或根据投放[计划](#schedule-delivery-sending)发送消息。
 

@@ -5,6 +5,7 @@ feature: Target Integration
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: 891a9a87-f3a4-405a-87ed-a7703be90a67
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/d5k2eJVXkyK0buudvJfqokZ5q9dPJhcDyiNcKImz-KE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1244'
+source-wordcount: '1285'
 ht-degree: 0%
 ---
 # 使用Campaign和Adobe Target
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从Adobe Target插入动态图像、创建重定向选件和受众以及构建体验定位活动，以便在收件人打开电子邮件时显示内容的动态版本。
+
+>[!ENDSHADEBOX]
 
 连接Campaign和Target以在Adobe Campaign电子邮件投放中包含来自Adobe Target的选件。
 
@@ -99,7 +106,7 @@ Adobe Target可以使用以下类型的数据：
 * 通过&#x200B;**[!UICONTROL Landing Page]**，您可以将默认图像重定向到默认登陆页面。 此URL仅在最终电子邮件中显示默认图像时适用。 它是可选的。
 * **[!UICONTROL Additional decision parameters]**&#x200B;定义Adobe Target区段中定义的字段与Adobe Campaign字段之间的映射。 使用的Adobe Campaign字段必须在rawbox中指定。 在我们的示例中，我们添加了“国家/地区”字段。
 
-如果您在Adobe Target的设置中使用企业权限，请在此字段中添加相应的资产。 请参阅[Adobe Target文档](https://experienceleague.adobe.com/zh-hans/docs/target/using/administer/manage-users/enterprise/properties-overview#administer){target="_blank"}以了解有关Target企业权限的更多信息。
+如果您在Adobe Target的设置中使用企业权限，请在此字段中添加相应的资产。 请参阅[Adobe Target文档](https://experienceleague.adobe.com/en/docs/target/using/administer/manage-users/enterprise/properties-overview#administer){target="_blank"}以了解有关Target企业权限的更多信息。
 
 ![插入由Adobe Target对话框提供的包含默认图像、目标位置、登录页和决策参数的图像](assets/target_13.png)
 
@@ -147,13 +154,13 @@ Adobe Target可以使用以下类型的数据：
 
    打开“创建活动”菜单并突出显示“体验定位”时，![Adobe Target“活动”选项卡](assets/target_10.png)
 
-1. 选择&#x200B;**[!UICONTROL Form]**&#x200B;作为&#x200B;**[!UICONTROL Experience Composer]**。
+1. Select **[!UICONTROL Form]**&#x200B;作为&#x200B;**[!UICONTROL Experience Composer]**。
 
 1. 通过单击&#x200B;**[!UICONTROL Change audience]**&#x200B;按钮选择受众。
 
    ![在“所有访客”受众菜单中选择了“更改受众”的新活动体验步骤](assets/target_10_2.png)
 
-1. 选择在上一步中创建的受众。
+1. Select受众是在上述步骤中创建的受众。
 
    ![“选择受众”对话框列出包含所有访客和其他受众的受众库](assets/target_10_3.png)
 
@@ -161,7 +168,7 @@ Adobe Target可以使用以下类型的数据：
 
 然后，为每个受众添加内容：
 
-1. 选择在Adobe Campaign中插入动态选件时选择的位置名称。
+1. Select是您在Adobe Campaign中插入动态选件时选择的位置名称。
 
    在Select位置列表![&#128279;](assets/target_15.png)中选择了v_rawbox位置的体验定位活动
 
@@ -169,7 +176,7 @@ Adobe Target可以使用以下类型的数据：
 
    突出显示更改重定向选件的活动的![内容菜单](assets/target_content.png)
 
-1. 选择您之前创建的重定向选件。
+1. Select您之前创建的重定向选件。
 
    ![Select重定向选件对话框，其中包含选定的法国受众选件和“保存”按钮](assets/target_content_2.png)
 

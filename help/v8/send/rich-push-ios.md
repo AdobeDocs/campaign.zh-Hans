@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1338'
+source-wordcount: '1373'
 ht-degree: 4%
 ---
 # 设计 iOS 富推送投放 {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用“默认”、“基本”、“轮播”和“计时器”模板定义iOS富推送内容，以及设置声音、徽章和高级选项，以便进一步自定义推送通知。
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -190,7 +196,7 @@ ht-degree: 4%
 | **[!UICONTROL Clean Badge]** | 启用此选项以刷新标记值。 |
 | **[!UICONTROL Value]** | 设置一个数字，该数字将用于直接在应用程序图标上显示新未读信息的数量。 |
 | **[!UICONTROL Critical alert mode]** | 启用此选项可向您的通知添加声音，即使用户的手机设置为焦点模式或iPhone处于静音状态也是如此。 |
-| **[!UICONTROL Name]** | 当接收到通知时，选择移动终端要播放的声音。 |
+| **[!UICONTROL Name]** | 当接收到通知时，Select由移动终端播放的声音。 |
 | **[!UICONTROL Volume]** | 将音量从0设置为100。 声音必须包含在应用程序中，并在创建服务时定义。 |
 
 ### 高级选项 {#notification-options}

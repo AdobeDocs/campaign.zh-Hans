@@ -26,14 +26,18 @@ feature_v2:
 subfeature_v2:
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '193'
-ht-degree: 3%
+source-wordcount: '228'
+ht-degree: 2%
 ---
 # 扩展示例{#extension-example}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用新属性扩展nms:interaction架构，在资格标准中使用它们，并在SOAP调用中引用它们，以便您可以扩充优惠的资格标准。
+
+>[!ENDSHADEBOX]
 
 对于入站联系人（呼叫中心或网站），可使用一组资格规则向给定联系人建议最相关的选件。 要扩充优惠的资格标准，请扩展&#x200B;**nms:interaction**&#x200B;架构。
 

@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Security
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '869'
+source-wordcount: '899'
 ht-degree: 6%
 ---
 # 报告最佳实践{#best-practices-reporting}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何分析您的报告需求，然后优化数据量、查询和性能，以便您可以改进报告的创建、使用和持久性。
+
+>[!ENDSHADEBOX]
 
 ## 分析您的需求{#analyzing-needs}
 

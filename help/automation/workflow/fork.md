@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '376'
+source-wordcount: '411'
 ht-degree: 2%
 ---
 # 分叉{#fork}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何配置分支活动、使用AND-join连接其叫客过渡以及对查询结果进行分段，以便您可以在同一工作流中独立运行多个活动。
+
+>[!ENDSHADEBOX]
 
 您可以使用&#x200B;**[!UICONTROL Fork]**&#x200B;活动创建多个叫客过渡，并在同一工作流中独立运行多个活动。
 

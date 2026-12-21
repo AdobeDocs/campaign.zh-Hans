@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1036'
-ht-degree: 2%
+source-wordcount: '1074'
+ht-degree: 1%
 ---
 # 发送生日电子邮件{#sending-a-birthday-email}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何识别其生日为当前日期的收件人（包括2月29日出生的收件人）并创建定期投放，以便在收件人的生日当天向其发送电子邮件。
+
+>[!ENDSHADEBOX]
 
 此用例介绍了如何计划在收件人生日当天向其列表发送定期电子邮件。
 

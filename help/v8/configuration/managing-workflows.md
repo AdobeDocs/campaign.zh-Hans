@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 11%
+source-wordcount: '173'
+ht-degree: 8%
 ---
 # 管理工作流{#managing-workflows}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何基于自定义收件人表创建工作流模板，以便基于模板的新工作流中使用的所有活动都使用您的自定义表，而无需任何其他手动配置。
+
+>[!ENDSHADEBOX]
 
 默认情况下，您的新工作流基于已预配置的工作流模板以及基于收件人表(nms:recipient)。 为了使它们自动基于&#x200B;**Nms_DefaultRcpSchema**&#x200B;选项中引用的自定义收件人表（请参阅[配置接口](configuring-the-interface.md)部分），您必须创建新的工作流模板。
 

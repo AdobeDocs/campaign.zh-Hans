@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '568'
 ht-degree: 1%
 ---
 # 自定义表情符号列表 {#customize-emoticons}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何向表情符号列表枚举添加新表情符号，并选择其显示顺序，以便在投放的“插入表情符号”窗口中提供其他表情符号。
+
+>[!ENDSHADEBOX]
 
 弹出式窗口中显示的表情符号列表由枚举规则，允许您在列表中显示值，以限制用户对给定字段的选择。
 表情符号列表顺序可以自定义，您也可以向列表添加其他表情符号。

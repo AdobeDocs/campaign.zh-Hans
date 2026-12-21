@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '128'
-ht-degree: 3%
+source-wordcount: '165'
+ht-degree: 2%
 ---
 # 活动工作流 {#campaign-workflows}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从营销策划的“定位和工作流”选项卡创建工作流，并在“营销策划工作流”节点中找到它们，以便您可以为所有可用渠道创建和配置投放。
+
+>[!ENDSHADEBOX]
 
 对于每个营销活动，您可以创建要从&#x200B;**[!UICONTROL Targeting and workflows]**&#x200B;选项卡执行的工作流。 这些工作流特定于营销活动。
 

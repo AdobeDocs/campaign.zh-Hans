@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '849'
+source-wordcount: '891'
 ht-degree: 2%
 ---
 # 数据复制 {#wf-data-replication}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解复制模式、策略和技术工作流如何工作以使Campaign本地数据库和云数据库在企业版(FFDA)部署中保持同步，如何在工作流中强制数据复制，以及复制队列如何缓解性能问题。
+
+>[!ENDSHADEBOX]
 
 ## 原则
 

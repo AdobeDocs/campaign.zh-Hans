@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '440'
-ht-degree: 8%
+source-wordcount: '482'
+ht-degree: 7%
 ---
 # 交集{#intersection}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何配置交叉点活动、生成剩余群体的补码以及从多个查询的结果中创建一个列表，以便您可以提取所有集客活动结果共有的群体。
+
+>[!ENDSHADEBOX]
 
 **交叉点**&#x200B;类型的活动从接收目标的交叉点创建目标。
 

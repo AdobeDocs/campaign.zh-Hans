@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3138'
+source-wordcount: '3171'
 ht-degree: 0%
 ---
 # 向 Web 窗体添加字段{#adding-fields-to-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何向Web窗体添加输入字段、下拉列表、复选框、单选按钮、网格和字幕，以便用户可以输入信息和选择选项。
+
+>[!ENDSHADEBOX]
 
 在Web窗体中，字段使用户能够输入信息并选择选项。 Web窗体可以提供输入字段、选择字段、静态和高级内容（字幕、订阅等）。
 

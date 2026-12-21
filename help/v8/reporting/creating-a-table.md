@@ -36,14 +36,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2514'
+source-wordcount: '2556'
 ht-degree: 1%
 ---
 # 创建表{#creating-a-table}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何创建包含组表的列表、添加行和列、定义单元格内容和格式，以及创建划分表或透视表，以便您可以对表中的数据进行分组并生成相关统计信息。
+
+>[!ENDSHADEBOX]
 
 可以向报表中添加表以显示数据。 这可以是基于多维数据集测量创建的透视表、具有组的列表或包含值划分的表。
 

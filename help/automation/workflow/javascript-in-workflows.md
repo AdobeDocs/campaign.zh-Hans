@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 3ee068c0bb8fd8516218711ed2e0efa1cb12c643
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1779'
+source-wordcount: '1817'
 ht-degree: 7%
 ---
 # 工作流中的 JavaScript 代码示例{#javascript-in-workflows}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何写入数据库、查询数据库以及触发包含JavaScript代码和E4X扩展的工作流，以便可以在同一脚本中组合JavaScript调用和XML基元。
+
+>[!ENDSHADEBOX]
 
 以下示例说明如何在工作流中使用JavaScript代码：
 

@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1305'
+source-wordcount: '1345'
 ht-degree: 2%
 ---
 # 工作流热图 {#workflow-heatmap}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何以Campaign管理员的身份自定义和解释Workflow HeatMap，以便您可以监控实例上的负载、相应地规划工作流并查找可能会降低活动速度的最长工作流。
+
+>[!ENDSHADEBOX]
 
 Campaign Workflow HeatMap以颜色编码的图形形式表示当前运行的所有工作流。 它仅适用于&#x200B;**Campaign管理员**。
 

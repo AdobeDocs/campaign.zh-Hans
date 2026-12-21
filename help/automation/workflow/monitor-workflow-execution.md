@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2288'
+source-wordcount: '2314'
 ht-degree: 2%
 ---
 # 监测工作流执行 {#monitoring-workflow-execution}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何显示进度、读取日志、处理错误、防止同时执行和删除过时的数据，以避免数据库呈指数增长。
+
+>[!ENDSHADEBOX]
 
 本节介绍如何监测工作流的执行情况。
 

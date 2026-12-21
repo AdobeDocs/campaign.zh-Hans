@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '709'
+source-wordcount: '749'
 ht-degree: 0%
 ---
 # 文件传输{#file-transfer}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过文件传输活动下载、上传、测试文件是否存在以及列出文件，以便您可以使用Azure Blob Storage、S3、FTP或SFTP在服务器上接收或发送文件。
+
+>[!ENDSHADEBOX]
 
 **文件传输**&#x200B;活动允许您接收或发送文件、测试文件是否存在或列出服务器上的文件。 使用的协议为Azure Blob Storage、Amazon Simple Storage Service (S3)、FTP或SFTP。
 通过S3、Azure Blob Storage或SFTP连接，您还可以将区段数据导入Adobe实时客户数据平台的Adobe Campaign。 有关详细信息，请参阅此[文档](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=zh-Hans){target="_blank"}。

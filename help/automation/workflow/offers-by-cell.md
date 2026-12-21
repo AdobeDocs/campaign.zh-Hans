@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '173'
-ht-degree: 6%
+source-wordcount: '211'
+ht-degree: 5%
 ---
 # 单元格产品建议{#offers-by-cell}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何选择选件空间、使用筛选和限制规则定义子集以及选择交互中每个子集的选件，以便您可以指定呈现给每个区段的选件。
+
+>[!ENDSHADEBOX]
 
 利用&#x200B;**[!UICONTROL Offers by cell]**&#x200B;活动，可将集客群体（例如从查询）分发到多个区段中，并指定要为每个区段呈现的选件。
 

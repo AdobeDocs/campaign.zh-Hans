@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '982'
+source-wordcount: '1018'
 ht-degree: 0%
 ---
 # 使用Campaign和Adobe Experience Manager {#ac-aem}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何连接Adobe Experience Manager as a Cloud Service、导入电子邮件内容和导入资源，以便直接在Adobe Experience Manager中管理电子邮件投放的内容。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign与Adobe Experience Manager之间的集成允许您直接在Adobe Experience Manager中管理电子邮件投放的内容以及表单。
 
@@ -57,7 +63,7 @@ Adobe Campaign与Adobe Experience Manager之间的集成允许您直接在Adobe 
 
 >[!NOTE]
 >
->作为托管云服务用户，[联系Adobe](../start/campaign-faq-comprehensive.md#support)以将Adobe Experience Manager与Campaign集成。
+>作为Managed Cloud Services用户，[联系Adobe](../start/campaign-faq-comprehensive.md#support)以将Adobe Experience Manager与Campaign集成。
 
 ## 从Adobe Experience Manager导入内容 {#integrating-with-aem}
 

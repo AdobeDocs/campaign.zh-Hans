@@ -34,14 +34,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
+source-wordcount: '905'
 ht-degree: 1%
 ---
 # 用例：创建电子邮件投放{#use-case-creating-an-email-delivery}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用数字内容编辑器设计电子邮件投放，方法是选择内容，设计邮件，并添加镜像页面链接，以便收件人可以在Web浏览器中查看投放内容。
+
+>[!ENDSHADEBOX]
 
 在此使用案例中，您将了解使用Adobe Campaign数字内容编辑器(DCE)设计电子邮件投放的步骤。
 
@@ -66,7 +70,7 @@ ht-degree: 1%
 
 ## 第2步 — 选择模板 {#step-2---selecting-a-template}
 
-选择投放模板，然后命名您的投放。 此名称仅对Adobe Campaign控制台的用户可见，收件人不可见；但是，此标题将显示在投放列表中。 单击 **[!UICONTROL Continue]**。
+Select投放模板，然后命名您的投放。 此名称仅对Adobe Campaign控制台的用户可见，收件人不可见；但是，此标题将显示在投放列表中。 单击 **[!UICONTROL Continue]**。
 
 ![电子邮件投放模板、“标签”字段和“继续”按钮的投放创建对话框。](assets/dce_delivery_model.png)
 
@@ -74,7 +78,7 @@ ht-degree: 1%
 
 数字内容编辑器附带各种现成的模板，这些模板具有不同的结构（列、文本区域等）。
 
-选择要使用的内容模板，然后单击&#x200B;**[!UICONTROL Start with the selected content]**&#x200B;按钮以在创建的投放中显示模板。
+Select要使用的内容模板，然后单击&#x200B;**[!UICONTROL Start with the selected content]**&#x200B;按钮以在创建的投放中显示模板。
 
 ![投放内容步骤列出了内容模板，其名称为“从选定内容开始”按钮。](assets/dce_select_model.png)
 
@@ -92,7 +96,7 @@ ht-degree: 1%
 
 * 显示收件人的名字和第二个名字
 
-  要将收件人的名字和第二个名字插入到投放的文本字段中，请单击您选择的文本字段，然后将光标放在要显示它们的位置。 单击弹出式工具栏中的第一个图标，然后单击&#x200B;**[!UICONTROL Personalization block]**。 选择&#x200B;**[!UICONTROL Greetings]**，然后单击&#x200B;**[!UICONTROL OK]**。
+  要将收件人的名字和第二个名字插入到投放的文本字段中，请单击您选择的文本字段，然后将光标放在要显示它们的位置。 单击弹出式工具栏中的第一个图标，然后单击&#x200B;**[!UICONTROL Personalization block]**。 Select **[!UICONTROL Greetings]**，然后单击&#x200B;**[!UICONTROL OK]**。
 
   ![插入一个元素对话框，其中选定了Greetings个性化块，该块从工具栏菜单打开。](assets/dce_personalizationblock_greetings.png)
 
@@ -132,7 +136,7 @@ ht-degree: 1%
 
   数字内容编辑器允许您从Adobe Campaign控制台集成指向Web应用程序的链接，如登陆页或表单页。 有关详细信息，请参阅[链接到Web应用程序](editing-content.md#link-to-a-web-application)。
 
-  为指向Web应用程序的链接选择一个文本字段，然后单击第一个图标。 选择&#x200B;**[!UICONTROL Link to a Web application]**，然后单击&#x200B;**Web应用程序**&#x200B;字段末尾的图标以选择所需的应用程序。
+  Select中有一个文本字段，用于指向Web应用程序的链接，然后单击第一个图标。 选择&#x200B;**[!UICONTROL Link to a Web application]**，然后单击&#x200B;**Web应用程序**&#x200B;字段末尾的图标以选择所需的应用程序。
 
   ![插入链接对话框，其中包含“标签”和Web应用程序字段以及“确定”按钮。](assets/dce_webapp.png)
 

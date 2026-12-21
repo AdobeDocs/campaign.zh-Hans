@@ -19,12 +19,18 @@ subfeature_v2:
     internal-label: Workflows
   - id: ff84ab2f-a7c2-4ced-a3c8-5113f4348d99
     internal-label: Targeting Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 2%
+source-wordcount: '374'
+ht-degree: 1%
 ---
 # 并集{#union}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将多个查询的结果与联合活动相结合，选择仅键协调方法，并限制最终群体的大小，以便您可以将结果分组到单个目标中。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Union]**&#x200B;将多个集客活动的结果分组到一个目标中。 创建目标时收到所有结果：因此，必须完成所有先前的活动才能执行合并。
 

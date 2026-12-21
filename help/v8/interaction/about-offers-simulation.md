@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '367'
+source-wordcount: '400'
 ht-degree: 2%
 ---
 # 关于产品建议模拟{#about-offers-simulation}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用执行设置、范围和报表轴创建模拟，以便测试和优化优惠建议，而无需过度或过少请求目标。
+
+>[!ENDSHADEBOX]
 
 使用&#x200B;**Simulation**&#x200B;模块，您可以在向收件人发送建议之前测试属于某个类别或某个环境的选件分布。
 

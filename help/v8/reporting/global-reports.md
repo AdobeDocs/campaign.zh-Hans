@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1984'
+source-wordcount: '2020'
 ht-degree: 7%
 ---
 # 全局报告 {#global-reports}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从“报告”选项卡中打开全局报告，读取诸如投放吞吐量和用户活动等报告，并使用订阅跟踪，以便监视投放活动和订阅。
+
+>[!ENDSHADEBOX]
 
 这些报告涉及整个数据库中的数据活动。 要查看报告仪表板，请转到&#x200B;**[!UICONTROL Reports]**&#x200B;选项卡。
 

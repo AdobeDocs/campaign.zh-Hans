@@ -26,12 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1044'
+source-wordcount: '1082'
 ht-degree: 1%
 ---
 # 创建登陆页面{#creating-a-landing-page}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在Adobe Campaign控制台中创建登陆页Web应用程序、加载HTML模板、将表单字段链接到数据库字段和发布内容，以便您可以保存提供的信息。
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
@@ -129,7 +135,7 @@ ht-degree: 1%
 1. 打开&#x200B;**[!UICONTROL Collection]**&#x200B;页面。
 1. 单击背景。
 1. 单击右侧的&#x200B;**背景颜色**。
-1. 选择新的背景颜色。
+1. Select一种新的背景颜色。
 1. 单击&#x200B;**确定**&#x200B;确认更改。
 
    ![带有拾色器对话框的页面编辑器更改所选超文本链接按钮的背景颜色](assets/dce_uc1_changecolor.png)
@@ -142,9 +148,9 @@ ht-degree: 1%
 
 为了保存提供的信息，我们将链接页面中的字段和数据库中的字段。
 
-1. 选择表单字段。
+1. Select表单字段。
 1. 编辑编辑器右侧的&#x200B;**[!UICONTROL Field]**&#x200B;部分。
-1. 选择要链接到所选字段的数据库字段。
+1. Select要链接到选定字段的数据库字段。
 
    ![选择名字的收件人对话框字段，以将输入区域映射到数据库字段](assets/dce_uc1_mapping.png)
 
@@ -158,9 +164,9 @@ ht-degree: 1%
 
 此步骤是必需的，因为它将允许Web应用程序确定后续步骤的顺序：将收集的数据保存在数据库中，然后显示下一页（**感谢**&#x200B;页）。
 
-1. 选择&#x200B;**[!UICONTROL Collection]**&#x200B;页面的&#x200B;**[!UICONTROL Send it!]**&#x200B;按钮。
+1. Select **[!UICONTROL Collection]**&#x200B;页面的&#x200B;**[!UICONTROL Send it!]**&#x200B;按钮。
 1. 单击&#x200B;**[!UICONTROL Action]**&#x200B;下拉菜单。
-1. 选择&#x200B;**[!UICONTROL Next page]**&#x200B;操作。
+1. Select **[!UICONTROL Next page]**&#x200B;操作。
 
    ![打开“操作”下拉菜单并选择下一页的超文本链接设置](assets/dce_uc1_actionbouton.png)
 
@@ -170,8 +176,8 @@ ht-degree: 1%
 
 1. 打开&#x200B;**[!UICONTROL Thank you]**&#x200B;页面。
 1. 将光标放在要插入收件人名字的文本区域中。
-1. 在工具栏的&#x200B;**[!UICONTROL Insert]**&#x200B;菜单中选择&#x200B;**[!UICONTROL Personalization field]**。
-1. 选择名字。
+1. 工具栏的&#x200B;**[!UICONTROL Insert]**&#x200B;菜单中的Select **[!UICONTROL Personalization field]**。
+1. Select的名字。
 
    ![在“插入元素”对话框中选择了Personalization字段和名字字段的情况下插入菜单](assets/dce_uc1_persochamp.png)
 

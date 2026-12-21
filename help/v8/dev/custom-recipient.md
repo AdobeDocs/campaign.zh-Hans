@@ -36,12 +36,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e83cfc5cfc81035f9cd8f72eeb894318d6547b8b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '650'
-ht-degree: 3%
+source-wordcount: '686'
+ht-degree: 2%
 ---
 # 使用自定义收件人表格{#gs-ac-custom-recipient}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解何时使用自定义收件人表，以便避免向Campaign数据库发送任何更新流、如何配置实例，以及应用哪些建议和限制。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign附带内置配置文件表： **nmsRecipient**。 此表有许多可以轻松扩展的预定义字段和表。 在[内置配置文件表](datamodel.md#ootb-profiles)中了解有关此表的详细信息。
 

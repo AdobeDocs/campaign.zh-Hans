@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '271'
-ht-degree: 2%
+source-wordcount: '301'
+ht-degree: 1%
 ---
 # 模拟范围{#simulation-scope}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何在“范围”选项卡中设置强制设置，并在“计算”选项卡中添加报告轴，以便增强模拟分析。
+
+>[!ENDSHADEBOX]
 
 ## 范围的定义 {#definition-of-the-scope}
 

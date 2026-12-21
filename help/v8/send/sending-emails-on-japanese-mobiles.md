@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '849'
+source-wordcount: '886'
 ht-degree: 1%
 ---
 # 使用日本手机发送电子邮件 {#sending-emails-on-japanese-mobiles}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何选择日语移动电子邮件格式、遵循大小和图像限制，以及使用装饰邮件诊断、分类规则和校样进行测试，以便您可以正确投放收件人收到的邮件。
+
+>[!ENDSHADEBOX]
 
 ## 日本手机版的电子邮件格式 {#email-formats-for-japanese-mobiles}
 

@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2496'
+source-wordcount: '2529'
 ht-degree: 1%
 ---
 # 定义电子邮件的内容 {#defining-the-email-content}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何定义发件人、主题和邮件内容，插入表情符号和图像，添加个性化条形码，然后在“预览”选项卡中检查内容以避免错误。
+
+>[!ENDSHADEBOX]
 
 ## 发件人 {#sender}
 

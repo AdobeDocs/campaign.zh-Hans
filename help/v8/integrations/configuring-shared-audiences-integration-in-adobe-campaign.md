@@ -39,13 +39,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 5%
+source-wordcount: '644'
+ht-degree: 4%
 ---
 # 在Adobe Campaign中配置共享受众集成{#configuring-shared-audiences-integration-in-adobe-campaign}
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何配置外部帐户、数据源、Campaign跟踪服务器和访客ID服务，以便您可以使用集成导入和导出受众或区段。
+
+>[!ENDSHADEBOX]
 
 在提交此请求后，Adobe将继续为您配置集成，并联系您以提供完成配置所需的详细信息和信息：
 

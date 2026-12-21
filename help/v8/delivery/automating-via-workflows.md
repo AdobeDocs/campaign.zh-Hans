@@ -37,12 +37,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '841'
+source-wordcount: '881'
 ht-degree: 0%
 ---
 # 使用工作流实现自动化{#automating-via-workflows}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何自动创建和投放内容、创建内容以供以后发布，以及使用工作流创建投放及其内容，以便在目标查询和内容更新完成后开始投放。
+
+>[!ENDSHADEBOX]
 
 可以使用工作流自动创建、编辑和发布内容管理内容。
 

@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '110'
-ht-degree: 5%
+source-wordcount: '144'
+ht-degree: 4%
 ---
 # AB测试：定义最终投放 {#step-6--defining-the-final-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何将JavaScript代码活动连接到剩余的投放活动并使用它完成工作流，以便您可以批准准备的投放并开始发送。
+
+>[!ENDSHADEBOX]
 
 创建脚本以选择A/B测试入选者后，您可以定义最终投放的参数。
 

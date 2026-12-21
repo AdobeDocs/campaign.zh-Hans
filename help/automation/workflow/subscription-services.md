@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Targeting Activity
   - id: 2454f09c-f028-5647-8fef-1e986ec2d4e5
     internal-label: Subscription Services Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '430'
+source-wordcount: '468'
 ht-degree: 1%
 ---
 # 订阅服务{#subscription-services}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何配置订阅服务活动，选择“订阅”或“退订”操作，并发送确认消息，以便通知收件人他们订阅了服务或退订了服务。
+
+>[!ENDSHADEBOX]
 
 **订阅服务**&#x200B;类型活动允许您为过渡中指定的群体创建或删除对信息服务的订阅。
 

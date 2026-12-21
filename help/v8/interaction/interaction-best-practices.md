@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1269'
+source-wordcount: '1302'
 ht-degree: 0%
 ---
 # 互动最佳实践 {#interaction-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何遵循资格规则和建议表的最佳实践，以及如何在电子邮件中设置优惠空间，以避免任何问题并提高性能。
+
+>[!ENDSHADEBOX]
 
 ## 一般建议 {#general-recommendations}
 

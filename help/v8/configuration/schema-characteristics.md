@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '424'
 ht-degree: 1%
 ---
 # 架构特性{#schema-characteristics}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何设置视图属性并强制使用表和列的SQL名称，然后声明索引字段，以便在从客户端控制台对列表记录进行排序时获得更好的性能。
+
+>[!ENDSHADEBOX]
 
 引用现有表的方案的特性如下：
 

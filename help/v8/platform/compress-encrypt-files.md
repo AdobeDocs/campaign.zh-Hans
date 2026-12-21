@@ -37,13 +37,19 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1240'
+source-wordcount: '1281'
 ht-degree: 7%
 ---
 
 # 压缩和加密文件 {#compress-and-encrypt-files}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何在导出之前压缩或加密文件，在导入之前解压缩或解密文件，以便您可以将数据导出到加密文件中的SFTP服务器，并导入在外部系统中加密的数据。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign允许您导出压缩或加密文件，并导入压缩或加密文件。 导出文件时对文件应用后处理，或者在加载文件之前进行预处理。
 

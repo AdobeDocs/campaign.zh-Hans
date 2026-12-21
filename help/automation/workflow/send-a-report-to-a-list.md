@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '796'
+source-wordcount: '834'
 ht-degree: 2%
 ---
 # 向列表发送报告{#send-a-report-to-a-list}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建收件人列表、投放模板和工作流，以便您每月能够生成PDF格式的跟踪指标报告，并将其发送给收件人列表。
+
+>[!ENDSHADEBOX]
 
 此用例详细说明了如何以PDF格式生成每月现成的&#x200B;**[!UICONTROL Tracking indicators]**&#x200B;报告，以及如何将其发送给收件人列表。
 

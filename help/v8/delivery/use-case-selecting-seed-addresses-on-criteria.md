@@ -30,13 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
+source-wordcount: '901'
 ht-degree: 3%
 ---
 # 用例：根据条件选择种子地址{#use-case-selecting-seed-addresses-on-criteria}
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何扩展种子地址数据架构、更新输入表单和定义动态条件以根据条件选择种子地址，并节省配置和更新地址的时间。
+
+>[!ENDSHADEBOX]
 
 在投放或营销策划的框架内，**[!UICONTROL Edit the dynamic condition...]**&#x200B;链接允许您根据特定的选择条件选择种子地址。
 

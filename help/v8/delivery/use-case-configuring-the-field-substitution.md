@@ -30,14 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '469'
+source-wordcount: '498'
 ht-degree: 7%
 ---
 # 用例：配置字段替换{#use-case-configuring-the-field-substitution}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何通过编辑种子地址的数据架构并设置个性化来为其配置随机字段替换，以在创建投放时节省时间。
+
+>[!ENDSHADEBOX]
 
 通过随机字段替换，您可以将收件人列表中的值归因于用户在投放中使用此值时为空的种子地址（例如：名称、城市等）。
 

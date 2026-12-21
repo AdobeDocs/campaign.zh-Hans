@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: c116d86a-d3e2-47e3-a641-e2d7c8cc575c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/TKvl7xT7fg-r5vU8jW8sg0L-Xy-mC-JEvC2WeM4hmz4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1015'
+source-wordcount: '1050'
 ht-degree: 2%
 ---
 # 创建产品建议空间{#creating-offer-spaces}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建优惠空间、配置有关创建和接受的优惠状态，以及预览每个空间的优惠，以便优惠报表显示您要显示的信息。
+
+>[!ENDSHADEBOX]
 
 优惠目录的内容在优惠空间中配置。 默认情况下，内容可以包含以下字段： **[!UICONTROL Title]**、**[!UICONTROL Destination URL]**、**[!UICONTROL Image URL]**、**[!UICONTROL HTML content]**&#x200B;和&#x200B;**[!UICONTROL Text content]**。 字段序列在选件空间中配置。
 
@@ -45,7 +52,7 @@ HTML渲染通过渲染函数创建。 渲染函数中定义的字段序列必须
 
    ![突出显示了“新建”按钮且选择了电子邮件选件空间的选件空间列表](assets/offer_space_create_001.png)
 
-1. 选择要使用的渠道并更改优惠空间的标签。
+1. Select要使用的渠道并更改优惠空间的标签。
 
    ![将标签设置为“电子邮件/客户端”并将渠道设置为“电子邮件”的“优惠空间属性”选项卡](assets/offer_space_create_002.png)
 
@@ -114,7 +121,7 @@ HTML渲染通过渲染函数创建。 渲染函数中定义的字段序列必须
 为此请执行以下操作步骤：
 
 1. 转到所需空间的&#x200B;**[!UICONTROL Storage]**&#x200B;选项卡。
-1. 选择建议在创建时应用于建议的状态。
+1. Select创建建议时应用于该建议的状态。
 
    ![存储选项卡，其建议状态列表已打开且呈现的状态为已选择](assets/offer_update_status_001.png)
 
@@ -125,7 +132,7 @@ HTML渲染通过渲染函数创建。 渲染函数中定义的字段序列必须
 为此请执行以下操作步骤：
 
 1. 转到所需空间的&#x200B;**[!UICONTROL Storage]**&#x200B;选项卡。
-1. 选择建议被接受时您希望应用于该建议的状态。
+1. Select接受建议时您想要应用于建议的状态。
 
    ![存储选项卡，其接受状态列表处于打开状态，且接受状态处于选中状态](assets/offer_update_status_002.png)
 

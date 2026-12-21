@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
+source-wordcount: '721'
 ht-degree: 2%
 ---
 # 使用聚合{#using-aggregates}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用聚合计算最后已知创建日期，将其链接到每个收件人，并使用拆分活动进行筛选，以便您可以自动识别添加到数据库中的最后一位收件人。
+
+>[!ENDSHADEBOX]
 
 此用例详细说明了如何自动识别添加到数据库中的最后一个收件人。
 

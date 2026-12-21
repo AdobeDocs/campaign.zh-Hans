@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
+source-wordcount: '720'
 ht-degree: 2%
 ---
 # 密钥管理和唯一性 {#key-management}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何使用Unicity警报工作流、读取Audit Unicity表并应用投放、更新数据和查询护栏，以降低在企业(FFDA)部署中插入重复密钥的风险。
+
+>[!ENDSHADEBOX]
 
 在[Enterprise (FFDA)部署](enterprise-deployment.md)的上下文中，主键是一个通用唯一标识符(UUID)，它是一个字符串。 要创建此UUID，架构的主元素必须包含设置为&#x200B;**true**&#x200B;的&#x200B;**autouuid**&#x200B;和&#x200B;**autopk**&#x200B;属性。
 

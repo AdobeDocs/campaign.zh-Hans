@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '983'
+source-wordcount: '1018'
 ht-degree: 1%
 ---
 # 创建新报告{#creating-a-new-report}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何从模板创建报告、为包含活动的图表建模以及创建页面，以便您可以插入表、图表、输入字段并设置页面显示的条件。
+
+>[!ENDSHADEBOX]
 
 要创建报告，请应用以下步骤：
 

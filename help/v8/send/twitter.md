@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '895'
+source-wordcount: '937'
 ht-degree: 2%
 ---
 # 使用Adobe Campaign在X (Twitter)上发布消息 {#post-tw-messages}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建和发布X帖子、检查它和校样、向关注者发送直接消息以及访问跟踪数据，以便在发布之前在专用X测试页面上获得准确的呈现。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign附带&#x200B;**社交营销**&#x200B;模块，可让您通过X（以前称为Twitter）与客户和潜在客户进行交互。
 

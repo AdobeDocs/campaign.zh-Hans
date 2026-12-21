@@ -35,12 +35,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '606'
 ht-degree: 4%
 ---
 # 投放状态 {#delivery-statuses}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何读取投放状态，并找出投放仍然处于“待处理”状态的原因，以便您可以监测发送是否成功。
+
+>[!ENDSHADEBOX]
 
 发送投放后，投放仪表板会显示一个状态，允许您监测发送是否成功。 可能的状态详见下节。
 
@@ -122,7 +128,7 @@ ht-degree: 4%
 
   在&#x200B;**[!UICONTROL NmsOperation_LimitConcurrency]**&#x200B;选项中定义了同时营销活动的限制。 默认值为 10。
 
-  作为托管Cloud Services用户，您可以根据需要使用Adobe调整此限制。 请参阅[Campaign Classic v7文档](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=zh-Hans){target="_blank"}以了解有关选项的更多信息。
+  作为Managed Cloud Services用户，您可以根据需要使用Adobe调整此限制。 请参阅[Campaign Classic v7文档](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=zh-Hans){target="_blank"}以了解有关选项的更多信息。
 
 * **资源可用性问题**
 
@@ -130,7 +136,7 @@ ht-degree: 4%
 
 >[!NOTE]
 >
->作为Campaign v8托管云服务用户，MTA基础架构由Adobe进行监视和管理。 如果您遇到与待处理投放有关的持续问题，请联系Adobe客户关怀团队。
+>作为Campaign v8 Managed Cloud Services用户，MTA基础架构由Adobe进行监控和管理。 如果您遇到与待处理投放有关的持续问题，请联系Adobe客户关怀团队。
 
 **相关主题：**
 

@@ -23,12 +23,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1651'
+source-wordcount: '1694'
 ht-degree: 2%
 ---
 # 已修订推送通知配置 {#push-notifications-config}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建应用程序表面、在Adobe Campaign中配置应用程序设置以及在数据收集中配置移动属性，以便使用Campaign v8.5服务发送推送通知并期望获得更高的规模和可靠性。
+
+>[!ENDSHADEBOX]
 
 Campaign v8.5引入了我们最新的推送通知服务，该服务由基于现代尖端技术构建的强大框架提供支持。 此服务旨在解锁更高级别的可扩展性，确保您的通知能够以无缝效率接触到更多受众。 通过我们增强的基础架构和优化的流程，您可以期待更高的扩展性和可靠性，使您能够以前所未有的方式吸引移动应用程序用户并与之建立联系。
 

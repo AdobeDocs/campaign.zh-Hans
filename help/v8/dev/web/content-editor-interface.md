@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Landing pages
   - id: c8da4fdd-eb94-4751-a43c-f82733fb2d6e
     internal-label: Email design
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '661'
-ht-degree: 3%
+source-wordcount: '691'
+ht-degree: 2%
 ---
 # 内容编辑器界面{#content-editor-interface}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用编辑窗口、全局选项、块选项和内容工具栏，以便查看、修改和检查内容的状态。
+
+>[!ENDSHADEBOX]
 
 ## 编辑窗口 {#editing-window}
 

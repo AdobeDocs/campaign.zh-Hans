@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '627'
+source-wordcount: '664'
 ht-degree: 0%
 ---
 # Personalization数据源{#personalization-data}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用Campaign数据库、外部文件和FDA源中的个性化数据，并优化个性化，以便在处理大量数据时提高投放分析性能。
+
+>[!ENDSHADEBOX]
 
 Personalization数据可从各种类型的源中检索：Campaign数据库数据源、外部文件数据源或外部数据库数据源。
 

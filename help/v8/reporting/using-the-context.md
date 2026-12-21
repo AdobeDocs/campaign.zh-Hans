@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '549'
 ht-degree: 1%
 ---
 # 在报表中使用上下文{#using-the-context}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何直接筛选表和图表中的数据并使用报表上下文中的数据，以便您能够选择要在报表中显示的数据，而无需预先使用其他查询。
+
+>[!ENDSHADEBOX]
 
 当您想要以&#x200B;**[!UICONTROL tables]**&#x200B;或&#x200B;**[!UICONTROL charts]**&#x200B;的形式表示数据时，可以从两个来源获取数据：新查询（请参阅[定义数据的直接筛选器](#defining-a-direct-filter-on-data)）或报表上下文（请参阅[使用上下文数据](#using-context-data)）。
 

@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '177'
-ht-degree: 2%
+source-wordcount: '214'
+ht-degree: 1%
 ---
 # 自定义资源 {#custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过profileAndServicesExt端点访问自定义资源（如purchase或链接到配置文件表的product表），以便您可以使用返回的资源URL执行API任务。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign附带预定义数据模型，其中数据通过不同资源进行定义。 您可以通过扩展资源以添加自己的自定义字段或自定义表（如采购表或产品表）来扩充提供的数据模型。
 

@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '294'
+source-wordcount: '326'
 ht-degree: 4%
 ---
 # 使用增量查询每季度更新列表 {#quarterly-list-update}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何设置增量查询的历史记录、计划其定期执行以及更新列表，以便您能够空出收件人的资格频率。
+
+>[!ENDSHADEBOX]
 
 在以下示例中，[增量查询](incremental-query.md)用于自动更新收件人列表。 这些收件人作为季节性营销活动的一部分进行定位。
 

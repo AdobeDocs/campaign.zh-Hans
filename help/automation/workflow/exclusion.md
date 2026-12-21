@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '404'
+source-wordcount: '441'
 ht-degree: 0%
 ---
 # 差集{#exclusion}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何配置排除活动、选择主收件人集并生成补码，以便在提取一个或多个其他目标后可以从主目标创建目标。
+
+>[!ENDSHADEBOX]
 
 **排除项**&#x200B;类型活动基于从中提取一个或多个其他目标的主目标创建目标。
 

@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1890'
+source-wordcount: '1927'
 ht-degree: 5%
 ---
 # 配置推送通知渠道 {#push-notification-configuration}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何设置权限、设置移动标记属性、在Campaign中配置移动服务以及配置Adobe Campaign扩展，以便使用Adobe Campaign发送推送通知。
+
+>[!ENDSHADEBOX]
 
 要使用Adobe Campaign发送推送通知，您必须首先配置环境和应用程序，如本页所述。 在Adobe Campaign中，发送推送通知的渠道是移动应用程序渠道。
 

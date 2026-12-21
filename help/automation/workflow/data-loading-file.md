@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1287'
-ht-degree: 12%
+source-wordcount: '1325'
+ht-degree: 11%
 ---
 # 数据加载（文件）{#data-loading-file}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何预处理文件、定义文件格式以及从收集的文件更新数据库，以便您可以直接访问外部数据源并在Adobe Campaign中使用它。
+
+>[!ENDSHADEBOX]
 
 ## 使用 {#use}
 

@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '369'
 ht-degree: 1%
 ---
 # 管理工作流权限{#managing-rights}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用工作流运算符组和命名权限的工作流创建、启动和停止工作流，以及设置执行帐户，以便您可以映射授权，而不管启动执行的运算符是什么。
+
+>[!ENDSHADEBOX]
 
 如果不是管理员，Adobe Campaign操作员需要拥有创建、执行或修改工作流的访问权限。
 

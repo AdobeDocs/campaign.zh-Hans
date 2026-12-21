@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '482'
-ht-degree: 50%
+source-wordcount: '525'
+ht-degree: 46%
 ---
 # 链接到镜像页面 {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何向镜像页面添加链接、管理其生成并检查是否为收件人生成该链接，以便当用户在其收件箱中遇到渲染问题或图像损坏时，可以允许他们在线查看您的电子邮件。
+
+>[!ENDSHADEBOX]
 
 ## 关于镜像页面 {#about-mirror-page}
 

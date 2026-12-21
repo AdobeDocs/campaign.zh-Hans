@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '145'
+source-wordcount: '180'
 ht-degree: 0%
 ---
 # 与自定义资源交互 {#interacting-with-custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用customResources端点在REST中公开Campaign自定义资源，以便您可以将自定义实体与外部端点集成，以及如何执行创建、更新或删除。
+
+>[!ENDSHADEBOX]
 
 **/customResources**&#x200B;端点允许您在REST中公开Campaign自定义资源。 基于此API，可在自定义实体和外部端点之间实现集成。
 

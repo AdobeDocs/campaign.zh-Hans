@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 82ae202007873dab2324bfa4b13a6014efd19887
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1314'
 ht-degree: 1%
 ---
 # 使用多维数据集浏览数据{#use-cubes-to-create-reports}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何基于多维数据集创建报表、从报表单元格构建目标群体以及插入透视表，以便您能够识别和选择数据库中的数据。
+
+>[!ENDSHADEBOX]
 
 使用多维数据集创建报告，并识别和选择数据库中的数据。 您可以：
 
@@ -66,7 +72,7 @@ ht-degree: 1%
 
    这些操作详见下文。
 
-### 第2步 — 选择行和列 {#step-2---select-lines-and-columns}
+### 第2步 — Select行和列 {#step-2---select-lines-and-columns}
 
 默认显示显示多维数据集的前两个维（在本例中是年龄和城市）。
 
@@ -74,8 +80,8 @@ ht-degree: 1%
 
 ![添加用于添加维度的新客户端配置文件报表的行轴上的添加按钮](assets/cube-switch.png)
 
-1. 选择要显示在表的行和列中的尺寸。 为此，请拖放可用的维度。
-1. 从列表中选择要添加到表中的维：
+1. Select要在表格的行和列中显示的维度。 为此，请拖放可用的维度。
+1. Select要从列表添加到表中的维度：
    ![将维度添加到列有城市、国家/地区、上次购买日期和购买金额的列对话框中](assets/cube-select-dimension.png)
 
 1. 然后选择此尺寸的参数。
@@ -196,4 +202,4 @@ ht-degree: 1%
 
    在Cube字段中选择了New Client Profile多维数据集的透视表的![数据选项卡](assets/cube-selected-in-report.png)
 
-   这样，您就可以构建要显示的报表。 有关详细信息，请参阅[第2步 — 选择行和列](#step-2---select-lines-and-columns)。
+   这样，您就可以构建要显示的报表。 有关详细信息，请参阅[步骤2 - Select行和列](#step-2---select-lines-and-columns)。

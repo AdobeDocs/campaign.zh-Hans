@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '448'
-ht-degree: 3%
+source-wordcount: '494'
+ht-degree: 2%
 ---
 # 设置 API 访问 {#setting-up-api-access}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何检查您是否拥有数字证书、创建集成和OAuth服务器到服务器凭据，以及收集ORGANIZATION、ACCESS_TOKEN和API_KEY值，以便您能够建立安全的服务到服务Adobe I/O API会话。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Standard API访问可通过以下步骤进行设置。 [Adobe Developer文档](https://developer.adobe.com/developer-console/docs/guides/#!AdobeDocs/adobeio-auth/master/AuthenticationOverview/ServiceAccountIntegration.md)中详细介绍了这些步骤。
 

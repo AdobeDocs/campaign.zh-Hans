@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '345'
+source-wordcount: '383'
 ht-degree: 2%
 ---
 # Campaign API暂存机制
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何创建自定义架构、启用暂存机制以及更新数据库结构，以便通过将摄取API重定向到企业(FFDA)部署中的本地数据库来提高性能。
+
+>[!ENDSHADEBOX]
 
 在[企业(FFDA)部署](enterprise-deployment.md)的上下文中，不建议在性能（延迟和并发）方面引发单一调用。 除非您发送的数据量极低，否则必须使用批处理操作&#x200B;**&#x200B;**。 为了提高性能，引入API将被重定向到本地数据库。
 

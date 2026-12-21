@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1536'
+source-wordcount: '1576'
 ht-degree: 1%
 ---
 # 在Campaign和您的CRM之间同步数据 {#data-synchronization}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用自动索引从您的CRM导入对象，将数据批量导出到您的CRM，以及处理错误，以便您能够更快地执行导出，并在出现错误时安全地启动流程。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign与CRM之间的数据同步由&#x200B;**CRM Connector**&#x200B;工作流活动管理。
 

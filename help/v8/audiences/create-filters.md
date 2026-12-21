@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2392'
+source-wordcount: '2431'
 ht-degree: 1%
 ---
 # 使用过滤器{#create-filters}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用预定义过滤器、快速过滤器和高级过滤器，以便您可以快速访问定义的子集、在特定字段上构建自定义过滤器，以及保存高级过滤器并与其他Campaign用户共享。
+
+>[!ENDSHADEBOX]
 
 数据过滤是将数据集缩小到仅符合特定条件的那些记录的过程。 然后，可将此子集用于目标操作（如更新或受众创建）或分析。
 
@@ -287,7 +293,7 @@ Select用于显示其定义的过滤器。
 
    ![语言等于英语过滤器的收件人列表已添加到列表上方](assets/quick-filter-above-list.png)
 
-1. 选择过滤器选项。
+1. Select过滤器选项。
 1. 如果需要，请使用过滤器右侧的灰色图标将其删除。
 1. 您可以组合过滤器以优化您的过滤器。
 
@@ -300,7 +306,7 @@ Select用于显示其定义的过滤器。
 
    ![收件人列表，列表右下角显示“配置列表”图标](assets/configure-list.png)
 
-1. 选择要显示的列，例如收件人的年龄，然后单击&#x200B;**确定**。
+1. Select要显示的列，例如收件人的年龄，然后单击&#x200B;**确定**。
 
    ![将带有Age字段的配置对话框添加到输出列](assets/add-age-column.png)
 
@@ -330,12 +336,12 @@ Select用于显示其定义的过滤器。
 
    ![高级筛选器对话框，在表达式列](assets/edit-exp.png)中有编辑表达式图标
 
-1. 选择要过滤的字段。
-1. 从下拉列表中选择要应用的运算符。
+1. Select要过滤的字段。
+1. Select要从下拉列表中应用的运算符。
 
    ![高级筛选器对话框，其中的“帐户#表达式”和“运算符”下拉列表打开](assets/select-operator.png)
 
-1. 从&#x200B;**[!UICONTROL Value]**&#x200B;列中选择所需的值。 您可以合并多个筛选器以优化查询。 要添加筛选条件，请单击&#x200B;**[!UICONTROL Add]**。
+1. Select应为&#x200B;**[!UICONTROL Value]**&#x200B;列中的值。 您可以合并多个筛选器以优化查询。 要添加筛选条件，请单击&#x200B;**[!UICONTROL Add]**。
 
    ![帐户#的高级筛选器对话框以NL开头，并添加了一个新的And行](assets/add-an-exp.png)
 

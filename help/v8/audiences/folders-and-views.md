@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '793'
+source-wordcount: '831'
 ht-degree: 1%
 ---
 # 管理文件夹和视图 {#folders-and-views}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何对文件夹应用最佳实践、创建文件夹以及将文件夹转换为视图，以便您可以显示实际存储在相同类型的其他文件夹中的数据。
+
+>[!ENDSHADEBOX]
 
 Campaign文件夹是资源管理器树中的节点。 它们根据其类型，包含特定类型的数据。
 

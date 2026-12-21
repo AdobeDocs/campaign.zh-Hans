@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '337'
+source-wordcount: '378'
 ht-degree: 2%
 ---
 # 跨渠道投放{#cross-channel-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何构建活动工作流，该工作流使用查询活动定向收件人，使用拆分活动划分收件人，并使用等待活动选择投放，以便收件人不会一次收到太多投放。
+
+>[!ENDSHADEBOX]
 
 跨渠道投放在[营销活动工作流](campaign-workflows.md)活动的&#x200B;**[!UICONTROL Deliveries]**&#x200B;选项卡中可用。
 

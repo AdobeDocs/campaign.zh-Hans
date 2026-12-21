@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '554'
+source-wordcount: '592'
 ht-degree: 2%
 ---
 # 创建图表{#creating-a-chart}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何创建图表，从饼图、曲线与区域、直方图和funnel类型中进行选择，以及计算统计信息，以便收集数据并在图表中显示数据库中的数据。
+
+>[!ENDSHADEBOX]
 
 数据库中的数据也可以收集并显示在图表中。 Adobe Campaign提供了一组图形表示法。 其配置详见下文。
 

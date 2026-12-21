@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '176'
-ht-degree: 7%
+source-wordcount: '216'
+ht-degree: 6%
 ---
 # 64位架构 {#sixty-four-bit-tables}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解哪些限制适用于64位架构以及哪些架构和属性从32位更改为64位，以便您能够识别在从Campaign Standard过渡到Campaign v8的过程中更改了哪些表。
+
+>[!ENDSHADEBOX]
 
 为了便于从Campaign Standard过渡到Campaign v8，已将多个表从32位更改为64位。 事实上，Campaign Standard在多种现成架构中支持64位PK，而Campaign v8在大多数架构中支持32位PK。
 

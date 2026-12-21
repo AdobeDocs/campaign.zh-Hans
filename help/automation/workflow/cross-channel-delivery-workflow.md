@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '797'
+source-wordcount: '834'
 ht-degree: 1%
 ---
 # 跨渠道投放工作流{#cross-channel-delivery-workflow}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何构建受众、创建包含选件的电子邮件并按行为对收件人进行分段，以便您可以向组发送电子邮件并向另一组发送短信消息。
+
+>[!ENDSHADEBOX]
 
 此用例展示了涉及跨渠道投放工作流的示例。 跨渠道投放的一般概念在[本节](cross-channel-deliveries.md)中介绍。
 

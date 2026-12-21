@@ -27,12 +27,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1180'
+source-wordcount: '1214'
 ht-degree: 0%
 ---
 # 启动、暂停、停止工作流 {#starting-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何从“操作”工具栏启动、暂停、停止和重新启动工作流，遵循工作流执行最佳实践以提高实例稳定性，并使用右键单击菜单。
+
+>[!ENDSHADEBOX]
 
 工作流始终以手动方式启动。 但是，在启动时，它会根据通过调度程序（请参阅[调度程序](scheduler.md)）或活动计划指定的信息来保持非活动状态。
 

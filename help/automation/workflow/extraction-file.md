@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '407'
+source-wordcount: '450'
 ht-degree: 1%
 ---
 # 数据提取（文件）{#extraction-file}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何命名输出文件、选择数据并使用聚合函数添加列，以及添加后处理以压缩或加密文件，以便您可以从外部文件的工作流表中提取数据。
+
+>[!ENDSHADEBOX]
 
 您可以使用&#x200B;**[!UICONTROL Data extraction (file)]**&#x200B;活动从外部文件的工作流表中提取数据。
 

@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '559'
+source-wordcount: '599'
 ht-degree: 0%
 ---
 # 文件收集器{#file-collector}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何配置文件收集器活动、处理错误以及循环顺序处理文件，以便您可以监视文件到达目录并为收到的每个文件激活过渡。
+
+>[!ENDSHADEBOX]
 
 **文件收集器**&#x200B;监视目录中的一个或多个文件的到达，并为收到的每个文件激活其转换。 对于每个事件，**[!UICONTROL filename]**&#x200B;变量都包含所接收文件的全名。 收集的文件将移动到另一个目录以进行存档，并确保只计数一次。
 

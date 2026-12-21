@@ -23,14 +23,18 @@ feature_v2:
     internal-label: Offers
   - id: baf8e746-117b-5e73-b179-0a83edc0295f
     internal-label: Templates
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '211'
+source-wordcount: '237'
 ht-degree: 1%
 ---
 # 管理优惠模板{#managing-offer-templates}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何创建优惠模板并复制现有模板，以便在创建优惠时提供该模板。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign中提供了现成的选件模板。 您可以在创建选件、复制选件或调整其配置以满足您的需求之后使用它们。 您还可以创建自己的模板。 模板选件存储在文件夹&#x200B;**资源** > **模板** > **选件模板**&#x200B;中。
 

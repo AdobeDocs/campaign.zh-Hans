@@ -42,12 +42,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '660'
+source-wordcount: '694'
 ht-degree: 0%
 ---
 # 丰富内容{#enriching-content}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用聚合器添加常规查询、链接内容或外部表，以及使用JavaScript脚本扩充链接，以便您可以使用外部数据扩充内容。
+
+>[!ENDSHADEBOX]
 
 通过汇总，您可以使用外部数据扩充内容。 此数据来自通用查询或链接表。
 

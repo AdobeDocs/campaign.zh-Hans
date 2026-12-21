@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '462'
-ht-degree: 3%
+source-wordcount: '496'
+ht-degree: 2%
 ---
 # 报告的属性{#properties-of-the-report}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何编辑常规属性、控制访问权限、翻译报告以及个性化HTML渲染和错误页面，以便您可以根据自己的需求配置报告。
+
+>[!ENDSHADEBOX]
 
 您可以根据自己的需求，对报表进行充分的个性化和配置。 为此，请编辑其属性。 通过活动序列图上方的&#x200B;**[!UICONTROL Properties]**&#x200B;按钮访问报表属性。
 

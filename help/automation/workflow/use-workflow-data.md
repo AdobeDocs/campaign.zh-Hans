@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '884'
-ht-degree: 6%
+source-wordcount: '919'
+ht-degree: 5%
 ---
 # 使用工作流数据{#how-to-use-workflow-data}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何显示和分析工作流临时工作表、在投放中使用targetData字段以及更新列表和数据库，以便使用工作流数据个性化消息。
+
+>[!ENDSHADEBOX]
 
 您可以使用工作流活动执行多个任务。 查找以下使用示例，这些示例用于通过创建列表来更新数据库、管理订阅、通过工作流发送消息，或丰富您的投放及其受众。
 

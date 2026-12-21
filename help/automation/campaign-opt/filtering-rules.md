@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: aac46a68179f8261bd6a985beee8eb9853e5ebca
 workflow-type: tm+mt
-source-wordcount: '659'
+source-wordcount: '693'
 ht-degree: 0%
 ---
 # 筛选规则{#filtering-rules}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建筛选规则，以根据查询中定义的条件排除邮件，将其置于链接的投放或投放大纲上，并使用筛选类型。
+
+>[!ENDSHADEBOX]
 
 使用过滤规则，根据查询中定义的条件选择要排除的消息。 这些规则链接到定向维度。
 

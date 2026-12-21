@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '143'
+source-wordcount: '178'
 ht-degree: 2%
 ---
 # 更新聚合{#update-aggregate}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何选择要更新的多维数据集和聚合、配置完整或部分更新以及添加调度程序活动，以便您可以设置计算更新的频率。
+
+>[!ENDSHADEBOX]
 
 可以使用特定活动更新[多维数据集](../../v8/reporting/gs-cubes.md)中为报告目的定义的聚合。 配置聚合时&#x200B;**[!UICONTROL Workflow]**&#x200B;选项卡可用。
 

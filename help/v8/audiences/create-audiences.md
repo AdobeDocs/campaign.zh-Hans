@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User
 level: Beginner
 exl-id: 6fbe5616-7b8b-4504-988b-2bbbfd062548
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/FOcEqR6kXaTUyLHSjaxXk2AhErFunD7JNokBzNiOJVY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '987'
+source-wordcount: '1026'
 ht-degree: 10%
 ---
 # 在列表中创建受众 {#create-segments}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建联系人列表、将过滤的联系人转换为列表以及使用工作流创建列表，以便生成一组要在投放操作中定位的静态联系人。
+
+>[!ENDSHADEBOX]
 
 使用Campaign列表创建和组织受众。
 
@@ -85,7 +92,7 @@ ht-degree: 10%
 
    ![具有“将选定内容与列表关联”选项的“操作”菜单（针对选定的收件人）](assets/add-selection-to-a-list.png)
 
-1. 选择现有列表或创建新列表，然后单击&#x200B;**[!UICONTROL Next]**。
+1. Select现有列表或创建新列表，然后单击&#x200B;**[!UICONTROL Next]**。
 
    ![已选定列表且“下一步”按钮为“收件人和列表向导”的“Select”列表步骤](assets/select-the-list.png)
 
@@ -93,7 +100,7 @@ ht-degree: 10%
 
    ![使用“重新创建列表”选项和“开始”按钮在向导的列表步骤中记录](assets/record-a-list.png)
 
-选择&#x200B;**[!UICONTROL Recreate the list]**&#x200B;选项可从列表中删除现有内容并优化列表的创建（无需查询即可验证用户档案是否已链接到列表）。
+使用&#x200B;**[!UICONTROL Recreate the list]**&#x200B;选项Select以从列表中删除现有内容并优化列表的创建（无需查询即可验证用户档案是否已链接到列表）。
 
 如果取消选中&#x200B;**[!UICONTROL No trace of this job is saved in the database]**&#x200B;选项，则可以选择（或创建）执行文件夹，其中将存储链接到此进程的信息。
 
@@ -108,7 +115,7 @@ ht-degree: 10%
 
 在以下示例中，您将创建一个25到40之间的所有收件人的列表。
 
-1. 选择&#x200B;**[!UICONTROL Profiles and targets]**&#x200B;和&#x200B;**[!UICONTROL Targeting workflows]**，然后从&#x200B;**[!UICONTROL Create]**&#x200B;按钮创建新工作流。
+1. Select **[!UICONTROL Profiles and targets]**&#x200B;和&#x200B;**[!UICONTROL Targeting workflows]**，然后从&#x200B;**[!UICONTROL Create]**&#x200B;按钮创建新工作流。
 1. 输入此工作流的标签，例如“25-40位联系人”，添加说明，然后单击&#x200B;**[!UICONTROL Next]**。
 
    ![定位工作流中新增了为25-40个联系人填写了标签和说明的工作流对话框](assets/targeting-wf-sample.png)
@@ -129,9 +136,9 @@ ht-degree: 10%
    ![使用列表创建和文件夹选项以及“确定”按钮，列出工作流中的更新活动设置](assets/list-update-activity.png)
 
 1. 输入活动的标签。
-1. 选择&#x200B;**[!UICONTROL Create the list if necessary (Computed name)]**&#x200B;选项可显示将在执行第一个工作流后创建列表，然后使用以下执行进行更新。
-1. 选择文件夹并输入列表的标签。
-1. 选择&#x200B;**[!UICONTROL Database of the targeting dimension]**&#x200B;以存储表。
+1. Select的&#x200B;**[!UICONTROL Create the list if necessary (Computed name)]**&#x200B;选项显示，在执行第一个工作流后将创建列表，然后使用下列执行进行更新。
+1. Select文件夹，并为列表输入标签。
+1. Select **[!UICONTROL Database of the targeting dimension]**&#x200B;以存储表。
 1. 保留选中&#x200B;**[!UICONTROL Purge the list if it exists (otherwise add to the list)]**&#x200B;选项可删除不符合定位条件的收件人，并将新收件人插入到列表中。
 1. 同时保持选中&#x200B;**[!UICONTROL Create or use a list with its own table]**&#x200B;选项。
 1. 保持取消选中&#x200B;**[!UICONTROL Generate an outbound transition]**&#x200B;选项。

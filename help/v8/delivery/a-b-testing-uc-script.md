@@ -30,13 +30,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 4%
+source-wordcount: '370'
+ht-degree: 3%
 ---
 # AB测试：创建脚本 {#step-5--creating-the-script}
 
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建和实施脚本并调整其选择条件，以便恢复打开率最高的投放并将其内容复制到最终投放中。
+
+>[!ENDSHADEBOX]
 
 由脚本计算预定用于剩余群体的投放内容的选择。 此脚本可恢复有关打开率最高的投放的信息，并将内容复制到最终投放中。
 

@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 2%
+source-wordcount: '235'
+ht-degree: 1%
 ---
 # 外部信号{#external-signal}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用外部信号活动，通过PostEvent调用激活其过渡，并在未收到信号时定义过期事件，以便在工作流中触发一组任务的执行。
+
+>[!ENDSHADEBOX]
 
 **外部信号**&#x200B;活动允许您在工作流中触发对计划的一组任务的执行。
 

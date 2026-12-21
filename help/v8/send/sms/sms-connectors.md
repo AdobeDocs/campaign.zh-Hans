@@ -24,12 +24,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '472'
+source-wordcount: '507'
 ht-degree: 1%
 ---
 # 关于SMS连接器类型 {#sms-connectors}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解旧版SMS连接器和SMS连接器v2有何不同，为什么要切换到v2，以及如何激活它，以便从改进的性能和可靠性中获益。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign支持使用两个SMS连接器向客户发送SMS消息：
 

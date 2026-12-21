@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1417'
+source-wordcount: '1456'
 ht-degree: 4%
 ---
 # 隔离 {#quarantine-management}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解隔离与阻止列表有何不同，为什么隔离电子邮件、电话或设备，以及如何访问和删除隔离的地址，以避免被Internet访问提供商添加到阻止列表。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可管理在线渠道（电子邮件、短信、推送通知）的隔离地址列表。 如果无效地址的比率过高，某些互联网访问提供商会自动将电子邮件视为垃圾邮件。 因此，隔离可让您避免被这些提供商添加到阻止列表。 此外，隔离还可避免向错误的电话号码投放短信，有助于降低短信发送成本。
 

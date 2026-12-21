@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1161'
+source-wordcount: '1201'
 ht-degree: 1%
 ---
 # 从Adobe Campaign登陆页面更新Adobe Experience Platform配置文件 {#ac-aep-lp}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何设置OAuth连接、HTTP API Source连接、身份验证选项、JavaScript代码和登陆页工作流，以便在登陆页和Adobe Experience Platform之间无缝同步配置文件数据。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign与Adobe Experience Platform之间的集成允许您在Adobe Campaign登陆页面与Adobe Experience Platform之间无缝同步配置文件数据。 通过此集成，您可以：
 

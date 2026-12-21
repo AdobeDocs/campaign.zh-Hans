@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '436'
-ht-degree: 8%
+source-wordcount: '477'
+ht-degree: 7%
 ---
 # SQL 代码和 JavaScript 代码{#sql-code-and-javascript-code}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何运行SQL脚本、遵循出错时的最佳实践以在执行自定义SQL时保持工作流顺利运行，以及以可更改的执行延迟运行JavaScript代码。
+
+>[!ENDSHADEBOX]
 
 ## SQL 代码 {#sql-code}
 

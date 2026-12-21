@@ -22,14 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1003'
+source-wordcount: '1035'
 ht-degree: 6%
 ---
 # 更新数据{#update-data}
 
+>[!BEGINSHADEBOX]
 
+**在此页上：**&#x200B;了解如何选择操作类型、标识数据库中的记录以及选择要更新的字段，以便对数据库字段执行批量更新。
+
+>[!ENDSHADEBOX]
 
 **更新数据**&#x200B;类型的活动对数据库中的字段执行批量更新。
 

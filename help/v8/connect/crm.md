@@ -35,12 +35,18 @@ topic_v2:
     internal-label: Email marketing
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '350'
-ht-degree: 18%
+source-wordcount: '383'
+ht-degree: 17%
 ---
 # 将您的CRM连接到Campaign {#gs-crm}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用连接器将Adobe Campaign连接到您的CRM，并将数据与专用工作流活动同步，以便您可以在任何渠道上激活您的CRM数据。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 提供各种 CRM 连接器，可将您的 Adobe Campaign 平台链接到第三方系统。 通过这些 CRM 连接器，您可以同步处理联系人、帐户、购买等。您可以使用这些 CRM 连接器轻松地将您的应用程序与各第三方和商务应用程序相集成。
 

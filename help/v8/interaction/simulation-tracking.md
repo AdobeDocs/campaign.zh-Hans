@@ -29,14 +29,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '171'
-ht-degree: 8%
+source-wordcount: '206'
+ht-degree: 6%
 ---
 # 模拟跟踪{#simulation-tracking}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何在“结果”选项卡中分析模拟结果和按排名划分优惠报表，并将其导出，从而按排名和每位收件人划分建议。
+
+>[!ENDSHADEBOX]
 
 模拟完成后，您可以通过添加到模拟窗口的&#x200B;**[!UICONTROL Results]**&#x200B;选项卡和通过模拟仪表板提供的&#x200B;**[!UICONTROL Breakdown of offers by rank]**&#x200B;报告来分析其结果。
 

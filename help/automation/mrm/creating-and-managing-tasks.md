@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4562'
+source-wordcount: '4600'
 ht-degree: 0%
 ---
 # 创建和管理任务{#creating-and-managing-tasks}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建任务、分配参与者和审阅者以及使用不同类型的任务，以便您可以将项目和营销策划实施细分为分配给操作员或外部服务提供商的任务。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign允许您直接在应用程序中创建任务并管理其完整的生命周期。 项目和营销策划实施可以划分为分配给Adobe Campaign操作员或外部服务提供商的任务。 这种操作模式允许您创建包括所有项目参与者和外部参与者的开放协作环境。
 

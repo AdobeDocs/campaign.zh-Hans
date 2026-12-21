@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '740'
-ht-degree: 2%
+source-wordcount: '781'
+ht-degree: 1%
 ---
 # 选择退出 Web 应用程序跟踪{#web-application-tracking-opt-out}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何配置选择退出横幅并使用API设置选择退出Cookie，以便您可以停止跟踪通过Cookie或Web信标选择退出行为跟踪的最终用户的Web行为。
+
+>[!ENDSHADEBOX]
 
 通过Adobe Campaign，对于通过Cookie或Web信标选择退出行为跟踪的最终用户，您可以停止跟踪其Web行为。 该功能包括显示横幅以向最终用户展示该选项的功能；您可以将这些横幅添加到Web应用程序或登陆页面中。
 

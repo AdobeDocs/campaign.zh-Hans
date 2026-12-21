@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3734'
+source-wordcount: '3767'
 ht-degree: 3%
 ---
 # SMPP外部帐户设置 {#smpp-external-account}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何设置SMPP外部帐户的连接、通道、吞吐量、编码映射和SMSC设置，以使连接器与大多数SMPP提供商兼容。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign使用SMPP协议向服务提供商发送短信。
 

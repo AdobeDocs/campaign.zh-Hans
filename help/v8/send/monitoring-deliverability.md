@@ -25,12 +25,18 @@ topic_v2:
     internal-label: Data quality
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '616'
 ht-degree: 5%
 ---
 # 监控您的可投放性{#monitoring-deliverability}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何使用可投放性监视工具（如收件箱呈现、广播统计信息和SpamAssassin测试），并应用监视准则，以便您可以跟踪可能影响可投放性的数据质量和信誉指标。
+
+>[!ENDSHADEBOX]
 
 在下方，您将找到有关Adobe Campaign提供的各种监控工具的详细信息，以及有关利用Adobe Campaign提供的功能来监控平台可投放性的其他准则。
 
@@ -74,7 +80,7 @@ ht-degree: 5%
 
 >[!NOTE]
 >
->控制面板适用于Campaign v8托管云服务用户。 了解有关[控制面板](../config/self-service.md)的更多信息。
+>控制面板适用于Campaign v8 Managed Cloud Services用户。 了解有关[控制面板](../config/self-service.md)的更多信息。
 
 Campaign [控制面板](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=zh-Hans){target="_blank"}提供可投放性的监视功能，包括子域和证书管理、活动配置文件监视以及投放吞吐量和延迟量度。
 

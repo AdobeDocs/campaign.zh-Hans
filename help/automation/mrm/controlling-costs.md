@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3051'
+source-wordcount: '3088'
 ht-degree: 0%
 ---
 # 控制成本{#controlling-costs}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何创建预算、添加费用类别以及了解如何提交、计算和收取成本，以便您能够从同一视图中监控分配、保留、提交和支出的金额。
+
+>[!ENDSHADEBOX]
 
 通过Adobe Campaign，您可以控制计划营销成本、承诺营销成本和已开票营销成本，并使用营销资源管理模块按类别细分这些成本。
 

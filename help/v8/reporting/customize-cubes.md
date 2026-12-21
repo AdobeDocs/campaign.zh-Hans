@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1786'
+source-wordcount: '1820'
 ht-degree: 1%
 ---
 # 自定义多维数据集{#cube-custom}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何通过数据绑定对值进行分组、使用聚合以及定义和自定义多维数据集中的度量，以便简化数据显示和处理大量数据。
+
+>[!ENDSHADEBOX]
 
 ## 数据量化 {#data-binning}
 
@@ -77,7 +83,7 @@ Adobe Campaign还提供了自动绑定的助手：可以将值划分为N组，�
 要创建此类值量化，请应用以下步骤：
 
 1. 创建新维度并启用量化。
-1. 选择&#x200B;**[!UICONTROL Dynamically link the values to an enumeration]**&#x200B;选项并选择匹配的枚举。
+1. Select **[!UICONTROL Dynamically link the values to an enumeration]**&#x200B;选项并选择匹配的枚举。
 
    ![将值动态链接到选定的枚举选项，并打开可用枚举列表。](assets/cube-link-to-enum.png)
 
@@ -243,7 +249,7 @@ Adobe Campaign还提供了域枚举，用于显示数据库中按ISP重组的所
 
 1. Select过滤器涉及的维度
 
-1. 选择过滤器的类型及其精度级别。
+1. Select过滤器的类型及其精度级别。
 
    ![添加带有复选框的筛选器对话框以选择要保留的值范围，如年龄范围。](assets/cube_ceate_filter.png)
 

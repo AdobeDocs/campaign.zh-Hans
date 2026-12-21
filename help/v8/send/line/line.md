@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1578'
+source-wordcount: '1613'
 ht-degree: 2%
 ---
 # 创建LINE投放
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何设置LINE渠道、创建投放、定义内容类型和访问报告，以便发送LINE消息并衡量投放的有效性。
+
+>[!ENDSHADEBOX]
 
 LINE 是一款免费即时消息、语音和视频通话应用程序，可在所有移动设备和 PC 上使用。 您可以使用Adobe Campaign发送LINE消息。
 
@@ -73,7 +79,7 @@ LINE 是一款免费即时消息、语音和视频通话应用程序，可在所
 
 1. 将&#x200B;**[!UICONTROL Label]**&#x200B;和&#x200B;**[!UICONTROL Internal name]**&#x200B;添加到新服务。
 
-1. 从&#x200B;**[!UICONTROL Type]**&#x200B;下拉列表中选择&#x200B;**[!UICONTROL LINE]**。
+1. 从&#x200B;**[!UICONTROL Type]**&#x200B;下拉菜单中选取Select **[!UICONTROL LINE]**。
 
    在“类型”下拉列表![&#128279;](assets/line_service_2.png)中选择LINE的服务创建对话框
 
@@ -87,7 +93,7 @@ LINE 是一款免费即时消息、语音和视频通话应用程序，可在所
 
 1. 在&#x200B;**[!UICONTROL Administration]** > **[!UICONTROL Platform]**&#x200B;树结构中，单击&#x200B;**[!UICONTROL External Accounts]**&#x200B;选项卡。
 
-1. 选择内置&#x200B;**[!UICONTROL LINE V2 routing]**&#x200B;外部帐户。
+1. Select内置&#x200B;**[!UICONTROL LINE V2 routing]**&#x200B;外部帐户。
 
    ![外部帐户列表已选择内置LINE V2路由帐户](assets/line_config.png)
 
@@ -120,7 +126,7 @@ LINE 是一款免费即时消息、语音和视频通话应用程序，可在所
 
    在“营销活动”选项卡中突出显示“创建”按钮的![投放列表](assets/line_message_07.png)
 
-1. 选择&#x200B;**[!UICONTROL LINE V2 delivery]**&#x200B;投放模板。
+1. Select **[!UICONTROL LINE V2 delivery]**&#x200B;投放模板。
 
    ![已选择LINE V2投放模板的新投放对话框](assets/line_message_01.png)
 
@@ -140,7 +146,7 @@ LINE 是一款免费即时消息、语音和视频通话应用程序，可在所
 
 1. 选择是要直接定位[!DNL LINE]订阅者，还是要根据用户的[!DNL LINE]订阅定位用户，然后单击&#x200B;**[!UICONTROL Next]**。 在此示例中，我们选择了&#x200B;**[!UICONTROL By LINE V2 subscription]**。
 
-1. 在&#x200B;**[!UICONTROL Folder]**&#x200B;下拉列表中选择&#x200B;**[!UICONTROL Line-V2]**，然后选择[!DNL LINE]服务。 单击&#x200B;**[!UICONTROL Finish]**，然后单击&#x200B;**[!UICONTROL Ok]**&#x200B;以开始个性化您的投放。
+1. **[!UICONTROL Folder]**&#x200B;下拉列表中的Select **[!UICONTROL Line-V2]**，然后是您的[!DNL LINE]服务。 单击&#x200B;**[!UICONTROL Finish]**，然后单击&#x200B;**[!UICONTROL Ok]**&#x200B;以开始个性化您的投放。
 
    ![目标元素对话框，其中包含LINE-V2文件夹和选定的LINESVC服务](assets/line_message_10.png)
 
@@ -254,7 +260,7 @@ LINE 是一款免费即时消息、语音和视频通话应用程序，可在所
 
    在“营销活动”选项卡中突出显示“创建”按钮的![投放列表](assets/line_usecase.png)
 
-1. 选择&#x200B;**[!UICONTROL LINE V2 delivery]**&#x200B;投放模板并命名您的投放。
+1. Select **[!UICONTROL LINE V2 delivery]**&#x200B;投放模板并命名您的投放。
 
    ![在下拉列表中选择了LINE V2投放模板的新投放对话框](assets/line_usecase_01.png)
 

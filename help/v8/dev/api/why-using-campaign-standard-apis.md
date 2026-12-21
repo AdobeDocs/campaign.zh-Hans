@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '491'
+source-wordcount: '528'
 ht-degree: 0%
 ---
 # 为何使用Campaign Standard API {#why-using-campaign-standard-apis}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解Campaign Standard API如何让现有系统与Campaign平台集成，以便您可以实时解决实际问题，以及如何将预先设计的API请求导入Postman。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Standard提供了API，允许现有系统与Campaign平台集成，实时解决现实世界中的问题。
 
@@ -72,7 +78,7 @@ Adobe Campaign Standard提供了API，允许现有系统与Campaign平台集成�
 
    ![替换文本](assets/postman_collection.png)
 
-1. 选择&#x200B;**创建配置文件**&#x200B;请求，然后使用您自己的信息(&lt;ORGANIZATION>、&lt;API_KEY>、&lt;ACCESS_TOKEN>)更新POST请求和&#x200B;**Headers**&#x200B;选项卡。 有关详细信息，请参阅[设置API访问](setting-up-api-access.md)。
+1. 在Select中&#x200B;**创建配置文件**&#x200B;请求，然后使用您自己的信息(&lt;ORGANIZATION>、&lt;API_KEY>、&lt;ACCESS_TOKEN>)更新POST请求和&#x200B;**Headers**&#x200B;选项卡。 有关详细信息，请参阅[设置API访问](setting-up-api-access.md)。
 
    ![替换文本](assets/postman_uc1.png)
 

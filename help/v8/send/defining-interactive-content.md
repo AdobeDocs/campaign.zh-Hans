@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1553'
+source-wordcount: '1588'
 ht-degree: 3%
 ---
 # 定义交互式内容{#defining-interactive-content}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何为电子邮件内容构建AMP、满足投放要求以及定位和发送AMP电子邮件，以便您可以利用丰富且切实可行的内容改善电子邮件体验。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign允许您使用交互式[AMP for Email](https://amp.dev/about/email/)格式，该格式允许您在特定条件下发送动态电子邮件。
 

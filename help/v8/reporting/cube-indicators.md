@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1000'
+source-wordcount: '1037'
 ht-degree: 1%
 ---
 # 创建多维数据集{#create-a-cube}
+
+>[!BEGINSHADEBOX]
+
+**在此页上：**&#x200B;了解如何选择工作表、定义维以及构建多维数据集的指标，以便您可以在报表中直接导出数据或插入基于多维数据集的透视表。
+
+>[!ENDSHADEBOX]
 
 ## 多维数据集工作区 {#cube-workspace}
 
@@ -81,14 +87,14 @@ ht-degree: 1%
 
 要创建多维数据集，请应用以下步骤：
 
-1. 选择工作表。 [了解详情](#select-the-work-table)。
+1. Select工作表。 [了解详情](#select-the-work-table)。
 1. 定义维度。 [了解详情](#define-dimensions)。
 1. 定义度量。 [了解详情](#build-indicators)。
 1. 创建聚合（可选）。 [了解详情](customize-cubes.md#calculate-and-use-aggregates)。
 
 在以下示例中，了解如何在报告中快速创建简单多维数据集以导出其度量。
 
-### 选择工作表 {#select-the-work-table}
+### Select工作表 {#select-the-work-table}
 
 要创建多维数据集，请执行以下步骤：
 
@@ -129,7 +135,7 @@ ht-degree: 1%
 
 您可以启用量化以使信息读取更容易，并将值链接到[枚举](../config/enumerations.md)。
 
-从下拉列表中选择明细列表。 请注意，此枚举必须定义为&#x200B;**[!UICONTROL Reserved for binning]**。
+从下拉列表中Select枚举。 请注意，此枚举必须定义为&#x200B;**[!UICONTROL Reserved for binning]**。
 
 ![启用量化的“城市”维度，将值动态链接到其他值的枚举和标签](assets/cube-dimension-with-enum.png)
 
@@ -146,7 +152,7 @@ ht-degree: 1%
 要构建指标，请执行以下步骤：
 
 1. 浏览到&#x200B;**[!UICONTROL Measures]**&#x200B;选项卡，然后单击&#x200B;**[!UICONTROL Add]**&#x200B;按钮。
-1. 选择要应用的度量类型和公式。 在本例中，我们统计了接收者中的妇女人数。 我们的度量值基于事实架构并使用&#x200B;**[!UICONTROL Count]**&#x200B;运算符。
+1. Select度量类型和要应用的公式。 在本例中，我们统计了接收者中的妇女人数。 我们的度量值基于事实架构并使用&#x200B;**[!UICONTROL Count]**&#x200B;运算符。
 
    ![与使用数值架构、Count运算符和筛选度量数据链接定义的度量值的新度量值对话框](assets/cube-new-measure.png)
 

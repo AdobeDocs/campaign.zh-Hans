@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '105'
+source-wordcount: '144'
 ht-degree: 2%
 ---
 # AB测试：分析结果 {#step-8--analyzing-the-result}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何检查每个测试投放针对哪些收件人，查看是否打开了该投放，并将它与其他投放进行比较，以便您了解哪些内容用于最终投放。
+
+>[!ENDSHADEBOX]
 
 发送测试投放后，您可以检查它们已发送给哪些收件人，以及是否打开了它们。
 

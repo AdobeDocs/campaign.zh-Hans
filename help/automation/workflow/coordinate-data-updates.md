@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '360'
+source-wordcount: '395'
 ht-degree: 3%
 ---
 # 协调数据更新{#coordinating-data-updates}
 
+>[!BEGINSHADEBOX]
 
+**在此页面上：**&#x200B;了解如何使用调度程序、测试活动和实例变量构建工作流，以便在执行其他更新操作之前检查更新进程是否已结束。
+
+>[!ENDSHADEBOX]
 
 此用例详细说明了如何创建工作流，以便您在使用多个工作流执行时管理伴随的更新。
 

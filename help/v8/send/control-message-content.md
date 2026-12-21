@@ -17,12 +17,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '770'
-ht-degree: 5%
+source-wordcount: '803'
+ht-degree: 4%
 ---
 # 控制消息内容{#control-message-content}
+
+>[!BEGINSHADEBOX]
+
+**在此页面上：**&#x200B;了解如何遵循发件人地址、个性化、选择退出链接、收件箱呈现和SpamAssassin的邮件内容规则，以便提高电子邮件可投放率。
+
+>[!ENDSHADEBOX]
 
 为了确保您的电子邮件能够送达收件人并提高电子邮件可投放率，这些收件人必须遵守许多规则。 否则，某些邮件的内容可能会被检测为垃圾邮件。 Adobe Campaign提供了多种工具，用于使您的内容遵守这些规则。
 

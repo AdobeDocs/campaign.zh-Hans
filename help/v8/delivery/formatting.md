@@ -596,7 +596,7 @@ XSLT语言允许将XML文档更改为输出文档。 根据样式表的输出方
 
 >[!NOTE]
 >
->有关&#x200B;**[!UICONTROL Public resources]**&#x200B;以及如何配置和使用它们的详细信息，请参阅[本节](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}。
+>有关&#x200B;**[!UICONTROL Public resources]**&#x200B;以及如何配置和使用它们的详细信息，请参阅[本节](https://experienceleague.adobe.com/zh-hans/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}。
 
 ## 日期显示 {#date-display}
 

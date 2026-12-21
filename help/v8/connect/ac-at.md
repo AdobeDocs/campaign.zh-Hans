@@ -126,7 +126,7 @@ Adobe Target可以使用以下类型的数据：
 
    ![Adobe Target创建重定向选件表单，其中“名称”字段设置为“法语”受众，重定向URL字段设置为](assets/target_6.png)
 
-1. 对其余重定向选件执行相同的过程。 有关详细信息，请参阅此[Adobe Target文档](https://experienceleague.adobe.com/docs/target/using/experiences/offers/offer-redirect.html#experiences){target="_blank"}。
+1. 对其余重定向选件执行相同的过程。 有关详细信息，请参阅此[Adobe Target文档](https://experienceleague.adobe.com/docs/target/using/experiences/offers/offer-redirect.html?lang=zh-Hans#experiences){target="_blank"}。
 
 ### 创建受众 {#audiences-target}
 
